@@ -290,8 +290,111 @@ html.dark textarea::placeholder {
 }
 #field-display-modal.field-display-sunlight #close-field-display-btn,
 #field-display-modal.field-display-sunlight #field-display-slow-btn,
-#field-display-modal.field-display-sunlight #field-display-contrast-btn {
+#field-display-modal.field-display-sunlight #field-display-contrast-btn,
+#field-display-modal.field-display-sunlight #field-display-flip-btn,
+#field-display-modal.field-display-sunlight #field-display-slate-btn {
   background-color: #E2E8F0 !important;
   border-color: #CBD5E1 !important;
   color: #0F172A !important;
 }
+
+/* ==================== V8 UI/UX & LIVE FIELD MODE ENHANCEMENTS ==================== */
+:root {
+  --v8-accent: #D4AF37;
+  --v8-accent-bright: #FBBF24;
+  --v8-navy: #183B23;
+  --v8-danger: #DC2626;
+}
+
+/* Keep crisp white backing on official VDI logo badge even in Dark Mode */
+html.dark .logo-badge-light {
+  background-color: #FFFFFF !important;
+}
+
+/* Field Display 180-degree counter flip (for showing visitor across desk) */
+#field-display-modal.is-flipped-180 #field-display-card-body {
+  transform: rotate(180deg);
+}
+#field-display-card-body {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Flashcard swipe feel */
+#fc-scene {
+  touch-action: pan-y;
+}
+#fc-scene.swipe-left {
+  transform: translateX(-14px) rotate(-1deg);
+  transition: transform 0.16s ease;
+}
+#fc-scene.swipe-right {
+  transform: translateX(14px) rotate(1deg);
+  transition: transform 0.16s ease;
+}
+
+/* Interactive Venue Map SVG */
+.venue-zone-group {
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.venue-zone-group:hover rect {
+  filter: brightness(1.15);
+}
+.venue-zone-group.is-selected rect {
+  stroke: #FBBF24;
+  stroke-width: 3.5;
+  filter: drop-shadow(0 0 8px rgba(251, 191, 36, 0.65));
+}
+
+/* Search jump-to-source highlight pulse */
+@keyframes v8HighlightPulse {
+  0% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.85); border-color: #F59E0B; }
+  50% { box-shadow: 0 0 0 8px rgba(245, 158, 11, 0); border-color: #F59E0B; }
+  100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0); }
+}
+.v8-jump-highlight {
+  animation: v8HighlightPulse 1.4s ease-out 2;
+}
+
+/* iOS HIG 5-tab comfortable tap targets */
+#ios-bottom-nav .ios-tab {
+  min-height: 48px;
+}
+
+/* Dark mode extra utility badges */
+html.dark .bg-sky-50 {
+  background-color: rgba(14, 165, 233, 0.16) !important;
+}
+html.dark .text-sky-800,
+html.dark .text-sky-700 {
+  color: #7DD3FC !important;
+}
+html.dark .border-sky-200 {
+  border-color: rgba(56, 189, 248, 0.35) !important;
+}
+html.dark .bg-teal-50 {
+  background-color: rgba(20, 184, 166, 0.16) !important;
+}
+html.dark .text-teal-700 {
+  color: #5EEAD4 !important;
+}
+html.dark .border-teal-200 {
+  border-color: rgba(45, 212, 191, 0.35) !important;
+}
+html.dark .bg-indigo-50 {
+  background-color: rgba(99, 102, 241, 0.16) !important;
+}
+html.dark .text-indigo-700 {
+  color: #A5B4FC !important;
+}
+html.dark .border-indigo-200 {
+  border-color: rgba(129, 140, 248, 0.35) !important;
+}
+html.dark .border-red-200\/80 {
+  border-color: rgba(248, 113, 113, 0.35) !important;
+}
+html.dark .border-slate-200\/80 {
+  border-color: #264230 !important;
+}
+
+
