@@ -306,10 +306,10 @@
       { id: 'v248', cat: 'protocol', en: 'UN Peacekeeping Mission', ipa: '/ˈpiːs.kiː.pɪŋ ˈmɪʃ.ən/', vi: 'Phái bộ Gìn giữ hòa bình Liên Hợp Quốc', exEn: 'Vietnam’s engineering units and field hospitals earned high praise in UN peacekeeping missions.', exVi: 'Đội công binh và bệnh viện dã chiến Việt Nam được đánh giá cao tại các phái bộ LHQ.' },
       { id: 'v249', cat: 'protocol', en: 'Protocol officer', ipa: '/ˈproʊ.tə.kɒl ˈɒf.ɪ.sər/', vi: 'Cán bộ Lễ tân đối ngoại', exEn: 'Protocol officers verify flag placement, seating charts, and motorcade timing.', exVi: 'Cán bộ lễ tân kiểm tra vị trí quốc kỳ, sơ đồ chỗ ngồi và giờ xe đoàn.' },
       { id: 'v250', cat: 'protocol', en: 'Diplomatic credentials / Accreditation', ipa: '/ˌdɪp.ləˈmæt.ɪk krɪˈden.ʃəlz/', vi: 'Ủy nhiệm thư / Giấy tờ chứng nhận ngoại giao', exEn: 'All foreign VIP delegates present diplomatic credentials prior to badge issuance.', exVi: 'Các đại biểu VIP nước ngoài xuất trình giấy tờ chứng nhận ngoại giao trước khi nhận thẻ.' },
-      // === BỔ SUNG CHUYÊN SÂU 2026: C-UAS, KHÍ TÀI MỚI, HẢI QUAN ATA CARNET & HỖ TRỢ TIẾP CẬN (+30) ===
-      { id: 'v251', cat: 'air', en: 'Counter-UAS (C-UAS)', ipa: '/ˈkaʊn.tər juː.eɪˈes/', vi: 'Hệ thống phòng chống UAV / phương tiện bay không người lái', exEn: 'Several domestic and international exhibitors are showcasing integrated Counter-UAS solutions.', exVi: 'Nhiều đơn vị trong nước và quốc tế trưng bày giải pháp phòng chống UAV tích hợp.' },
+      // === BỔ SUNG CHUYÊN SÂU 2026: KHÍ TÀI MỚI, HẢI QUAN ATA CARNET & HỖ TRỢ TIẾP CẬN ===
+      { id: 'v251', cat: 'air', en: 'Air defence missile system (S-125-VT)', ipa: '/eər dɪˈfens ˈmɪs.aɪl ˈsɪs.təm/', vi: 'Tổ hợp tên lửa phòng không S-125-VT (Viettel hiện đại hóa)', exEn: 'The modernized S-125-VT air defence missile system improves jamming resistance and target engagement.', exVi: 'Tổ hợp tên lửa phòng không S-125-VT nâng cấp tăng cường khả năng chống nhiễu và bám bắt mục tiêu.' },
       { id: 'v252', cat: 'air', en: 'Handheld RF drone jammer', ipa: '/ˈhænd.held ɑːrˈef droʊn ˈdʒæm.ər/', vi: 'Thiết bị gây nhiễu UAV cầm tay (sản phẩm mới Nhà máy Z181)', exEn: 'Factory Z181 unveiled its new handheld RF drone jammer for perimeter protection.', exVi: 'Nhà máy Z181 lần đầu giới thiệu thiết bị gây nhiễu UAV cầm tay bảo vệ vành đai.' },
-      { id: 'v253', cat: 'air', en: 'Electronic countermeasures (ECM)', ipa: '/ɪˌlekˈtrɒn.ɪk ˈkaʊn.tərˌmeʒ.ərz/', vi: 'Biện pháp đối kháng điện tử', exEn: 'Modern aircraft carry electronic countermeasures to disrupt enemy radar tracking.', exVi: 'Máy bay hiện đại mang hệ thống đối kháng điện tử để làm nhiễu radar đối phương.' },
+      { id: 'v253', cat: 'air', en: '3D air surveillance radar', ipa: '/θriː.diː eər sɜːrˈveɪ.ləns ˈreɪ.dɑːr/', vi: 'Radar cảnh giới phòng không 3D (xác định phương vị, cự ly, độ cao)', exEn: 'Domestic 3D air surveillance radars provide long-range airspace awareness for integrated defence.', exVi: 'Các đài radar cảnh giới phòng không 3D nội địa cung cấp khả năng giám sát bầu trời tầm xa.' },
       { id: 'v254', cat: 'air', en: 'Synthetic aperture radar (SAR)', ipa: '/sɪnˈθet.ɪk ˈæp.ə.tʃər ˈreɪ.dɑːr/', vi: 'Radar khẩu độ tổng hợp (trinh sát mặt đất)', exEn: 'The reconnaissance UAV is fitted with a synthetic aperture radar for all-weather imaging.', exVi: 'UAV trinh sát được trang bị radar khẩu độ tổng hợp cho khả năng chụp ảnh mọi thời tiết.' },
       { id: 'v255', cat: 'air', en: 'Hard-kill / Soft-kill interception', ipa: '/hɑːrd kɪl / sɒft kɪl/', vi: 'Đánh chặn tiêu diệt cứng (hỏa lực) / chế áp mềm (điện tử)', exEn: 'Modern air defence layers combine soft-kill jamming with hard-kill kinetic interceptors.', exVi: 'Phòng không hiện đại kết hợp chế áp mềm bằng gây nhiễu và đánh chặn cứng.' },
       { id: 'v256', cat: 'naval', en: 'Unmanned Surface Vessel (USV)', ipa: '/ʌnˈmænd ˈsɜːr.fɪs ˈves.əl/', vi: 'Xuồng / Phương tiện mặt nước không người lái', exEn: 'Unmanned Surface Vessels enhance maritime patrol and coastal reconnaissance.', exVi: 'Phương tiện mặt nước không người lái tăng cường tuần tra và trinh sát ven biển.' },
@@ -341,7 +341,7 @@
     ];
 
     const PHRASE_SCENARIOS = [
-      { id: 'all', label: 'Tất cả (66)' },
+      { id: 'all', label: 'Tất cả (60)' },
       { id: 'vip', label: 'Đón tiếp VIP & Nghi thức' },
       { id: 'booth', label: 'Thuyết trình Gian hàng' },
       { id: 'b2b', label: 'Hợp tác & B2B' },
@@ -822,25 +822,25 @@
     ];
 
     const RANKS_DATA = [
-      { group: 'general', vi: 'Đại tướng', en: 'General (4-star)', address: 'General [Surname] / Sir', note: 'Cấp bậc cao nhất trong QĐND Việt Nam' },
-      { group: 'general', vi: 'Thượng tướng / Đô đốc', en: 'Senior Lieutenant General / Admiral', address: 'General / Admiral [Surname]', note: 'Thường là Thứ trưởng Bộ Quốc phòng, Tổng Tham mưu trưởng' },
-      { group: 'general', vi: 'Trung tướng / Phó Đô đốc', en: 'Lieutenant General / Vice Admiral', address: 'General / Admiral [Surname]', note: 'Tư lệnh Quân khu, Quân chủng, Chủ nhiệm Tổng cục' },
-      { group: 'general', vi: 'Thiếu tướng / Chuẩn Đô đốc', en: 'Major General / Rear Admiral', address: 'General / Admiral [Surname]', note: 'Cục trưởng, Tư lệnh Binh chủng, Giám đốc Học viện' },
-      { group: 'field', vi: 'Đại tá', en: 'Senior Colonel (VPA — tương đương OF-5 Colonel NATO)', address: 'Colonel / Senior Colonel [Surname]', note: 'Hệ thống VPA có 4 cấp tá (Đại tá tương đương Senior Colonel)' },
-      { group: 'field', vi: 'Thượng tá', en: 'Senior Lieutenant Colonel (VPA — hệ thống 4 cấp tá)', address: 'Colonel [Surname]', note: 'Lữ đoàn trưởng, Trung đoàn trưởng, Phó Cục trưởng' },
-      { group: 'field', vi: 'Trung tá', en: 'Lieutenant Colonel / Commander (Navy)', address: 'Colonel / Commander [Surname]', note: 'Trong Hải quân quốc tế, cấp tương đương Trung tá là “Commander”' },
-      { group: 'field', vi: 'Thiếu tá', en: 'Major / Lieutenant Commander (Navy)', address: 'Major [Surname]', note: 'Tiểu đoàn trưởng, Sĩ quan tham mưu cấp phòng' },
-      { group: 'company', vi: 'Đại úy', en: 'Captain', address: 'Captain [Surname]', note: 'Lưu ý: Trong Hải quân Mỹ/Anh, “Captain” tương đương Đại tá Hải quân' },
-      { group: 'company', vi: 'Thượng úy', en: 'Senior Lieutenant', address: 'Lieutenant [Surname]', note: 'Sĩ quan liên lạc, phiên dịch, kỹ sư trẻ tại gian hàng' },
-      { group: 'company', vi: 'Trung úy', en: 'First Lieutenant', address: 'Lieutenant [Surname]', note: 'Gọi ngắn gọn là “Lieutenant” trong giao tiếp' },
-      { group: 'company', vi: 'Thiếu úy', en: 'Second Lieutenant', address: 'Lieutenant [Surname]', note: 'Sĩ quan mới tốt nghiệp học viện quân sự' },
-      { group: 'nco', vi: 'Chuẩn úy (Lịch sử VN / Quân đội Mỹ–Anh)', en: 'Warrant Officer / Officer Designate', address: 'Warrant Officer / Chief [Surname]', note: 'Bậc giữa Thượng sĩ và Thiếu úy (phổ biến trong quân đội Mỹ/Anh/NATO)' },
-      { group: 'nco', vi: 'Quân nhân chuyên nghiệp (QNCN)', en: 'Professional Serviceman / Technical Warrant Officer', address: 'Chief / Specialist [Surname]', note: 'Chuyên gia kỹ thuật, lái xe khí tài, nhân viên chuyên môn dài hạn QĐND VN' },
-      { group: 'nco', vi: 'Thượng sĩ', en: 'Sergeant Major / Master Sergeant', address: 'Sergeant Major / Sergeant', note: 'Hạ sĩ quan cấp cao nhất; tương đương OR-7 đến OR-9 NATO' },
-      { group: 'nco', vi: 'Trung sĩ', en: 'Sergeant (Sgt)', address: 'Sergeant [Surname]', note: 'Tiểu đội trưởng, khẩu đội trưởng; tương đương OR-5 NATO' },
-      { group: 'nco', vi: 'Hạ sĩ', en: 'Corporal (Cpl)', address: 'Corporal [Surname]', note: 'Phó tiểu đội trưởng hoặc chiến sĩ chuyên môn; tương đương OR-4 NATO' },
-      { group: 'nco', vi: 'Binh nhất', en: 'Private First Class (PFC)', address: 'Private [Surname]', note: 'Chiến sĩ tại ngũ năm thứ hai; tương đương OR-2/OR-3 NATO' },
-      { group: 'nco', vi: 'Binh nhì', en: 'Private (Pvt) / Seaman / Airman', address: 'Private [Surname]', note: 'Chiến sĩ mới nhập ngũ (Hải quân: Seaman, Không quân: Airman)' }
+      { group: 'general', nato: 'OF-9', vi: 'Đại tướng', en: 'General (4-star)', address: 'General [Surname] / Sir', note: 'Cấp bậc cao nhất trong QĐND Việt Nam' },
+      { group: 'general', nato: 'OF-8/9', vi: 'Thượng tướng / Đô đốc', en: 'Senior Lieutenant General / Admiral', address: 'General / Admiral [Surname]', note: 'Thường là Thứ trưởng Bộ Quốc phòng, Tổng Tham mưu trưởng' },
+      { group: 'general', nato: 'OF-8', vi: 'Trung tướng / Phó Đô đốc', en: 'Lieutenant General / Vice Admiral', address: 'General / Admiral [Surname]', note: 'Tư lệnh Quân khu, Quân chủng, Chủ nhiệm Tổng cục' },
+      { group: 'general', nato: 'OF-7', vi: 'Thiếu tướng / Chuẩn Đô đốc', en: 'Major General / Rear Admiral', address: 'General / Admiral [Surname]', note: 'Cục trưởng, Tư lệnh Binh chủng, Giám đốc Học viện' },
+      { group: 'field', nato: 'OF-5/6', vi: 'Đại tá', en: 'Senior Colonel (VPA — tương đương OF-5 Colonel NATO)', address: 'Colonel / Senior Colonel [Surname]', note: 'Hệ thống VPA có 4 cấp tá (Đại tá tương đương Senior Colonel)' },
+      { group: 'field', nato: 'OF-5', vi: 'Thượng tá', en: 'Senior Lieutenant Colonel (VPA — hệ thống 4 cấp tá)', address: 'Colonel [Surname]', note: 'Lữ đoàn trưởng, Trung đoàn trưởng, Phó Cục trưởng' },
+      { group: 'field', nato: 'OF-4', vi: 'Trung tá', en: 'Lieutenant Colonel / Commander (Navy)', address: 'Colonel / Commander [Surname]', note: 'Trong Hải quân quốc tế, cấp tương đương Trung tá là “Commander”' },
+      { group: 'field', nato: 'OF-3', vi: 'Thiếu tá', en: 'Major / Lieutenant Commander (Navy)', address: 'Major [Surname]', note: 'Tiểu đoàn trưởng, Sĩ quan tham mưu cấp phòng' },
+      { group: 'company', nato: 'OF-2', vi: 'Đại úy', en: 'Captain', address: 'Captain [Surname]', note: 'Lưu ý: Trong Hải quân Mỹ/Anh, “Captain” tương đương Đại tá Hải quân' },
+      { group: 'company', nato: 'OF-1', vi: 'Thượng úy', en: 'Senior Lieutenant', address: 'Lieutenant [Surname]', note: 'Sĩ quan liên lạc, phiên dịch, kỹ sư trẻ tại gian hàng' },
+      { group: 'company', nato: 'OF-1', vi: 'Trung úy', en: 'First Lieutenant', address: 'Lieutenant [Surname]', note: 'Gọi ngắn gọn là “Lieutenant” trong giao tiếp' },
+      { group: 'company', nato: 'OF-1', vi: 'Thiếu úy', en: 'Second Lieutenant', address: 'Lieutenant [Surname]', note: 'Sĩ quan mới tốt nghiệp học viện quân sự' },
+      { group: 'nco', nato: 'WO-1..5', vi: 'Chuẩn úy (Lịch sử VN / Quân đội Mỹ–Anh)', en: 'Warrant Officer / Officer Designate', address: 'Warrant Officer / Chief [Surname]', note: 'Bậc giữa Thượng sĩ và Thiếu úy (phổ biến trong quân đội Mỹ/Anh/NATO)' },
+      { group: 'nco', nato: 'WO/OR', vi: 'Quân nhân chuyên nghiệp (QNCN)', en: 'Professional Serviceman / Technical Warrant Officer', address: 'Chief / Specialist [Surname]', note: 'Chuyên gia kỹ thuật, lái xe khí tài, nhân viên chuyên môn dài hạn QĐND VN' },
+      { group: 'nco', nato: 'OR-7..9', vi: 'Thượng sĩ', en: 'Sergeant Major / Master Sergeant', address: 'Sergeant Major / Sergeant', note: 'Hạ sĩ quan cấp cao nhất; tương đương OR-7 đến OR-9 NATO' },
+      { group: 'nco', nato: 'OR-5', vi: 'Trung sĩ', en: 'Sergeant (Sgt)', address: 'Sergeant [Surname]', note: 'Tiểu đội trưởng, khẩu đội trưởng; tương đương OR-5 NATO' },
+      { group: 'nco', nato: 'OR-4', vi: 'Hạ sĩ', en: 'Corporal (Cpl)', address: 'Corporal [Surname]', note: 'Phó tiểu đội trưởng hoặc chiến sĩ chuyên môn; tương đương OR-4 NATO' },
+      { group: 'nco', nato: 'OR-2/3', vi: 'Binh nhất', en: 'Private First Class (PFC)', address: 'Private [Surname]', note: 'Chiến sĩ tại ngũ năm thứ hai; tương đương OR-2/OR-3 NATO' },
+      { group: 'nco', nato: 'OR-1', vi: 'Binh nhì', en: 'Private (Pvt) / Seaman / Airman', address: 'Private [Surname]', note: 'Chiến sĩ mới nhập ngũ (Hải quân: Seaman, Không quân: Airman)' }
     ];
 
 
@@ -1244,7 +1244,7 @@
       rpLog: [],
       rpFinished: false,
       rpShuffledTurns: [],
-      // Reference & Quiz
+      // Info Desk & V8 Field Ops
       idSubTab: 'handbook',
       idPhraseCat: 'all',
       idPhraseSearch: '',
@@ -1253,10 +1253,21 @@
       idChecklistDone: [],
       idHotlines: { desk1: '', desk2: '', desk3: '', security: '', firstaid: '', protocol: '', media: '', shuttle: '' },
       idLogs: [],
+      activeDesk: 'desk1',
+      selectedZone: 'hall_a',
+      selectedScheduleDay: 'd1',
+      liveScheduleNote: '',
+      activeMultiLang: 'ru',
+      idLogDeskFilter: 'all',
+      idLogPendingOnly: false,
+      // Roleplay filter (V9)
+      roleplayCat: 'all',
+      // Reference & Quiz
       refSubTab: 'ranks',
       rankFilter: 'all',
       unitFilter: 'all',
       acronymSearch: '',
+      quizTrack: 'all',
       quizLength: 10,
       quizPool: [],
       quizIndex: 0,
@@ -1274,12 +1285,42 @@
       bestQuizScore: null,
       bestQuizPct: null,
       bestQuizDetail: null,
+      bestQuizByTrack: {},
       customVocab: [],
       dailyProgress: { date: '', count: 0, ids: [] }
     };
 
     function getAllVocab() {
-      return [...BASE_VOCAB_DATA, ...state.customVocab];
+      const extra = (typeof V8_EXTRA_VOCAB !== 'undefined' && Array.isArray(V8_EXTRA_VOCAB)) ? V8_EXTRA_VOCAB : [];
+      return [...BASE_VOCAB_DATA, ...extra, ...state.customVocab];
+    }
+
+    function getAllRanks() {
+      const extra = (typeof V8_RANK_ADDITIONS !== 'undefined' && Array.isArray(V8_RANK_ADDITIONS)) ? V8_RANK_ADDITIONS : [];
+      return [...RANKS_DATA, ...extra];
+    }
+
+    function getAllRoleplays() {
+      const extra = (typeof V9_EXTRA_ROLEPLAYS !== 'undefined' && Array.isArray(V9_EXTRA_ROLEPLAYS)) ? V9_EXTRA_ROLEPLAYS : [];
+      const catMap = (typeof V9_ROLEPLAY_CAT_MAP !== 'undefined' && V9_ROLEPLAY_CAT_MAP) ? V9_ROLEPLAY_CAT_MAP : {};
+      return [...ROLEPLAY_SCENARIOS, ...extra].map(sc => ({
+        ...sc,
+        cat: sc.cat || catMap[sc.id] || 'liaison'
+      }));
+    }
+
+    function getAllQuiz() {
+      const roleMap = (typeof V9_EXISTING_QUIZ_ROLES !== 'undefined' && Array.isArray(V9_EXISTING_QUIZ_ROLES)) ? V9_EXISTING_QUIZ_ROLES : [];
+      const baseTagged = QUIZ_DATA.map((q, i) => ({ ...q, role: q.role || roleMap[i] || 'technical' }));
+      const extra = (typeof V9_EXTRA_QUIZ !== 'undefined' && Array.isArray(V9_EXTRA_QUIZ)) ? V9_EXTRA_QUIZ : [];
+      return [...baseTagged, ...extra];
+    }
+
+    function getShowcasePitches() {
+      if (typeof V9_SHOWCASE_PITCHES !== 'undefined' && Array.isArray(V9_SHOWCASE_PITCHES) && V9_SHOWCASE_PITCHES.length) {
+        return V9_SHOWCASE_PITCHES;
+      }
+      return (typeof SHOWCASE_PITCHES_2026 !== 'undefined' && Array.isArray(SHOWCASE_PITCHES_2026)) ? SHOWCASE_PITCHES_2026 : [];
     }
 
     function shuffleArray(arr) {
@@ -1323,7 +1364,13 @@
     function loadProgress() {
       try {
         const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('vn_defence_expo_2026_en_v1');
-        if (!raw) return;
+        if (!raw) {
+          // Auto-detect OS dark mode on first visit
+          if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            state.theme = 'dark';
+          }
+          return;
+        }
         const parsed = JSON.parse(raw);
         if (Array.isArray(parsed.masteredVocab)) state.masteredVocab = parsed.masteredVocab;
         if (Array.isArray(parsed.reviewVocab)) state.reviewVocab = parsed.reviewVocab;
@@ -1332,6 +1379,7 @@
         if (typeof parsed.bestQuizScore === 'number') state.bestQuizScore = parsed.bestQuizScore;
         if (typeof parsed.bestQuizPct === 'number') state.bestQuizPct = parsed.bestQuizPct;
         if (typeof parsed.bestQuizDetail === 'string') state.bestQuizDetail = parsed.bestQuizDetail;
+        if (parsed.bestQuizByTrack && typeof parsed.bestQuizByTrack === 'object') state.bestQuizByTrack = parsed.bestQuizByTrack;
         if (parsed.accent === 'en-US' || parsed.accent === 'en-GB') state.accent = parsed.accent;
         if (parsed.speechRate === 0.75 || parsed.speechRate === 1.0) state.speechRate = parsed.speechRate;
         if (parsed.theme === 'dark' || parsed.theme === 'light') state.theme = parsed.theme;
@@ -1342,6 +1390,9 @@
         if (Array.isArray(parsed.idPinnedPhrases)) state.idPinnedPhrases = parsed.idPinnedPhrases;
         if (parsed.idHotlines && typeof parsed.idHotlines === 'object') state.idHotlines = { ...state.idHotlines, ...parsed.idHotlines };
         if (Array.isArray(parsed.idLogs)) state.idLogs = parsed.idLogs;
+        if (['desk1', 'desk2', 'desk3'].includes(parsed.activeDesk)) state.activeDesk = parsed.activeDesk;
+        if (typeof parsed.liveScheduleNote === 'string') state.liveScheduleNote = parsed.liveScheduleNote;
+        if (['ru', 'zh', 'fr', 'ja', 'ko', 'ar'].includes(parsed.activeMultiLang)) state.activeMultiLang = parsed.activeMultiLang;
       } catch (e) {
         // Ignore storage restrictions
       }
@@ -1357,6 +1408,7 @@
           bestQuizScore: state.bestQuizScore,
           bestQuizPct: state.bestQuizPct,
           bestQuizDetail: state.bestQuizDetail,
+          bestQuizByTrack: state.bestQuizByTrack,
           accent: state.accent,
           speechRate: state.speechRate,
           theme: state.theme,
@@ -1366,7 +1418,10 @@
           idChecklistDone: state.idChecklistDone,
           idPinnedPhrases: state.idPinnedPhrases,
           idHotlines: state.idHotlines,
-          idLogs: state.idLogs
+          idLogs: state.idLogs,
+          activeDesk: state.activeDesk,
+          liveScheduleNote: state.liveScheduleNote,
+          activeMultiLang: state.activeMultiLang
         }));
       } catch (e) {
         // Ignore storage restrictions
@@ -1383,7 +1438,7 @@
     }
 
     function syncBodyScrollLock() {
-      const modalIds = ['reset-modal', 'custom-vocab-modal', 'global-search-modal', 'field-display-modal'];
+      const modalIds = ['reset-modal', 'custom-vocab-modal', 'global-search-modal', 'field-display-modal', 'field-mode-modal'];
       const anyOpen = modalIds.some(id => {
         const el = document.getElementById(id);
         return el && !el.classList.contains('hidden');
@@ -1432,7 +1487,7 @@
       window.speechSynthesis.onvoiceschanged = refreshVoicesCache;
     }
 
-    function speakText(text, overrideRate = null) {
+    function speakText(text, overrideRate = null, overrideLang = null) {
       if (!('speechSynthesis' in window)) {
         showToast('Trình duyệt hiện tại không hỗ trợ đọc âm thanh tự động.', 'warn');
         return;
@@ -1440,14 +1495,16 @@
       try {
         window.speechSynthesis.cancel();
         const utter = new SpeechSynthesisUtterance(text);
-        utter.lang = state.accent;
+        const lang = overrideLang || state.accent;
+        utter.lang = lang;
         utter.rate = overrideRate !== null ? overrideRate : state.speechRate;
         const voices = cachedVoices.length ? cachedVoices : (window.speechSynthesis.getVoices() || []);
-        const targetLang = state.accent.toLowerCase();
+        const targetLang = lang.toLowerCase();
+        const langPrefix = targetLang.split('-')[0];
         const preferred =
           voices.find(v => v.lang && v.lang.toLowerCase() === targetLang && /samantha|daniel|google|natural|enhanced/i.test(v.name)) ||
           voices.find(v => v.lang && v.lang.toLowerCase().startsWith(targetLang)) ||
-          voices.find(v => v.lang && v.lang.toLowerCase().startsWith('en'));
+          voices.find(v => v.lang && v.lang.toLowerCase().startsWith(langPrefix));
         if (preferred) utter.voice = preferred;
         window.speechSynthesis.speak(utter);
       } catch (e) {
@@ -1455,18 +1512,59 @@
       }
     }
 
-    /* Field Display Card (1-tap fullscreen high-contrast for noisy airfield) */
+    /* Field Display Card (1-tap fullscreen + 180° flip + Quick Slate + Wake Lock + RTL) */
     let activeFieldDisplayText = '';
-    function openFieldDisplay(enText, viText, badgeText) {
+    let activeFieldDisplayLang = null;
+    let wakeLockSentinel = null;
+
+    async function requestScreenWakeLock() {
+      try {
+        if ('wakeLock' in navigator && navigator.wakeLock && !wakeLockSentinel) {
+          wakeLockSentinel = await navigator.wakeLock.request('screen');
+          wakeLockSentinel.addEventListener('release', () => { wakeLockSentinel = null; });
+        }
+      } catch (e) { /* Gracefully ignore if unsupported or low battery */ }
+    }
+
+    function releaseScreenWakeLock() {
+      try {
+        if (wakeLockSentinel) {
+          wakeLockSentinel.release();
+          wakeLockSentinel = null;
+        }
+      } catch (e) {}
+    }
+
+    function openFieldDisplay(enText, viText, badgeText, opts = {}) {
       activeFieldDisplayText = enText || '';
+      activeFieldDisplayLang = opts.lang || null;
       const modal = document.getElementById('field-display-modal');
       if (!modal) return;
-      document.getElementById('field-display-en').textContent = enText || '';
+      modal.classList.remove('is-flipped-180');
+      const flipLabel = document.querySelector('#field-display-flip-btn span');
+      if (flipLabel) flipLabel.textContent = 'Xoay 180°';
+      const enEl = document.getElementById('field-display-en');
+      enEl.textContent = enText || '';
+      enEl.setAttribute('dir', opts.rtl ? 'rtl' : 'ltr');
       document.getElementById('field-display-vi').textContent = viText || '';
       document.getElementById('field-display-badge').textContent = badgeText || 'VN Defence Expo 2026 • Information';
+      const slateBar = document.getElementById('field-display-slate-bar');
+      if (slateBar) slateBar.classList.add('hidden');
       modal.classList.remove('hidden');
       syncBodyScrollLock();
+      requestScreenWakeLock();
       refreshIcons();
+    }
+
+    function closeFieldDisplayModal() {
+      const modal = document.getElementById('field-display-modal');
+      if (!modal) return;
+      modal.classList.add('hidden');
+      modal.classList.remove('is-flipped-180');
+      const flipLabel = document.querySelector('#field-display-flip-btn span');
+      if (flipLabel) flipLabel.textContent = 'Xoay 180°';
+      releaseScreenWakeLock();
+      syncBodyScrollLock();
     }
 
     /* Quick Speech Pronunciation Practice (Web Speech Recognition) */
@@ -1517,7 +1615,7 @@
     function copyText(text) {
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(text).then(() => {
-          showToast('Đã sao chép mẫu câu tiếng Anh!', 'success');
+          showToast('Đã sao chép vào bộ nhớ tạm!', 'success');
         }).catch(() => fallbackCopy(text));
       } else {
         fallbackCopy(text);
@@ -1534,7 +1632,7 @@
         ta.select();
         document.execCommand('copy');
         ta.remove();
-        showToast('Đã sao chép mẫu câu tiếng Anh!', 'success');
+        showToast('Đã sao chép vào bộ nhớ tạm!', 'success');
       } catch (e) {
         showToast('Không thể sao chép tự động.', 'warn');
       }
@@ -1549,17 +1647,36 @@
         .replace(/'/g, '&#39;');
     }
 
+    function extractPhoneDigits(str) {
+      const cleaned = String(str || '').replace(/[^0-9+]/g, '');
+      return cleaned.length >= 3 ? cleaned : '';
+    }
+
     function updateCountdown() {
       const el = document.getElementById('expo-countdown-text');
       if (!el) return;
+      const nowMs = Date.now();
       const opening = new Date('2026-12-10T09:00:00+07:00').getTime();
       const closing = new Date('2026-12-13T15:00:00+07:00').getTime();
-      const now = Date.now();
-      if (now < opening) {
-        const diffDays = Math.ceil((opening - now) / (1000 * 60 * 60 * 24));
+      if (nowMs < opening) {
+        const diffDays = Math.ceil((opening - nowMs) / (1000 * 60 * 60 * 24));
         el.textContent = `Còn ${diffDays} ngày tới Khai mạc`;
-      } else if (now <= closing) {
-        el.textContent = 'Đang diễn ra tại Sân bay Gia Lâm';
+      } else if (nowMs <= closing) {
+        // Live Hanoi GMT+7 schedule-aware status during Expo days
+        const vnDate = new Date(nowMs + 7 * 3600 * 1000);
+        const day = vnDate.getUTCDate();
+        const hr = vnDate.getUTCHours();
+        const min = vnDate.getUTCMinutes();
+        const closeHr = day === 13 ? 15 : 17;
+        const modeLabel = (day === 10 || day === 11) ? 'Ngày Thương mại' : (day === 13 ? 'Ngày cuối (Đóng 15:00)' : 'Mở cửa tự do');
+        const minsLeft = (closeHr * 60) - (hr * 60 + min);
+        if (minsLeft > 0 && hr >= 8) {
+          const hL = Math.floor(minsLeft / 60);
+          const mL = minsLeft % 60;
+          el.textContent = `Hôm nay ${day}/12 • ${modeLabel} • Còn ${hL}h${String(mL).padStart(2, '0')}p`;
+        } else {
+          el.textContent = `Đang diễn ra (${day}/12 • ${modeLabel})`;
+        }
       } else {
         el.textContent = 'Triển lãm 2026 • Kho ôn luyện';
       }
@@ -1591,11 +1708,11 @@
             `).join('')}
           </div>
           ${customSection}
-          <h2 style="font-size: 14px; font-weight: 700; border-bottom: 1px solid #cbd5e1; padding-bottom: 4px; margin-bottom: 8px;">3. Bảng Quân hàm &amp; Xưng hô nhanh</h2>
+          <h2 style="font-size: 14px; font-weight: 700; border-bottom: 1px solid #cbd5e1; padding-bottom: 4px; margin-bottom: 8px;">3. Bảng Quân hàm &amp; Xưng hô nhanh (VN + Hải quân + OF-6)</h2>
           <table style="width: 100%; border-collapse: collapse; font-size: 10px; margin-bottom: 14px;">
-            <thead><tr style="background: #f1f5f9;"><th style="border: 1px solid #cbd5e1; padding: 4px; text-align: left;">Việt Nam</th><th style="border: 1px solid #cbd5e1; padding: 4px; text-align: left;">Tiếng Anh</th><th style="border: 1px solid #cbd5e1; padding: 4px; text-align: left;">Xưng hô</th></tr></thead>
+            <thead><tr style="background: #f1f5f9;"><th style="border: 1px solid #cbd5e1; padding: 4px; text-align: left;">Việt Nam / Quốc tế</th><th style="border: 1px solid #cbd5e1; padding: 4px; text-align: center;">NATO</th><th style="border: 1px solid #cbd5e1; padding: 4px; text-align: left;">Tiếng Anh</th><th style="border: 1px solid #cbd5e1; padding: 4px; text-align: left;">Xưng hô</th></tr></thead>
             <tbody>
-              ${RANKS_DATA.map(r => `<tr><td style="border: 1px solid #cbd5e1; padding: 3px 4px;">${escapeHtml(r.vi)}</td><td style="border: 1px solid #cbd5e1; padding: 3px 4px;">${escapeHtml(r.en)}</td><td style="border: 1px solid #cbd5e1; padding: 3px 4px;">${escapeHtml(r.address)}</td></tr>`).join('')}
+              ${getAllRanks().map(r => `<tr><td style="border: 1px solid #cbd5e1; padding: 3px 4px;">${escapeHtml(r.vi)}</td><td style="border: 1px solid #cbd5e1; padding: 3px 4px; text-align: center;">${escapeHtml(r.nato || '')}</td><td style="border: 1px solid #cbd5e1; padding: 3px 4px;">${escapeHtml(r.en)}</td><td style="border: 1px solid #cbd5e1; padding: 3px 4px;">${escapeHtml(r.address)}</td></tr>`).join('')}
             </tbody>
           </table>
           <h2 style="font-size: 14px; font-weight: 700; border-bottom: 1px solid #cbd5e1; padding-bottom: 4px; margin-bottom: 8px;">4. Bảng chữ cái Phiên âm NATO</h2>
@@ -1663,10 +1780,11 @@
       });
 
       document.querySelectorAll('.ios-tab').forEach(btn => {
-        const active = btn.dataset.tab === tabId;
+        const isStudyGroup = btn.dataset.studyGroup === 'true';
+        const active = isStudyGroup ? (tabId === 'vocab' || tabId === 'phrases') : (btn.dataset.tab === tabId);
         btn.className = active
-          ? 'ios-tab flex flex-col items-center justify-center py-1 rounded-xl text-[10px] font-bold gap-0.5 text-amber-600 dark:text-amber-400 transition'
-          : 'ios-tab flex flex-col items-center justify-center py-1 rounded-xl text-[10px] font-medium gap-0.5 text-slate-500 dark:text-slate-400 transition';
+          ? 'ios-tab flex flex-col items-center justify-center py-1 rounded-xl text-[11px] font-bold gap-0.5 text-amber-600 dark:text-amber-400 transition'
+          : 'ios-tab flex flex-col items-center justify-center py-1 rounded-xl text-[11px] font-medium gap-0.5 text-slate-500 dark:text-slate-400 transition';
       });
 
       const mobileMenu = document.getElementById('mobile-menu');
@@ -1713,20 +1831,29 @@
     function renderOverview() {
       updateCountdown();
       const totalVocab = getAllVocab().length;
+      const totalRp = getAllRoleplays().length || 1;
+      const totalQuiz = getAllQuiz().length || 1;
+      const totalPitches = getShowcasePitches().length;
       const masteredCount = state.masteredVocab.length;
       const savedCount = state.bookmarkedPhrases.length + state.idPinnedPhrases.length;
       const rpDone = Object.keys(state.completedRoleplays).length;
-      const quizPct = state.bestQuizPct !== null ? state.bestQuizPct : (state.bestQuizScore !== null ? Math.round((state.bestQuizScore / QUIZ_DATA.length) * 100) : 0);
+      const quizPct = state.bestQuizPct !== null ? state.bestQuizPct : (state.bestQuizScore !== null ? Math.round((state.bestQuizScore / totalQuiz) * 100) : 0);
 
       const readiness = Math.round(
         (totalVocab > 0 ? (masteredCount / totalVocab) * 50 : 0) +
-        (rpDone / ROLEPLAY_SCENARIOS.length) * 25 +
-        (quizPct / 100) * 25
+        (Math.min(rpDone, totalRp) / totalRp) * 25 +
+        (Math.min(quizPct, 100) / 100) * 25
       );
 
       document.getElementById('overview-readiness-pct').textContent = `${readiness}%`;
       document.getElementById('overview-readiness-bar').style.width = `${readiness}%`;
       document.getElementById('overview-readiness-detail').textContent = `${masteredCount}/${totalVocab} thuật ngữ đã thuộc`;
+
+      const summaryEl = document.getElementById('hero-summary-counts');
+      if (summaryEl) {
+        const mlCount = typeof MULTILINGUAL_CARDS !== 'undefined' ? MULTILINGUAL_CARDS.length : 12;
+        summaryEl.textContent = `${totalVocab} thuật ngữ (16 chuyên ngành), ${PHRASES_DATA.length + INFODESK_PHRASES.length} mẫu câu, ${totalRp} Role-play, ${totalQuiz} câu Quiz theo vai trò, ${totalPitches} Elevator Pitch khí tài VN 2026 & ${mlCount} thẻ 6 ngôn ngữ`;
+      }
 
       const dailyCount = Math.min(getDailyCount(), 10);
       document.getElementById('daily-goal-text').textContent = `${dailyCount} / 10`;
@@ -1734,8 +1861,8 @@
 
       document.getElementById('stat-vocab').textContent = `${masteredCount} / ${totalVocab}`;
       document.getElementById('stat-phrases').textContent = `${savedCount} / ${PHRASES_DATA.length + INFODESK_PHRASES.length}`;
-      document.getElementById('stat-roleplay').textContent = `${rpDone} / ${ROLEPLAY_SCENARIOS.length}`;
-      document.getElementById('stat-quiz').textContent = state.bestQuizDetail ? state.bestQuizDetail : (state.bestQuizScore !== null ? `${state.bestQuizScore} / ${QUIZ_DATA.length}` : 'Chưa thi');
+      document.getElementById('stat-roleplay').textContent = `${rpDone} / ${totalRp}`;
+      document.getElementById('stat-quiz').textContent = state.bestQuizDetail ? state.bestQuizDetail : (state.bestQuizScore !== null ? `${state.bestQuizScore} / ${totalQuiz}` : 'Chưa thi');
     }
 
     /* ===================== TAB 2: VOCABULARY, FLASHCARDS & LISTENING ===================== */
@@ -1941,12 +2068,15 @@
             const catLabel = (VOCAB_CATEGORIES.find(c => c.id === item.cat) || {}).label || '';
             const isCustom = item.cat === 'custom';
             return `
-              <div class="bg-white rounded-2xl border ${mastered ? 'border-emerald-300 bg-emerald-50/20' : inReview ? 'border-orange-300 bg-orange-50' : 'border-slate-200'} shadow-sm p-5 flex flex-col justify-between gap-4 hover:shadow-md transition">
+              <div id="vocab-card-${item.id}" class="bg-white rounded-2xl border ${mastered ? 'border-emerald-300 bg-emerald-50/20' : inReview ? 'border-orange-300 bg-orange-50' : 'border-slate-200'} shadow-sm p-5 flex flex-col justify-between gap-4 hover:shadow-md transition">
                 <div class="space-y-2.5">
                   <div class="flex items-start justify-between gap-2">
                     <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full ${isCustom ? 'bg-amber-100 text-amber-800' : 'bg-slate-100 text-slate-600'}">${escapeHtml(catLabel)}</span>
                     <div class="flex items-center gap-1">
                       ${isCustom ? `<button type="button" data-delete-vocab="${item.id}" class="p-1.5 rounded-lg bg-red-50 hover:bg-red-100 text-red-600 transition" title="Xóa từ tự thêm"><i data-lucide="trash-2" class="w-3.5 h-3.5"></i></button>` : ''}
+                      <button type="button" data-field-vocab="${item.id}" class="p-1.5 rounded-lg bg-amber-100/80 hover:bg-amber-500 hover:text-navy-950 text-amber-900 transition" title="Phóng to giơ màn hình">
+                        <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+                      </button>
                       <button type="button" data-speak-vocab="${item.id}" class="p-1.5 rounded-lg bg-slate-100 hover:bg-amber-100 text-navy-900 transition" title="Nghe phát âm">
                         <i data-lucide="volume-2" class="w-4 h-4"></i>
                       </button>
@@ -2129,13 +2259,15 @@
       refreshIcons();
     }
 
-    /* ===================== TAB 4: ROLE-PLAY SIMULATOR ===================== */
+    /* ===================== TAB 4: ROLE-PLAY SIMULATOR (14 SCENARIOS) ===================== */
     function startRoleplay(scenarioId) {
+      const allRp = getAllRoleplays();
       state.activeRoleplayId = scenarioId;
       state.rpTurnIndex = 0;
       state.rpScore = 0;
       state.rpFinished = false;
-      const sc = ROLEPLAY_SCENARIOS.find(s => s.id === scenarioId) || ROLEPLAY_SCENARIOS[0];
+      const sc = allRp.find(s => s.id === scenarioId) || allRp[0];
+      state.activeRoleplayId = sc.id;
       // Shuffle options for each turn so users never memorize position A/B/C
       state.rpShuffledTurns = sc.turns.map(t => ({
         partnerText: t.partnerText,
@@ -2150,10 +2282,11 @@
 
     function chooseRoleplayOption(optIndex) {
       if (state.rpFinished) return;
-      const sc = ROLEPLAY_SCENARIOS.find(s => s.id === state.activeRoleplayId);
+      const allRp = getAllRoleplays();
+      const sc = allRp.find(s => s.id === state.activeRoleplayId);
       const turn = state.rpShuffledTurns[state.rpTurnIndex];
-      const opt = turn.options[optIndex];
-      if (!opt) return;
+      const opt = turn && turn.options[optIndex];
+      if (!sc || !opt) return;
 
       state.rpScore += opt.score;
       state.rpLog.push({
@@ -2187,24 +2320,41 @@
     }
 
     function renderRoleplay() {
+      const allRp = getAllRoleplays();
+      const catPillsEl = document.getElementById('roleplay-cat-pills');
+      if (catPillsEl && typeof V9_ROLEPLAY_CATS !== 'undefined') {
+        catPillsEl.innerHTML = V9_ROLEPLAY_CATS.map(c => {
+          const active = state.roleplayCat === c.id;
+          return `<button type="button" data-rpcat="${c.id}" class="px-3 py-1.5 rounded-full text-xs font-semibold transition ${
+            active ? 'bg-navy-900 text-amber-300 shadow-sm' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+          }">${escapeHtml(c.label)}</button>`;
+        }).join('');
+      }
+
+      const visibleRp = allRp.filter(sc => state.roleplayCat === 'all' || sc.cat === state.roleplayCat);
       const cardsEl = document.getElementById('roleplay-scenario-cards');
-      cardsEl.innerHTML = ROLEPLAY_SCENARIOS.map(sc => {
+      const newIds = new Set(['rp11', 'rp12', 'rp13', 'rp14']);
+      cardsEl.innerHTML = visibleRp.map(sc => {
         const active = sc.id === state.activeRoleplayId;
         const best = state.completedRoleplays[sc.id];
+        const isNew = newIds.has(sc.id);
         return `
           <button type="button" data-select-rp="${sc.id}" class="text-left p-4 rounded-xl border transition ${
             active ? 'border-amber-500 bg-amber-50/50 ring-2 ring-amber-500/20' : 'border-slate-200 hover:border-slate-300 bg-white'
           }">
             <div class="flex items-center justify-between gap-2 mb-1.5">
-              <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700">${escapeHtml(sc.role)}</span>
-              ${best !== undefined ? `<span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700">${best}/${sc.turns.length * 10}</span>` : ''}
+              <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700 truncate">${escapeHtml(sc.role)}</span>
+              <div class="flex items-center gap-1 shrink-0">
+                ${isNew ? '<span class="text-[10px] font-extrabold px-1.5 py-0.5 rounded-full bg-crimson-700 text-amber-200">MỚI</span>' : ''}
+                ${best !== undefined ? `<span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700">${best}/${sc.turns.length * 10}</span>` : ''}
+              </div>
             </div>
-            <div class="font-bold text-sm text-navy-900">${escapeHtml(sc.title)}</div>
+            <div class="font-bold text-sm text-navy-900 leading-snug">${escapeHtml(sc.title)}</div>
           </button>
         `;
       }).join('');
 
-      const sc = ROLEPLAY_SCENARIOS.find(s => s.id === state.activeRoleplayId) || ROLEPLAY_SCENARIOS[0];
+      const sc = allRp.find(s => s.id === state.activeRoleplayId) || allRp[0];
       if (state.rpShuffledTurns.length === 0) {
         startRoleplay(sc.id);
         return;
@@ -2286,14 +2436,25 @@
       refreshIcons();
     }
 
-    /* ===================== TAB 5: RANKS, ACRONYMS & QUIZ ===================== */
+    /* ===================== TAB 5: RANKS, ACRONYMS & QUIZ (80 ROLE-BASED) ===================== */
     function initQuiz(customList = null) {
-      const source = customList || shuffleArray(QUIZ_DATA).slice(0, state.quizLength);
+      let source;
+      if (customList) {
+        source = customList;
+      } else {
+        const allQ = getAllQuiz();
+        const filtered = state.quizTrack === 'all' ? allQ : allQ.filter(q => q.role === state.quizTrack);
+        const pool = filtered.length ? filtered : allQ;
+        const targetCount = state.quizLength === 'all' ? pool.length : Math.min(Number(state.quizLength) || 10, pool.length);
+        source = shuffleArray(pool).slice(0, targetCount);
+      }
       state.quizPool = source.map(q => {
         const indexed = q.options.map((text, idx) => ({ text, isCorrect: idx === q.ans }));
         const shuffledOpts = shuffleArray(indexed);
         return {
           q: q.q,
+          role: q.role || 'technical',
+          speak: q.speak || null,
           options: shuffledOpts.map(o => o.text),
           ans: shuffledOpts.findIndex(o => o.isCorrect),
           exp: q.exp,
@@ -2347,6 +2508,113 @@
         `).join('');
         grid.dataset.built = '1';
       }
+
+      // Cross-Cultural Protocol Guide (37 Countries)
+      const ccGrid = document.getElementById('cross-cultural-grid');
+      if (ccGrid && !ccGrid.dataset.built && typeof CROSS_CULTURAL_GUIDE !== 'undefined') {
+        ccGrid.innerHTML = CROSS_CULTURAL_GUIDE.map(c => `
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2.5 flex flex-col justify-between">
+            <div class="space-y-2">
+              <div class="font-bold text-sm text-navy-900 flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-navy-900 text-amber-400 flex items-center justify-center shrink-0"><i data-lucide="${escapeHtml(c.icon)}" class="w-4 h-4"></i></span>
+                <span>${escapeHtml(c.region)}</span>
+              </div>
+              <ul class="list-disc pl-5 space-y-1 text-xs text-slate-700 leading-relaxed">
+                ${c.dos.map(d => `<li>${escapeHtml(d)}</li>`).join('')}
+              </ul>
+            </div>
+            <div class="p-2.5 rounded-lg bg-red-50 border border-red-200 text-[11px] text-red-800">
+              <strong>Lưu ý tránh:</strong> ${escapeHtml(c.avoid)}
+            </div>
+          </div>
+        `).join('');
+        ccGrid.dataset.built = '1';
+      }
+
+      // 10 VN 2026 Showcase 30-Second Elevator Pitches (With SVG Blueprint, Specs, Security Note & Clickable Terms)
+      const spGrid = document.getElementById('showcase-pitches-grid');
+      const pitches = getShowcasePitches();
+      if (spGrid && !spGrid.dataset.built && pitches.length) {
+        spGrid.innerHTML = pitches.map(sp => `
+          <div id="pitch-card-${escapeHtml(sp.id)}" class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-3 flex flex-col justify-between">
+            <div class="space-y-2.5">
+              <div class="flex items-start justify-between gap-2">
+                <div class="space-y-0.5 min-w-0">
+                  <span class="inline-block text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-navy-900 text-amber-300">${escapeHtml(sp.tag)}</span>
+                  <div class="font-bold text-sm text-navy-900 leading-snug pt-0.5">${escapeHtml(sp.title)}</div>
+                  ${sp.maker ? `<div class="text-[11px] text-slate-500 font-medium">${escapeHtml(sp.maker)}</div>` : ''}
+                </div>
+              </div>
+              ${sp.svg ? `<div class="rounded-lg overflow-hidden border border-slate-700/60 shadow-inner">${sp.svg}</div>` : ''}
+              ${Array.isArray(sp.specs) && sp.specs.length ? `
+                <div class="flex flex-wrap gap-1.5">
+                  ${sp.specs.map(s => `<span class="px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[11px] font-semibold text-navy-900">${escapeHtml(s)}</span>`).join('')}
+                </div>
+              ` : ''}
+              <div class="text-xs text-slate-900 leading-relaxed font-medium bg-white p-3 rounded-lg border border-slate-200/80">“${escapeHtml(sp.en)}”</div>
+              <div class="text-[11px] text-slate-600 italic leading-relaxed">${escapeHtml(sp.vi)}</div>
+              ${Array.isArray(sp.terms) && sp.terms.length ? `
+                <div class="flex flex-wrap items-center gap-1.5 pt-0.5">
+                  <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Từ khóa:</span>
+                  ${sp.terms.map(t => `
+                    <button type="button" data-speak-term="${escapeHtml(t.en)}" class="px-2 py-0.5 rounded-full bg-amber-100/80 hover:bg-amber-500 hover:text-navy-950 text-amber-900 text-[11px] font-semibold transition flex items-center gap-1" title="Bấm để nghe: ${escapeHtml(t.en)}">
+                      <i data-lucide="volume-2" class="w-3 h-3"></i>${escapeHtml(t.en)} <span class="opacity-75">(${escapeHtml(t.vi)})</span>
+                    </button>
+                  `).join('')}
+                </div>
+              ` : ''}
+              ${sp.secNote ? `
+                <div class="p-2 rounded-lg bg-amber-50 border border-amber-200 text-[11px] text-amber-900 leading-relaxed">
+                  <strong>Lưu ý thuyết minh &amp; bảo mật:</strong> ${escapeHtml(sp.secNote)}
+                </div>
+              ` : ''}
+            </div>
+            <div class="flex flex-wrap items-center justify-end gap-1.5 pt-2 border-t border-slate-200/80">
+              <button type="button" data-speak-pitch="${sp.id}" class="px-2.5 py-1.5 rounded-lg bg-navy-900 hover:bg-navy-800 text-white text-[11px] font-semibold flex items-center gap-1 transition">
+                <i data-lucide="volume-2" class="w-3.5 h-3.5 text-amber-400"></i>Nghe 1.0x
+              </button>
+              <button type="button" data-slow-pitch="${sp.id}" class="px-2.5 py-1.5 rounded-lg bg-white hover:bg-slate-100 text-navy-900 border border-slate-200 text-[11px] font-semibold flex items-center gap-1 transition">
+                <i data-lucide="snail" class="w-3.5 h-3.5 text-amber-600"></i>0.75x
+              </button>
+              <button type="button" data-practice-pitch="${sp.id}" class="px-2.5 py-1.5 rounded-lg bg-white hover:bg-emerald-50 text-emerald-800 border border-emerald-200 text-[11px] font-semibold flex items-center gap-1 transition">
+                <i data-lucide="mic" class="w-3.5 h-3.5"></i>Tập nói
+              </button>
+              <button type="button" data-field-pitch="${sp.id}" class="px-2.5 py-1.5 rounded-lg bg-amber-100 hover:bg-amber-500 hover:text-navy-950 text-amber-900 text-[11px] font-bold flex items-center gap-1 transition" title="Giơ thẻ toàn màn hình">
+                <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>Giơ thẻ
+              </button>
+            </div>
+          </div>
+        `).join('');
+        spGrid.dataset.built = '1';
+      }
+
+      // 10 Military & Diplomatic Pronunciation Traps
+      const trapGrid = document.getElementById('pronunciation-traps-grid');
+      if (trapGrid && !trapGrid.dataset.built && typeof V9_PRONUNCIATION_TRAPS !== 'undefined') {
+        trapGrid.innerHTML = V9_PRONUNCIATION_TRAPS.map((t, idx) => `
+          <div id="trap-card-${idx}" class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex flex-col justify-between gap-2">
+            <div class="flex items-start justify-between gap-2">
+              <div class="min-w-0">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="font-extrabold text-sm text-navy-900">${escapeHtml(t.term)}</span>
+                  <span class="text-xs font-mono text-amber-800 bg-amber-100/80 px-2 py-0.5 rounded-md">${escapeHtml(t.ipa)}</span>
+                </div>
+                <div class="text-xs font-semibold text-slate-600 mt-0.5">${escapeHtml(t.vi)}</div>
+              </div>
+              <div class="flex items-center gap-1 shrink-0">
+                <button type="button" data-speak-trap="${escapeHtml(t.term)}" class="px-2 py-1 rounded-lg bg-navy-900 hover:bg-navy-800 text-amber-300 text-[11px] font-bold flex items-center gap-1 transition" title="Nghe giọng Mỹ (US)">
+                  <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>US
+                </button>
+                <button type="button" data-speak-trap-uk="${escapeHtml(t.term)}" class="px-2 py-1 rounded-lg bg-white hover:bg-amber-100 text-navy-900 border border-slate-200 text-[11px] font-bold transition" title="Nghe giọng Anh (UK)">UK</button>
+              </div>
+            </div>
+            <div class="text-[11px] text-red-800 bg-red-50 border border-red-200/80 rounded-lg px-2.5 py-1.5 leading-relaxed">
+              <strong>Lưu ý phát âm:</strong> ${escapeHtml(t.trap)}
+            </div>
+          </div>
+        `).join('');
+        trapGrid.dataset.built = '1';
+      }
     }
 
 
@@ -2355,19 +2623,237 @@
       document.querySelectorAll('.id-subtab').forEach(btn => {
         const active = btn.dataset.idtab === state.idSubTab;
         btn.className = active
-          ? 'id-subtab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition flex items-center gap-1.5 bg-navy-900 text-amber-300 shadow-sm'
-          : 'id-subtab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition flex items-center gap-1.5 text-slate-600 hover:bg-slate-100';
+          ? 'id-subtab shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition flex items-center gap-1.5 bg-navy-900 text-amber-300 shadow-sm'
+          : 'id-subtab shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition flex items-center gap-1.5 text-slate-600 hover:bg-slate-100';
       });
-      ['handbook', 'phrases', 'sos', 'drill', 'log'].forEach(k => {
+      ['handbook', 'schedule_map', 'phrases', 'sos', 'multilang', 'drill', 'log'].forEach(k => {
         const p = document.getElementById('id-panel-' + k);
         if (p) p.classList.toggle('hidden', state.idSubTab !== k);
       });
 
       if (state.idSubTab === 'handbook') renderInfoDeskChecklist();
+      if (state.idSubTab === 'schedule_map') renderInfoDeskScheduleMap();
       if (state.idSubTab === 'phrases') renderInfoDeskPhrases();
       if (state.idSubTab === 'sos') renderInfoDeskSos();
+      if (state.idSubTab === 'multilang') renderInfoDeskMultiLang();
       if (state.idSubTab === 'log') renderInfoDeskLog();
       refreshIcons();
+    }
+
+    function syncShiftLogDeskSelect() {
+      const sel = document.getElementById('id-log-desk');
+      if (!sel) return;
+      const map = { desk1: 'Quầy 1', desk2: 'Quầy 2', desk3: 'Quầy 3' };
+      if (map[state.activeDesk]) sel.value = map[state.activeDesk];
+    }
+
+    function renderInfoDeskScheduleMap() {
+      syncShiftLogDeskSelect();
+      // 1. Active Desk Selector Buttons
+      document.querySelectorAll('.desk-selector-btn').forEach(btn => {
+        const active = btn.dataset.activeDesk === state.activeDesk;
+        btn.className = active
+          ? 'desk-selector-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-navy-900 text-amber-300 shadow-sm transition'
+          : 'desk-selector-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-navy-900 transition';
+      });
+
+      // 2. Interactive Offline SVG Map of Gia Lam Airport Expo 2026
+      const mapWrap = document.getElementById('venue-map-svg-wrap');
+      if (mapWrap && typeof VENUE_ZONES_2026 !== 'undefined') {
+        const desks = [
+          { id: 'desk1', label: 'Q1', cx: 155, cy: 265 },
+          { id: 'desk2', label: 'Q2', cx: 340, cy: 172 },
+          { id: 'desk3', label: 'Q3', cx: 370, cy: 292 }
+        ];
+        const zonesSvg = VENUE_ZONES_2026.map(z => {
+          const isSel = z.id === state.selectedZone;
+          const cx = z.svg.x + z.svg.w / 2;
+          const cy = z.svg.y + z.svg.h / 2;
+          return `
+            <g class="venue-zone-group ${isSel ? 'is-selected' : ''}" data-select-zone="${z.id}" role="button" tabindex="0" aria-label="${escapeHtml(z.vi)}">
+              <rect x="${z.svg.x}" y="${z.svg.y}" width="${z.svg.w}" height="${z.svg.h}" rx="10" fill="${z.svg.fill}" fill-opacity="${isSel ? '0.98' : '0.84'}" stroke="${isSel ? '#FBBF24' : '#FFFFFF'}" stroke-width="${isSel ? '3.5' : '1.5'}"/>
+              <text x="${cx}" y="${cy + 4}" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="700" font-family="-apple-system, sans-serif">${escapeHtml(z.short)}</text>
+            </g>
+          `;
+        }).join('');
+        const desksSvg = desks.map(d => {
+          const isMe = d.id === state.activeDesk;
+          return `
+            <g data-active-desk="${d.id}" style="cursor:pointer;">
+              ${isMe ? `<circle cx="${d.cx}" cy="${d.cy}" r="18" fill="#FBBF24" fill-opacity="0.32" stroke="#FBBF24" stroke-width="1.5"/>` : ''}
+              <circle cx="${d.cx}" cy="${d.cy}" r="12" fill="${isMe ? '#F59E0B' : '#0E2416'}" stroke="#FDE68A" stroke-width="2"/>
+              <text x="${d.cx}" y="${d.cy + 4}" text-anchor="middle" fill="${isMe ? '#0E2416' : '#FDE68A'}" font-size="10" font-weight="800">${d.label}</text>
+            </g>
+          `;
+        }).join('');
+        mapWrap.innerHTML = `
+          <svg viewBox="0 0 680 390" class="w-full h-auto min-w-[460px] rounded-xl bg-slate-900/95 border border-slate-700" aria-label="Sơ đồ mô phỏng Sân bay Gia Lâm 2026">
+            <defs>
+              <pattern id="mapGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+                <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(251,191,36,0.08)" stroke-width="1"/>
+              </pattern>
+            </defs>
+            <rect width="680" height="390" fill="#0E2016"/>
+            <rect width="680" height="390" fill="url(#mapGrid)"/>
+            <!-- Runway & Main Pedestrian Spine Illustration -->
+            <line x1="26" y1="364" x2="654" y2="364" stroke="rgba(148,163,184,0.35)" stroke-width="8" stroke-dasharray="18 12"/>
+            <text x="340" y="380" text-anchor="middle" fill="#94A3B8" font-size="9" font-weight="700" letter-spacing="1.2">TRỤC ĐƯỜNG BĂNG SÂN BAY GIA LÂM • KHU BAY CHÀO MỪNG &amp; SÂN ĐỖ KHÍ TÀI</text>
+            <path d="M 155 265 L 340 172 L 370 292 Z" fill="none" stroke="rgba(251,191,36,0.45)" stroke-width="2" stroke-dasharray="5 4"/>
+            <text x="530" y="38" fill="#94A3B8" font-size="10" font-weight="700">SÂN BAY GIA LÂM • SƠ ĐỒ PHÂN KHU</text>
+            <text x="530" y="54" fill="#FCD34D" font-size="9.5">BẮC ↑ (Phía VIP &amp; Báo chí)</text>
+            ${zonesSvg}
+            ${desksSvg}
+          </svg>
+        `;
+      }
+
+      // 3. Selected Zone Detail & Turn-by-Turn Direction from Active Desk
+      const detailEl = document.getElementById('venue-zone-detail');
+      if (detailEl && typeof VENUE_ZONES_2026 !== 'undefined') {
+        const zone = VENUE_ZONES_2026.find(z => z.id === state.selectedZone) || VENUE_ZONES_2026[0];
+        const deskNames = { desk1: 'Quầy 1 (Cổng A)', desk2: 'Quầy 2 (Nhà chính)', desk3: 'Quầy 3 (Ngoài trời)' };
+        const dir = zone.dirs[state.activeDesk] || zone.dirs.desk1;
+        detailEl.innerHTML = `
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900">Đang trực: ${escapeHtml(deskNames[state.activeDesk])}</span>
+                <h4 class="font-extrabold text-base text-navy-900 mt-1.5">${escapeHtml(zone.vi)}</h4>
+                <div class="text-xs font-semibold text-slate-600">${escapeHtml(zone.en)}</div>
+              </div>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed">${escapeHtml(zone.descVi)}</p>
+            <div class="p-3.5 rounded-xl bg-navy-900 text-white space-y-2">
+              <div class="text-[10px] uppercase tracking-wider text-amber-300 font-bold">Câu chỉ đường chuẩn từ ${escapeHtml(deskNames[state.activeDesk])}</div>
+              <div class="text-sm font-bold leading-relaxed">“${escapeHtml(dir.en)}”</div>
+              <div class="text-xs text-slate-300 italic">${escapeHtml(dir.vi)}</div>
+              <div class="flex flex-wrap items-center justify-end gap-1.5 pt-1">
+                <button type="button" data-field-zone="${zone.id}" class="px-3 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-white text-xs font-bold flex items-center gap-1 transition">
+                  <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>Giơ thẻ
+                </button>
+                <button type="button" data-speak-zone="${zone.id}" class="px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-navy-950 text-xs font-bold flex items-center gap-1 transition">
+                  <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>Đọc chỉ đường
+                </button>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              ${VENUE_ZONES_2026.map(z => `
+                <button type="button" data-select-zone="${z.id}" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold transition ${
+                  z.id === zone.id ? 'bg-navy-900 text-amber-300' : 'bg-white border border-slate-200 text-slate-700 hover:border-amber-400'
+                }">${escapeHtml(z.short)}</button>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      // 4. 4-Day Bilingual Schedule
+      const pillsEl = document.getElementById('schedule-day-pills');
+      const contentEl = document.getElementById('schedule-day-content');
+      if (pillsEl && contentEl && typeof EXPO_SCHEDULE_2026 !== 'undefined') {
+        pillsEl.innerHTML = EXPO_SCHEDULE_2026.map(d => {
+          const active = d.dayId === state.selectedScheduleDay;
+          return `<button type="button" data-sched-day="${d.dayId}" class="px-3 py-1.5 rounded-xl text-xs font-bold transition ${
+            active ? 'bg-navy-900 text-amber-300 shadow-sm' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+          }">${escapeHtml(d.label)}</button>`;
+        }).join('');
+
+        const dayObj = EXPO_SCHEDULE_2026.find(d => d.dayId === state.selectedScheduleDay) || EXPO_SCHEDULE_2026[0];
+        const badgeCls = dayObj.badgeType === 'closing' ? 'bg-red-100 text-red-800 border-red-200' : dayObj.badgeType === 'public' ? 'bg-emerald-100 text-emerald-800 border-emerald-200' : 'bg-amber-100 text-amber-900 border-amber-200';
+        contentEl.innerHTML = `
+          <div class="p-3.5 rounded-xl border ${badgeCls} flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
+            <div class="space-y-0.5">
+              <div class="font-extrabold text-sm">${escapeHtml(dayObj.date)} — ${escapeHtml(dayObj.badge)} • Giờ mở cửa: ${escapeHtml(dayObj.hours)}</div>
+              <div>${escapeHtml(dayObj.accessVi)}</div>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" data-field-text="${escapeHtml(dayObj.accessEn)}" data-field-sub="${escapeHtml(dayObj.date + ' • ' + dayObj.hours)}" class="px-2.5 py-1.5 rounded-lg bg-white/80 hover:bg-white text-navy-900 font-bold text-xs flex items-center gap-1 border border-slate-300 transition">
+                <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>Giơ thẻ giờ
+              </button>
+              <button type="button" data-speak-raw="${escapeHtml(dayObj.accessEn)}" class="px-2.5 py-1.5 rounded-lg bg-navy-900 text-amber-300 font-bold text-xs flex items-center gap-1 transition">
+                <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>Nghe
+              </button>
+            </div>
+          </div>
+          <div class="space-y-2">
+            ${dayObj.events.map(ev => `
+              <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+                <div class="space-y-0.5">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="px-2.5 py-0.5 rounded-md bg-navy-900 text-amber-300 font-mono text-xs font-bold">${escapeHtml(ev.time)}</span>
+                    <span class="font-bold text-xs sm:text-sm text-navy-900">${escapeHtml(ev.titleVi)}</span>
+                  </div>
+                  <div class="text-xs text-slate-600 pl-0.5">${escapeHtml(ev.titleEn)}</div>
+                </div>
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <button type="button" data-field-text="${escapeHtml(ev.announce)}" data-field-sub="${escapeHtml(ev.time + ' • ' + ev.titleVi)}" class="px-2.5 py-1.5 rounded-lg bg-amber-100 hover:bg-amber-500 hover:text-navy-950 text-amber-900 text-xs font-semibold flex items-center gap-1 transition">
+                    <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>Giơ thẻ
+                  </button>
+                  <button type="button" data-speak-raw="${escapeHtml(ev.announce)}" class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 hover:bg-navy-900 hover:text-white text-navy-900 text-xs font-semibold flex items-center gap-1 transition">
+                    <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>Nghe
+                  </button>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      // Live schedule note value
+      const noteEl = document.getElementById('live-schedule-note');
+      if (noteEl && noteEl.value !== state.liveScheduleNote) {
+        noteEl.value = state.liveScheduleNote || '';
+      }
+
+      // Hanoi Quick Guide
+      const hGrid = document.getElementById('hanoi-quick-guide-grid');
+      if (hGrid && !hGrid.dataset.built && typeof HANOI_QUICK_GUIDE !== 'undefined') {
+        hGrid.innerHTML = HANOI_QUICK_GUIDE.map(h => `
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
+            <div class="font-bold text-xs sm:text-sm text-navy-900">${escapeHtml(h.title)}</div>
+            <p class="text-xs text-slate-600 leading-relaxed">${escapeHtml(h.detail)}</p>
+          </div>
+        `).join('');
+        hGrid.dataset.built = '1';
+      }
+    }
+
+    function renderInfoDeskMultiLang() {
+      const pillsEl = document.getElementById('multilang-pills');
+      const gridEl = document.getElementById('multilang-cards-grid');
+      if (!pillsEl || !gridEl || typeof MULTILINGUAL_LANGS === 'undefined' || typeof MULTILINGUAL_CARDS === 'undefined') return;
+
+      pillsEl.innerHTML = MULTILINGUAL_LANGS.map(l => {
+        const active = l.code === state.activeMultiLang;
+        return `<button type="button" data-mlang="${l.code}" class="shrink-0 px-3.5 py-2 rounded-full text-xs font-bold transition ${
+          active ? 'bg-navy-900 text-amber-300 shadow-sm' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+        }">${escapeHtml(l.label)}</button>`;
+      }).join('');
+
+      const langMeta = MULTILINGUAL_LANGS.find(l => l.code === state.activeMultiLang) || MULTILINGUAL_LANGS[0];
+      gridEl.innerHTML = MULTILINGUAL_CARDS.map(card => {
+        const foreignText = card[langMeta.code] || card.en;
+        return `
+          <div id="ml-card-${card.id}" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 space-y-2.5 flex flex-col justify-between">
+            <div class="space-y-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-blue-50 text-blue-700">${escapeHtml(langMeta.label)}</span>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" data-ml-speak="${card.id}" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-navy-900 hover:text-white text-slate-700 text-xs font-semibold flex items-center gap-1 transition">
+                    <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>Đọc
+                  </button>
+                  <button type="button" data-ml-field="${card.id}" class="px-2.5 py-1 rounded-lg bg-amber-500 hover:bg-amber-400 text-navy-950 text-xs font-bold flex items-center gap-1 transition">
+                    <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>Giơ màn hình
+                  </button>
+                </div>
+              </div>
+              <div class="text-base sm:text-lg font-extrabold text-navy-900 leading-snug" dir="${langMeta.rtl ? 'rtl' : 'ltr'}">${escapeHtml(foreignText)}</div>
+              <div class="text-xs font-semibold text-slate-700">${escapeHtml(card.en)}</div>
+            </div>
+            <div class="text-xs text-slate-500 border-t border-slate-100 pt-1.5">${escapeHtml(card.vi)}</div>
+          </div>
+        `;
+      }).join('');
     }
 
     function renderInfoDeskChecklist() {
@@ -2417,7 +2903,7 @@
         listEl.innerHTML = filtered.map(p => {
           const catLabel = (INFODESK_CATS.find(c => c.id === p.cat) || {}).label || '';
           return `
-            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-2.5 hover:border-slate-300 transition">
+            <div id="id-phrase-${p.id}" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-2.5 hover:border-slate-300 transition">
               <div class="flex flex-wrap items-center justify-between gap-2">
                 <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600">${escapeHtml(catLabel)}</span>
                 <div class="flex flex-wrap items-center gap-1.5">
@@ -2455,7 +2941,7 @@
     function renderInfoDeskSos() {
       const grid = document.getElementById('id-sos-grid');
       grid.innerHTML = INFODESK_SOS.map((s, idx) => `
-        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-3 flex flex-col justify-between">
+        <div id="id-sos-${idx}" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-3 flex flex-col justify-between">
           <div class="space-y-2.5">
             <div class="flex items-start justify-between gap-2">
               <h4 class="font-bold text-sm sm:text-base text-navy-900">${escapeHtml(s.title)}</h4>
@@ -2495,25 +2981,56 @@
     function renderInfoDeskLog() {
       const hWrap = document.getElementById('id-hotlines-form');
       if (hWrap) {
-        hWrap.innerHTML = HOTLINE_FIELDS.map(f => `
-          <div>
-            <label class="block text-[11px] font-semibold text-slate-600 mb-0.5">${escapeHtml(f.label)}</label>
-            <input type="text" data-hotline-key="${f.key}" value="${escapeHtml(state.idHotlines[f.key] || '')}" placeholder="Nhập SĐT / Kênh bộ đàm..." class="w-full px-3 py-1.5 rounded-lg border border-slate-200 text-xs bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40" />
-          </div>
-        `).join('');
+        hWrap.innerHTML = HOTLINE_FIELDS.map(f => {
+          const val = state.idHotlines[f.key] || '';
+          const digits = extractPhoneDigits(val);
+          return `
+            <div>
+              <label class="block text-[11px] font-semibold text-slate-600 mb-0.5">${escapeHtml(f.label)}</label>
+              <div class="flex items-center gap-1.5">
+                <input type="text" data-hotline-key="${f.key}" value="${escapeHtml(val)}" placeholder="Nhập SĐT / Kênh bộ đàm..." class="flex-1 min-w-0 px-3 py-1.5 rounded-lg border border-slate-200 text-xs bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40" />
+                <a href="${digits ? 'tel:' + digits : '#'}" data-hotline-call="${f.key}" class="px-2.5 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1 shrink-0 transition ${
+                  digits ? 'bg-emerald-600 hover:bg-emerald-700 text-white' : 'bg-slate-100 text-slate-400 pointer-events-none'
+                }" title="${digits ? 'Gọi ' + digits : 'Nhập SĐT để gọi nhanh'}">
+                  <i data-lucide="phone" class="w-3.5 h-3.5"></i>Gọi
+                </a>
+              </div>
+            </div>
+          `;
+        }).join('');
       }
+
+      // Log filter pills
+      document.querySelectorAll('.log-desk-filter').forEach(btn => {
+        const active = btn.dataset.logDesk === state.idLogDeskFilter;
+        btn.className = active
+          ? 'log-desk-filter px-2.5 py-1 rounded-full text-xs font-bold bg-navy-900 text-amber-300 transition'
+          : 'log-desk-filter px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition';
+      });
+      const pendingBtn = document.getElementById('id-log-pending-btn');
+      if (pendingBtn) {
+        pendingBtn.className = state.idLogPendingOnly
+          ? 'px-2.5 py-1 rounded-lg border border-amber-400 bg-amber-50 text-amber-800 text-xs font-bold transition'
+          : 'px-2.5 py-1 rounded-lg border border-slate-200 text-xs font-semibold text-slate-600 hover:bg-amber-50 transition';
+      }
+
       const listEl = document.getElementById('id-log-list');
       if (listEl) {
-        if (!state.idLogs.length) {
-          listEl.innerHTML = `<div class="p-6 text-center text-xs text-slate-500 bg-slate-50 rounded-xl border border-dashed border-slate-300">Chưa có ghi nhận sự vụ nào trong ca trực.</div>`;
+        const filteredLogs = state.idLogs.filter(item => {
+          if (state.idLogDeskFilter !== 'all' && item.desk !== state.idLogDeskFilter) return false;
+          if (state.idLogPendingOnly && item.done) return false;
+          return true;
+        });
+        if (!filteredLogs.length) {
+          listEl.innerHTML = `<div class="p-6 text-center text-xs text-slate-500 bg-slate-50 rounded-xl border border-dashed border-slate-300">${state.idLogs.length ? 'Không có sự vụ nào khớp bộ lọc hiện tại.' : 'Chưa có ghi nhận sự vụ nào trong ca trực.'}</div>`;
         } else {
-          listEl.innerHTML = state.idLogs.map(item => `
+          listEl.innerHTML = filteredLogs.map(item => `
             <div class="p-3 rounded-xl border ${item.done ? 'bg-emerald-50/50 border-emerald-200' : 'bg-white border-slate-200'} flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
               <div class="space-y-0.5">
                 <div class="flex flex-wrap items-center gap-1.5">
                   <span class="px-2 py-0.5 rounded-full bg-navy-900 text-amber-300 font-bold text-[10px]">${escapeHtml(item.desk)}</span>
                   <span class="px-2 py-0.5 rounded-full bg-slate-100 text-slate-700 font-semibold text-[10px]">${escapeHtml(item.type)}</span>
-                  <span class="text-[11px] text-slate-400 font-mono">${escapeHtml(item.time)}</span>
+                  <span class="text-[11px] text-slate-400 font-mono">${escapeHtml(item.date ? item.date + ' ' : '')}${escapeHtml(item.time)}</span>
                 </div>
                 <div class="${item.done ? 'line-through text-slate-500' : 'text-navy-900 font-medium'}">${escapeHtml(item.note)}</div>
               </div>
@@ -2525,55 +3042,287 @@
           `).join('');
         }
       }
+
+      // Hanoi Emergency & Hospitals
+      const emGrid = document.getElementById('hanoi-emergency-grid');
+      if (emGrid && !emGrid.dataset.built && typeof HANOI_EMERGENCY_INFO !== 'undefined') {
+        emGrid.innerHTML = HANOI_EMERGENCY_INFO.map(em => `
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-2.5">
+            <div class="min-w-0">
+              <div class="font-bold text-xs text-navy-900 leading-snug">${escapeHtml(em.name)}</div>
+              <div class="text-[11px] text-slate-500 mt-0.5 leading-snug">${escapeHtml(em.note)}</div>
+            </div>
+            <a href="tel:${escapeHtml(em.phone)}" class="px-3 py-2 rounded-lg bg-red-600 hover:bg-red-700 text-white text-xs font-extrabold font-mono shrink-0 flex items-center gap-1 transition">
+              <i data-lucide="phone-call" class="w-3.5 h-3.5"></i>${escapeHtml(em.phone)}
+            </a>
+          </div>
+        `).join('');
+        emGrid.dataset.built = '1';
+      }
+    }
+
+    /* ===================== NEW V8: LIVE FIELD MODE DASHBOARD ===================== */
+    function renderFieldMode() {
+      // 1. 6 Priority SOS Cards (indices: 0 Lost Passport, 1 Heatstroke, 2 Lost Child, 8 QR Network, 6 Media, 3 No Badge)
+      const priorityIndices = [0, 1, 2, 8, 6, 3];
+      const sosGrid = document.getElementById('fm-sos-grid');
+      if (sosGrid) {
+        sosGrid.innerHTML = priorityIndices.map(idx => {
+          const s = INFODESK_SOS[idx];
+          if (!s) return '';
+          return `
+            <div class="p-3.5 rounded-xl bg-navy-900 border border-white/15 space-y-2 flex flex-col justify-between">
+              <div class="font-bold text-xs text-amber-200 leading-snug">${escapeHtml(s.title)}</div>
+              <div class="flex items-center gap-1.5 pt-1">
+                <button type="button" data-fm-field-sos="${idx}" class="flex-1 py-1.5 px-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-navy-950 text-[11px] font-extrabold flex items-center justify-center gap-1 transition">
+                  <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>Giơ thẻ
+                </button>
+                <button type="button" data-fm-speak-sos="${idx}" class="py-1.5 px-2.5 rounded-lg bg-white/15 hover:bg-white/25 text-white text-[11px] font-bold flex items-center gap-1 transition">
+                  <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>Nghe
+                </button>
+                <button type="button" data-fm-open-sos="${idx}" class="py-1.5 px-2 rounded-lg bg-white/10 hover:bg-white/20 text-slate-200 text-[11px] font-semibold transition" title="Xem đủ 3 bước xử lý">
+                  3 bước
+                </button>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      // 2. 1-Tap Hotlines (saved + 115 / 113 / 114)
+      const hGrid = document.getElementById('fm-hotlines-grid');
+      if (hGrid) {
+        const savedEntries = HOTLINE_FIELDS
+          .map(f => ({ label: f.label.replace(/\s*\(.*?\)/g, ''), phone: extractPhoneDigits(state.idHotlines[f.key]), raw: state.idHotlines[f.key] }))
+          .filter(x => x.phone);
+        const fallbackEmerg = [
+          { label: 'Cấp cứu 115', phone: '115', raw: '115' },
+          { label: 'Công an 113', phone: '113', raw: '113' },
+          { label: 'PCCC 114', phone: '114', raw: '114' },
+          { label: 'BV TWQĐ 108', phone: '02462784126', raw: '024 6278 4126' }
+        ];
+        const items = [...savedEntries, ...fallbackEmerg].slice(0, 8);
+        hGrid.innerHTML = items.map(it => `
+          <a href="tel:${escapeHtml(it.phone)}" class="p-2.5 rounded-xl bg-emerald-900/50 hover:bg-emerald-800/70 border border-emerald-400/35 flex flex-col justify-between gap-1 transition">
+            <div class="text-[11px] text-emerald-200 font-semibold truncate">${escapeHtml(it.label)}</div>
+            <div class="text-xs font-extrabold font-mono text-white flex items-center gap-1">
+              <i data-lucide="phone-call" class="w-3.5 h-3.5 text-emerald-300"></i>${escapeHtml(it.raw)}
+            </div>
+          </a>
+        `).join('');
+      }
+
+      // 3. Pinned Info Desk Phrases (or top 6 most-used)
+      const pList = document.getElementById('fm-pinned-list');
+      if (pList) {
+        const pinned = INFODESK_PHRASES.filter(p => state.idPinnedPhrases.includes(p.id));
+        const showList = pinned.length ? pinned : INFODESK_PHRASES.slice(0, 6);
+        pList.innerHTML = showList.map(p => `
+          <div class="p-3 rounded-xl bg-navy-900/90 border border-white/15 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div class="min-w-0 space-y-0.5">
+              <div class="text-xs sm:text-sm font-bold text-white leading-snug">“${escapeHtml(p.en)}”</div>
+              <div class="text-[11px] text-slate-300">${escapeHtml(p.vi)}</div>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" data-fm-field-phrase="${p.id}" class="px-2.5 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-navy-950 text-xs font-extrabold flex items-center gap-1 transition">
+                <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>Giơ thẻ
+              </button>
+              <button type="button" data-fm-speak-phrase="${p.id}" class="px-2.5 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-white text-xs font-bold flex items-center gap-1 transition">
+                <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>Nghe
+              </button>
+            </div>
+          </div>
+        `).join('');
+      }
+      refreshIcons();
+    }
+
+    function pulseJumpTarget(elId) {
+      setTimeout(() => {
+        const el = document.getElementById(elId);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          el.classList.remove('v8-jump-highlight');
+          void el.offsetWidth;
+          el.classList.add('v8-jump-highlight');
+        }
+      }, 120);
+    }
+
+    let lastGlobalSearchHits = [];
+    function jumpToSearchHit(hitIndex) {
+      const h = lastGlobalSearchHits[hitIndex];
+      if (!h || !h.jump) return;
+      const gsModal = document.getElementById('global-search-modal');
+      if (gsModal) gsModal.classList.add('hidden');
+      syncBodyScrollLock();
+
+      const j = h.jump;
+      if (j.kind === 'sos') {
+        state.idSubTab = 'sos';
+        setTab('infodesk');
+        pulseJumpTarget(`id-sos-${j.idx}`);
+      } else if (j.kind === 'idphrase') {
+        state.idSubTab = 'phrases';
+        state.idPhraseCat = 'all';
+        state.idPinOnly = false;
+        state.idPhraseSearch = '';
+        const inp = document.getElementById('id-phrase-search');
+        if (inp) inp.value = '';
+        setTab('infodesk');
+        pulseJumpTarget(`id-phrase-${j.id}`);
+      } else if (j.kind === 'phrase') {
+        state.phraseScenario = 'all';
+        state.phraseBookmarkOnly = false;
+        state.phraseSearch = j.query || '';
+        const inp = document.getElementById('phrases-search');
+        if (inp) inp.value = state.phraseSearch;
+        setTab('phrases');
+      } else if (j.kind === 'vocab') {
+        state.vocabMode = 'grid';
+        state.vocabCat = 'all';
+        state.vocabMasteryFilter = 'all';
+        state.vocabSearch = j.query || '';
+        const inp = document.getElementById('vocab-search');
+        if (inp) inp.value = state.vocabSearch;
+        setTab('vocab');
+        pulseJumpTarget(`vocab-card-${j.id}`);
+      } else if (j.kind === 'rank') {
+        state.refSubTab = 'ranks';
+        state.rankFilter = j.group || 'all';
+        const sel = document.getElementById('ranks-group-filter');
+        if (sel) sel.value = state.rankFilter;
+        setTab('reference');
+      } else if (j.kind === 'unit') {
+        state.refSubTab = 'units';
+        state.unitFilter = j.group || 'all';
+        const sel = document.getElementById('units-group-filter');
+        if (sel) sel.value = state.unitFilter;
+        setTab('reference');
+      } else if (j.kind === 'acronym') {
+        state.refSubTab = 'acronyms';
+        state.acronymSearch = j.code || '';
+        const inp = document.getElementById('acronyms-search');
+        if (inp) inp.value = state.acronymSearch;
+        setTab('reference');
+      } else if (j.kind === 'zone') {
+        state.idSubTab = 'schedule_map';
+        state.selectedZone = j.zoneId;
+        setTab('infodesk');
+      } else if (j.kind === 'multilang') {
+        state.idSubTab = 'multilang';
+        setTab('infodesk');
+        pulseJumpTarget(`ml-card-${j.id}`);
+      } else if (j.kind === 'pitch') {
+        state.refSubTab = 'expert';
+        setTab('reference');
+        pulseJumpTarget(`pitch-card-${j.id}`);
+      } else if (j.kind === 'trap') {
+        state.refSubTab = 'expert';
+        setTab('reference');
+        pulseJumpTarget(`trap-card-${j.idx}`);
+      } else if (j.kind === 'culture') {
+        state.refSubTab = 'expert';
+        setTab('reference');
+        pulseJumpTarget('cross-cultural-grid');
+      } else if (j.kind === 'roleplay') {
+        state.roleplayCat = 'all';
+        startRoleplay(j.id);
+        setTab('roleplay');
+      }
     }
 
     function renderGlobalSearchResults(rawQuery) {
       const box = document.getElementById('global-search-results');
       const q = normalizeSearch(String(rawQuery || '').trim());
       if (!q) {
+        lastGlobalSearchHits = [];
         const vTotal = getAllVocab().length;
         const pTotal = PHRASES_DATA.length + INFODESK_PHRASES.length;
-        box.innerHTML = `<div class="text-center py-8 text-xs text-slate-500">Gõ từ khóa tiếng Việt (có dấu hoặc không dấu) hoặc tiếng Anh để tra cứu tức thì xuyên suốt <strong>${vTotal} thuật ngữ</strong>, <strong>${pTotal} mẫu câu</strong>, <strong>${INFODESK_SOS.length} thẻ SOS</strong>, <strong>Quân hàm – Đơn vị</strong> và <strong>${ACRONYMS_DATA.length} viết tắt</strong>.</div>`;
+        const rpTotal = getAllRoleplays().length;
+        const pitchTotal = getShowcasePitches().length;
+        box.innerHTML = `<div class="text-center py-8 text-xs text-slate-500">Gõ từ khóa tiếng Việt (có dấu hoặc không dấu) hoặc tiếng Anh để tra cứu tức thì xuyên suốt <strong>${vTotal} thuật ngữ</strong>, <strong>${pTotal} mẫu câu</strong>, <strong>${pitchTotal} Elevator Pitch khí tài</strong>, <strong>${rpTotal} Role-play</strong>, <strong>${INFODESK_SOS.length} thẻ SOS</strong>, <strong>Sơ đồ phân khu</strong>, <strong>Bẫy phát âm</strong>, <strong>Quân hàm</strong> và <strong>${ACRONYMS_DATA.length} viết tắt</strong>.</div>`;
         return;
       }
       const hits = [];
-      INFODESK_SOS.forEach(s => {
+      INFODESK_SOS.forEach((s, idx) => {
         if (normalizeSearch(`${s.title} ${s.en} ${s.steps.join(' ')}`).includes(q)) {
-          hits.push({ badge: 'SOS Quầy TT', color: 'bg-red-100 text-red-800', title: s.title, sub: s.en, speak: s.en });
+          hits.push({ badge: 'SOS Quầy TT', color: 'bg-red-100 text-red-800', title: s.title, sub: s.en, speak: s.en, jump: { kind: 'sos', idx } });
         }
       });
+      getShowcasePitches().forEach(sp => {
+        const termsTxt = Array.isArray(sp.terms) ? sp.terms.map(t => `${t.en} ${t.vi}`).join(' ') : '';
+        if (normalizeSearch(`${sp.tag} ${sp.title} ${sp.maker || ''} ${sp.en} ${sp.vi} ${termsTxt}`).includes(q)) {
+          hits.push({ badge: 'Elevator Pitch VN 2026', color: 'bg-amber-100 text-amber-900', title: sp.title, sub: sp.vi, speak: sp.en, jump: { kind: 'pitch', id: sp.id } });
+        }
+      });
+      if (typeof V9_PRONUNCIATION_TRAPS !== 'undefined') {
+        V9_PRONUNCIATION_TRAPS.forEach((t, idx) => {
+          if (normalizeSearch(`${t.term} ${t.ipa} ${t.vi} ${t.trap}`).includes(q)) {
+            hits.push({ badge: 'Bẫy phát âm', color: 'bg-red-100 text-red-800', title: `${t.term} ${t.ipa}`, sub: `${t.vi} — ${t.trap}`, speak: t.term, jump: { kind: 'trap', idx } });
+          }
+        });
+      }
+      if (typeof CROSS_CULTURAL_GUIDE !== 'undefined') {
+        CROSS_CULTURAL_GUIDE.forEach(c => {
+          if (normalizeSearch(`${c.region} ${c.dos.join(' ')} ${c.avoid}`).includes(q)) {
+            hits.push({ badge: 'Đa văn hóa 37 nước', color: 'bg-teal-100 text-teal-800', title: c.region, sub: c.dos[0] || c.avoid, speak: c.region, jump: { kind: 'culture' } });
+          }
+        });
+      }
+      getAllRoleplays().forEach(sc => {
+        if (normalizeSearch(`${sc.role} ${sc.title} ${sc.partner} ${sc.context}`).includes(q)) {
+          hits.push({ badge: 'Role-play', color: 'bg-indigo-100 text-indigo-800', title: sc.title, sub: `${sc.role} • ${sc.partner}`, speak: sc.turns[0] ? sc.turns[0].partnerText : sc.title, jump: { kind: 'roleplay', id: sc.id } });
+        }
+      });
+      if (typeof VENUE_ZONES_2026 !== 'undefined') {
+        VENUE_ZONES_2026.forEach(z => {
+          if (normalizeSearch(`${z.short} ${z.vi} ${z.en} ${z.descVi}`).includes(q)) {
+            const dir = z.dirs[state.activeDesk] || z.dirs.desk1;
+            hits.push({ badge: 'Sơ đồ Gia Lâm', color: 'bg-sky-50 text-sky-800', title: `${z.vi} (${z.en})`, sub: dir.vi, speak: dir.en, jump: { kind: 'zone', zoneId: z.id } });
+          }
+        });
+      }
       INFODESK_PHRASES.forEach(p => {
         if (normalizeSearch(`${p.en} ${p.vi} ${p.tip}`).includes(q)) {
-          hits.push({ badge: 'Mẫu câu Quầy TT', color: 'bg-amber-100 text-amber-800', title: p.en, sub: p.vi, speak: p.en });
+          hits.push({ badge: 'Mẫu câu Quầy TT', color: 'bg-amber-100 text-amber-800', title: p.en, sub: p.vi, speak: p.en, jump: { kind: 'idphrase', id: p.id } });
         }
       });
       PHRASES_DATA.forEach(p => {
         if (normalizeSearch(`${p.en} ${p.vi} ${p.tip}`).includes(q)) {
-          hits.push({ badge: 'Mẫu câu Đối ngoại', color: 'bg-blue-100 text-blue-800', title: p.en, sub: p.vi, speak: p.en });
+          hits.push({ badge: 'Mẫu câu Đối ngoại', color: 'bg-blue-100 text-blue-800', title: p.en, sub: p.vi, speak: p.en, jump: { kind: 'phrase', query: p.en.slice(0, 28) } });
         }
       });
       getAllVocab().forEach(v => {
         if (normalizeSearch(`${v.en} ${v.vi} ${v.exEn}`).includes(q)) {
-          hits.push({ badge: 'Từ vựng', color: 'bg-emerald-100 text-emerald-800', title: `${v.en} ${v.ipa || ''}`, sub: v.vi, speak: v.en });
+          hits.push({ badge: 'Từ vựng', color: 'bg-emerald-100 text-emerald-800', title: `${v.en} ${v.ipa || ''}`, sub: v.vi, speak: v.en, jump: { kind: 'vocab', id: v.id, query: v.en } });
         }
       });
-      RANKS_DATA.forEach(r => {
-        if (normalizeSearch(`${r.vi} ${r.en} ${r.address} ${r.note || ''}`).includes(q)) {
-          hits.push({ badge: 'Quân hàm', color: 'bg-indigo-100 text-indigo-800', title: `${r.vi} — ${r.en}`, sub: `Xưng hô: ${r.address}`, speak: r.en });
+      getAllRanks().forEach(r => {
+        if (normalizeSearch(`${r.vi} ${r.en} ${r.nato || ''} ${r.address} ${r.note || ''}`).includes(q)) {
+          hits.push({ badge: 'Quân hàm ' + (r.nato || ''), color: 'bg-indigo-100 text-indigo-800', title: `${r.vi} — ${r.en}`, sub: `Xưng hô: ${r.address}`, speak: r.en, jump: { kind: 'rank', group: r.group } });
         }
       });
       UNITS_DATA.forEach(u => {
         if (normalizeSearch(`${u.vi} ${u.en} ${u.cmd || ''} ${u.note || ''}`).includes(q)) {
-          hits.push({ badge: 'Cơ cấu Đơn vị', color: 'bg-teal-100 text-teal-800', title: `${u.vi} — ${u.en}`, sub: u.cmd || u.note || '', speak: u.en });
+          hits.push({ badge: 'Cơ cấu Đơn vị', color: 'bg-teal-100 text-teal-800', title: `${u.vi} — ${u.en}`, sub: u.cmd || u.note || '', speak: u.en, jump: { kind: 'unit', group: u.group } });
         }
       });
       ACRONYMS_DATA.forEach(a => {
         if (normalizeSearch(`${a.code} ${a.full} ${a.vi}`).includes(q)) {
-          hits.push({ badge: 'Viết tắt', color: 'bg-purple-100 text-purple-800', title: `${a.code} — ${a.full}`, sub: a.vi, speak: a.full });
+          hits.push({ badge: 'Viết tắt', color: 'bg-purple-100 text-purple-800', title: `${a.code} — ${a.full}`, sub: a.vi, speak: a.full, jump: { kind: 'acronym', code: a.code } });
         }
       });
+      if (typeof MULTILINGUAL_CARDS !== 'undefined') {
+        MULTILINGUAL_CARDS.forEach(m => {
+          if (normalizeSearch(`${m.vi} ${m.en}`).includes(q)) {
+            hits.push({ badge: 'Thẻ 6 Ngôn ngữ', color: 'bg-blue-100 text-blue-800', title: m.vi, sub: m.en, speak: m.en, jump: { kind: 'multilang', id: m.id } });
+          }
+        });
+      }
 
       if (!hits.length) {
+        lastGlobalSearchHits = [];
         box.innerHTML = `<div class="text-center py-8 text-xs text-slate-500">Không tìm thấy kết quả nào khớp với “${escapeHtml(rawQuery)}”.</div>`;
         return;
       }
@@ -2586,14 +3335,18 @@
         return 30;
       };
       hits.sort((a, b) => scoreHit(b) - scoreHit(a));
-      box.innerHTML = hits.slice(0, 20).map((h, i) => `
+      lastGlobalSearchHits = hits.slice(0, 24);
+      box.innerHTML = lastGlobalSearchHits.map((h, i) => `
         <div class="p-3 rounded-xl border border-slate-200 hover:border-amber-400 bg-slate-50/70 flex items-start justify-between gap-3 transition">
-          <div class="space-y-1">
+          <button type="button" data-gs-jump="${i}" class="space-y-1 text-left flex-1 min-w-0 group">
             <span class="inline-block text-[10px] font-bold px-2 py-0.5 rounded-full ${h.color}">${escapeHtml(h.badge)}</span>
-            <div class="font-bold text-xs sm:text-sm text-navy-900 leading-snug">${escapeHtml(h.title)}</div>
-            <div class="text-xs text-slate-600">${escapeHtml(h.sub)}</div>
-          </div>
+            <div class="font-bold text-xs sm:text-sm text-navy-900 group-hover:text-amber-700 leading-snug transition">${escapeHtml(h.title)}</div>
+            <div class="text-xs text-slate-600 line-clamp-2">${escapeHtml(h.sub)}</div>
+          </button>
           <div class="flex items-center gap-1 shrink-0">
+            <button type="button" data-gs-jump="${i}" class="px-2 py-1.5 rounded-lg bg-navy-900 hover:bg-navy-800 text-amber-300 text-[11px] font-bold transition" title="Nhảy tới mục gốc">
+              Mở
+            </button>
             <button type="button" data-gs-field="${escapeHtml(h.speak)}" data-gs-sub="${escapeHtml(h.sub)}" data-gs-badge="${escapeHtml(h.badge)}" class="p-1.5 rounded-lg bg-amber-100 border border-amber-200 hover:bg-amber-500 hover:text-navy-950 text-amber-900 transition" title="Phóng to giơ màn hình">
               <i data-lucide="maximize-2" class="w-4 h-4"></i>
             </button>
@@ -2605,7 +3358,7 @@
             </button>
           </div>
         </div>
-      `).join('') + (hits.length > 20 ? `<div class="text-center text-[11px] text-slate-400 pt-1">Hiển thị 20 / ${hits.length} kết quả khớp nhất — hãy gõ thêm từ khóa để lọc sâu hơn.</div>` : '');
+      `).join('') + (hits.length > 24 ? `<div class="text-center text-[11px] text-slate-400 pt-1">Hiển thị 24 / ${hits.length} kết quả khớp nhất — hãy gõ thêm từ khóa để lọc sâu hơn.</div>` : '');
       refreshIcons();
     }
 
@@ -2661,24 +3414,81 @@
     }
 
     function renderRanks() {
-      const filtered = RANKS_DATA.filter(r => state.rankFilter === 'all' || r.group === state.rankFilter);
+      const filtered = getAllRanks().filter(r => state.rankFilter === 'all' || r.group === state.rankFilter);
       const tbody = document.getElementById('ranks-table-body');
-      tbody.innerHTML = filtered.map(r => `
-        <tr class="hover:bg-slate-50 transition">
-          <td class="py-3.5 px-4 font-bold text-navy-900">${escapeHtml(r.vi)}<div class="text-xs font-normal text-slate-500 mt-0.5">${escapeHtml(r.note)}</div></td>
-          <td class="py-3.5 px-4 font-semibold text-slate-800">${escapeHtml(r.en)}</td>
-          <td class="py-3.5 px-4 text-amber-700 font-medium">${escapeHtml(r.address)}</td>
-          <td class="py-3.5 px-4 text-right">
-            <button type="button" data-speak-rank="${escapeHtml(r.en.replace(/\(.*?\)/g, '').trim())}" class="p-2 rounded-lg bg-slate-100 hover:bg-amber-100 text-navy-900 transition" title="Nghe phát âm">
-              <i data-lucide="volume-2" class="w-4 h-4"></i>
-            </button>
-          </td>
-        </tr>
-      `).join('');
+      tbody.innerHTML = filtered.map(r => {
+        const isWarn = r.group === 'foreign_special' || (r.nato === 'OF-5' && r.group === 'navy_intl');
+        const natoBadge = r.nato === 'VIP'
+          ? 'bg-purple-100 text-purple-800 border-purple-200'
+          : (r.nato === 'OF-6' || (r.nato === 'OF-5' && r.group === 'navy_intl'))
+            ? 'bg-red-100 text-red-800 border-red-200'
+            : 'bg-slate-100 text-slate-700 border-slate-200';
+        const insignia = typeof getRankInsigniaSvg === 'function' ? getRankInsigniaSvg(r) : '';
+        return `
+          <tr class="hover:bg-slate-50 transition ${isWarn ? 'bg-amber-50/40' : ''}">
+            <td class="py-3.5 px-4 font-bold text-navy-900">
+              <div class="flex items-start gap-2.5">
+                ${insignia}
+                <div class="min-w-0">
+                  <div>${escapeHtml(r.vi)}</div>
+                  <div class="text-xs font-normal ${isWarn ? 'text-red-700 font-medium' : 'text-slate-500'} mt-0.5">${escapeHtml(r.note)}</div>
+                </div>
+              </div>
+            </td>
+            <td class="py-3.5 px-3 text-center">
+              <span class="inline-block px-2 py-0.5 rounded-md border font-mono text-[11px] font-bold ${natoBadge}">${escapeHtml(r.nato || '—')}</span>
+            </td>
+            <td class="py-3.5 px-4 font-semibold text-slate-800">${escapeHtml(r.en)}</td>
+            <td class="py-3.5 px-4 text-amber-700 font-medium">${escapeHtml(r.address)}</td>
+            <td class="py-3.5 px-4 text-right">
+              <button type="button" data-speak-rank="${escapeHtml(r.en.replace(/\(.*?\)/g, '').trim())}" class="p-2 rounded-lg bg-slate-100 hover:bg-amber-100 text-navy-900 transition" title="Nghe phát âm">
+                <i data-lucide="volume-2" class="w-4 h-4"></i>
+              </button>
+            </td>
+          </tr>
+        `;
+      }).join('');
     }
 
 
     function renderUnits() {
+      const diagEl = document.getElementById('units-hierarchy-diagram');
+      if (diagEl && !diagEl.dataset.built) {
+        const nodes = [
+          { sym: 'MOD', vn: 'Bộ Quốc phòng', en: 'Ministry of National Defence', cmd: 'Đại tướng', fill: '#7F1D1D' },
+          { sym: 'XXX', vn: 'Quân đoàn / Quân khu', en: 'Army Corps / Military Region', cmd: 'Trung / Thiếu tướng', fill: '#183B23' },
+          { sym: 'XX', vn: 'Sư đoàn', en: 'Division', cmd: 'Đại tá / Thiếu tướng', fill: '#1F4B2C' },
+          { sym: 'X', vn: 'Lữ đoàn', en: 'Brigade', cmd: 'Đại tá', fill: '#1E3A5F' },
+          { sym: 'III', vn: 'Trung đoàn', en: 'Regiment', cmd: 'Thượng / Đại tá', fill: '#284B63' },
+          { sym: 'II', vn: 'Tiểu đoàn', en: 'Battalion', cmd: 'Trung / Thiếu tá', fill: '#334155' },
+          { sym: 'I', vn: 'Đại đội / Khẩu đội', en: 'Company / Battery', cmd: 'Đại / Thượng úy', fill: '#475569' },
+          { sym: '•••', vn: 'Trung đội', en: 'Platoon', cmd: 'Trung / Thiếu úy', fill: '#64748B' },
+          { sym: '•', vn: 'Tiểu đội', en: 'Squad / Section', cmd: 'Thượng / Trung sĩ', fill: '#475569' }
+        ];
+        diagEl.innerHTML = `
+          <div class="space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <div class="text-xs font-bold text-navy-900">Sơ đồ Phân cấp Biên chế Quân đội (Từ Chiến lược → Phân đội • Kèm Ký hiệu NATO APP-6)</div>
+              <span class="text-[10px] font-semibold text-slate-500 hidden sm:inline">Vuốt ngang trên điện thoại để xem đủ 9 bậc</span>
+            </div>
+            <div class="flex items-center gap-1.5 min-w-[780px] pb-1">
+              ${nodes.map((n, i) => `
+                <div class="flex items-center gap-1.5 flex-1">
+                  <div class="w-full rounded-xl p-2 text-center text-white border border-amber-400/40 shadow-sm" style="background:${n.fill};">
+                    <div class="text-[10px] font-mono font-extrabold text-amber-300 tracking-wider">${n.sym}</div>
+                    <div class="text-[11px] font-bold leading-tight mt-0.5">${n.vn}</div>
+                    <div class="text-[9.5px] text-slate-200 leading-tight mt-0.5">${n.en}</div>
+                    <div class="text-[9px] text-amber-200/90 mt-1 border-t border-white/15 pt-0.5">${n.cmd}</div>
+                  </div>
+                  ${i < nodes.length - 1 ? '<span class="text-amber-600 font-extrabold text-xs shrink-0">→</span>' : ''}
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+        diagEl.dataset.built = '1';
+      }
+
       const filtered = UNITS_DATA.filter(u => state.unitFilter === 'all' || u.group === state.unitFilter);
       const tbody = document.getElementById('units-table-body');
       tbody.innerHTML = filtered.map(u => `
@@ -2717,9 +3527,37 @@
       }
     }
 
+    const QUIZ_ROLE_LABELS = {
+      liaison: 'Sĩ quan Liên lạc & VIP',
+      exhibitor: 'Gian hàng & B2B',
+      infodesk: 'Quầy Thông tin & SOS',
+      technical: 'Quân sự, Đơn vị & Viết tắt'
+    };
+
     function renderQuiz() {
+      // Role Track Pills
+      const trackPills = document.getElementById('quiz-track-pills');
+      if (trackPills && typeof V9_QUIZ_TRACKS !== 'undefined') {
+        trackPills.innerHTML = V9_QUIZ_TRACKS.map(t => {
+          const active = state.quizTrack === t.id;
+          const best = state.bestQuizByTrack && state.bestQuizByTrack[t.id];
+          return `<button type="button" data-qtrack="${t.id}" class="px-3 py-1.5 rounded-full text-xs font-semibold transition flex items-center gap-1.5 ${
+            active ? 'bg-navy-900 text-amber-300 shadow-sm' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+          }"><span>${escapeHtml(t.label)}</span>${best ? `<span class="px-1.5 py-0.2 rounded-full text-[10px] font-bold ${active ? 'bg-amber-400 text-navy-950' : 'bg-emerald-100 text-emerald-800'}">${best.pct}%</span>` : ''}</button>`;
+        }).join('');
+      }
+
+      const trackStatEl = document.getElementById('quiz-track-stats');
+      if (trackStatEl) {
+        const bestTrack = state.bestQuizByTrack && state.bestQuizByTrack[state.quizTrack];
+        trackStatEl.textContent = bestTrack
+          ? `Cao nhất nhóm này: ${bestTrack.score}/${bestTrack.total} (${bestTrack.pct}%)`
+          : 'Chưa có điểm cao nhất nhóm này';
+      }
+
       document.querySelectorAll('.qlen-btn').forEach(btn => {
-        const active = Number(btn.dataset.qlen) === state.quizLength && !state.quizReviewMode;
+        const isAll = btn.dataset.qlen === 'all';
+        const active = !state.quizReviewMode && (isAll ? state.quizLength === 'all' : Number(btn.dataset.qlen) === Number(state.quizLength));
         btn.className = active
           ? 'qlen-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-navy-900 text-amber-300 shadow-sm transition'
           : 'qlen-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition';
@@ -2751,10 +3589,14 @@
 
       const item = state.quizPool[state.quizIndex];
       const progressPct = Math.round(((state.quizIndex + (state.quizAnswered ? 1 : 0)) / total) * 100);
+      const roleLabel = QUIZ_ROLE_LABELS[item.role] || 'Tổng hợp';
       card.innerHTML = `
         <div class="space-y-2">
-          <div class="flex items-center justify-between text-xs font-semibold text-slate-500">
-            <span>${state.quizReviewMode ? 'Ôn câu sai' : 'Câu hỏi'} ${state.quizIndex + 1} / ${total}</span>
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-semibold text-slate-500">
+            <div class="flex items-center gap-2">
+              <span>${state.quizReviewMode ? 'Ôn câu sai' : 'Câu hỏi'} ${state.quizIndex + 1} / ${total}</span>
+              <span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 text-[10px] font-bold">${escapeHtml(roleLabel)}</span>
+            </div>
             <span class="text-navy-900">Điểm hiện tại: ${state.quizScore}</span>
           </div>
           <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
@@ -2762,7 +3604,14 @@
           </div>
         </div>
 
-        <h3 class="text-lg font-bold text-navy-900 leading-snug">${escapeHtml(item.q)}</h3>
+        <div class="space-y-2.5">
+          <h3 class="text-lg font-bold text-navy-900 leading-snug">${escapeHtml(item.q)}</h3>
+          ${item.speak ? `
+            <button type="button" data-quiz-speak="${escapeHtml(item.speak)}" class="px-3 py-1.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-amber-300 text-xs font-bold inline-flex items-center gap-1.5 transition">
+              <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>Nghe phát âm mẫu (“${escapeHtml(item.speak)}”)
+            </button>
+          ` : ''}
+        </div>
 
         <div class="space-y-2.5">
           ${item.options.map((opt, idx) => {
@@ -2799,12 +3648,107 @@
     function bindEvents() {
       document.getElementById('brand-home-btn').addEventListener('click', () => setTab('overview'));
 
-      document.querySelectorAll('.nav-tab, .mobile-nav-tab').forEach(btn => {
+      document.querySelectorAll('.nav-tab, .mobile-nav-tab, [data-tab]').forEach(btn => {
+        if (btn.classList.contains('ios-tab')) return;
         btn.addEventListener('click', () => setTab(btn.dataset.tab));
       });
-      // iOS Bottom Tab Bar
+      // iOS Bottom Tab Bar (5 HIG tabs)
       document.querySelectorAll('.ios-tab').forEach(btn => {
         btn.addEventListener('click', () => setTab(btn.dataset.tab));
+      });
+
+      // Live Field Mode Modal Controls
+      const fmModal = document.getElementById('field-mode-modal');
+      const openFieldMode = () => {
+        if (!fmModal) return;
+        renderFieldMode();
+        fmModal.classList.remove('hidden');
+        syncBodyScrollLock();
+        requestScreenWakeLock();
+      };
+      const closeFieldMode = () => {
+        if (!fmModal) return;
+        fmModal.classList.add('hidden');
+        syncBodyScrollLock();
+        releaseScreenWakeLock();
+      };
+      document.getElementById('open-field-mode-btn')?.addEventListener('click', openFieldMode);
+      document.getElementById('ov-open-field-mode-btn')?.addEventListener('click', openFieldMode);
+      document.getElementById('close-field-mode-btn')?.addEventListener('click', closeFieldMode);
+
+      document.getElementById('fm-slate-form')?.addEventListener('submit', e => {
+        e.preventDefault();
+        const inp = document.getElementById('fm-slate-input');
+        const txt = (inp && inp.value || '').trim();
+        if (!txt) {
+          showToast('Hãy nhập nội dung cần phóng to cho khách xem.', 'warn');
+          return;
+        }
+        openFieldDisplay(txt, 'VN Defence Expo 2026 • Information Desk', 'Bảng viết nhanh • Quick Slate');
+      });
+      document.getElementById('fm-open-map-btn')?.addEventListener('click', () => {
+        closeFieldMode();
+        state.idSubTab = 'schedule_map';
+        setTab('infodesk');
+      });
+      document.getElementById('fm-open-multilang-btn')?.addEventListener('click', () => {
+        closeFieldMode();
+        state.idSubTab = 'multilang';
+        setTab('infodesk');
+      });
+      document.getElementById('fm-edit-hotlines-btn')?.addEventListener('click', () => {
+        closeFieldMode();
+        state.idSubTab = 'log';
+        setTab('infodesk');
+      });
+      fmModal?.addEventListener('click', e => {
+        const fsos = e.target.closest('[data-fm-field-sos]');
+        if (fsos) {
+          const idx = Number(fsos.dataset.fmFieldSos);
+          if (INFODESK_SOS[idx]) openFieldDisplay(INFODESK_SOS[idx].en, INFODESK_SOS[idx].title, 'SOS Information Desk • VN Defence Expo 2026');
+          return;
+        }
+        const ssos = e.target.closest('[data-fm-speak-sos]');
+        if (ssos) {
+          const idx = Number(ssos.dataset.fmSpeakSos);
+          if (INFODESK_SOS[idx]) speakText(INFODESK_SOS[idx].en);
+          return;
+        }
+        const osos = e.target.closest('[data-fm-open-sos]');
+        if (osos) {
+          const idx = Number(osos.dataset.fmOpenSos);
+          closeFieldMode();
+          state.idSubTab = 'sos';
+          setTab('infodesk');
+          pulseJumpTarget(`id-sos-${idx}`);
+          return;
+        }
+        const fp = e.target.closest('[data-fm-field-phrase]');
+        if (fp) {
+          const item = INFODESK_PHRASES.find(p => p.id === fp.dataset.fmFieldPhrase);
+          if (item) openFieldDisplay(item.en, item.vi, 'Information Desk • VN Defence Expo 2026');
+          return;
+        }
+        const sp = e.target.closest('[data-fm-speak-phrase]');
+        if (sp) {
+          const item = INFODESK_PHRASES.find(p => p.id === sp.dataset.fmSpeakPhrase);
+          if (item) speakText(item.en);
+        }
+      });
+
+      // Overview Quick Command Strip
+      document.getElementById('ov-open-map-btn')?.addEventListener('click', () => {
+        state.idSubTab = 'schedule_map';
+        setTab('infodesk');
+      });
+      document.getElementById('ov-open-multilang-btn')?.addEventListener('click', () => {
+        state.idSubTab = 'multilang';
+        setTab('infodesk');
+      });
+      document.getElementById('ov-open-pitches-btn')?.addEventListener('click', () => {
+        state.refSubTab = 'expert';
+        setTab('reference');
+        pulseJumpTarget('expert-pitches-section');
       });
 
       // Light / Dark Mode Toggle
@@ -2912,6 +3856,7 @@
         state.bestQuizScore = null;
         state.bestQuizPct = null;
         state.bestQuizDetail = null;
+        state.bestQuizByTrack = {};
         state.customVocab = [];
         state.dailyProgress = { date: '', count: 0, ids: [] };
         state.quizPool = [];
@@ -2993,6 +3938,12 @@
       document.getElementById('vocab-grid-container').addEventListener('click', e => {
         const delBtn = e.target.closest('[data-delete-vocab]');
         if (delBtn) { deleteCustomVocab(delBtn.dataset.deleteVocab); return; }
+        const fieldBtn = e.target.closest('[data-field-vocab]');
+        if (fieldBtn) {
+          const item = getAllVocab().find(v => v.id === fieldBtn.dataset.fieldVocab);
+          if (item) openFieldDisplay(item.en, item.vi + (item.ipa ? '  ' + item.ipa : ''), 'Thuật ngữ Quốc phòng • VN Defence Expo 2026');
+          return;
+        }
         const speakBtn = e.target.closest('[data-speak-vocab]');
         if (speakBtn) {
           const item = getAllVocab().find(v => v.id === speakBtn.dataset.speakVocab);
@@ -3005,8 +3956,38 @@
         if (revBtn) toggleReviewVocab(revBtn.dataset.reviewVocab);
       });
 
-      // Flashcard controls
-      document.getElementById('fc-scene').addEventListener('click', e => {
+      // Flashcard controls + Touch Swipe Gestures
+      const fcScene = document.getElementById('fc-scene');
+      let fcTouchStartX = 0;
+      let fcTouchStartY = 0;
+      let fcDidSwipe = false;
+      fcScene.addEventListener('touchstart', e => {
+        if (!e.touches || !e.touches[0]) return;
+        fcTouchStartX = e.touches[0].clientX;
+        fcTouchStartY = e.touches[0].clientY;
+        fcDidSwipe = false;
+      }, { passive: true });
+      fcScene.addEventListener('touchend', e => {
+        if (!e.changedTouches || !e.changedTouches[0]) return;
+        const dx = e.changedTouches[0].clientX - fcTouchStartX;
+        const dy = e.changedTouches[0].clientY - fcTouchStartY;
+        if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.3) {
+          const list = getFilteredVocab();
+          if (!list.length) return;
+          fcDidSwipe = true;
+          fcScene.classList.add(dx < 0 ? 'swipe-left' : 'swipe-right');
+          setTimeout(() => {
+            fcScene.classList.remove('swipe-left', 'swipe-right');
+            state.fcIndex = dx < 0
+              ? (state.fcIndex + 1) % list.length
+              : (state.fcIndex - 1 + list.length) % list.length;
+            state.fcFlipped = false;
+            renderVocab();
+          }, 150);
+        }
+      }, { passive: true });
+      fcScene.addEventListener('click', e => {
+        if (fcDidSwipe) { fcDidSwipe = false; return; }
         if (e.target.closest('#fc-speak-btn') || e.target.closest('#fc-back-speak-btn')) return;
         state.fcFlipped = !state.fcFlipped;
         document.getElementById('fc-inner').classList.toggle('is-flipped', state.fcFlipped);
@@ -3090,6 +4071,12 @@
       });
 
       // Roleplay controls
+      document.getElementById('roleplay-cat-pills')?.addEventListener('click', e => {
+        const btn = e.target.closest('[data-rpcat]');
+        if (!btn) return;
+        state.roleplayCat = btn.dataset.rpcat;
+        renderRoleplay();
+      });
       document.getElementById('roleplay-scenario-cards').addEventListener('click', e => {
         const btn = e.target.closest('[data-select-rp]');
         if (btn) startRoleplay(btn.dataset.selectRp);
@@ -3116,6 +4103,89 @@
           renderInfoDesk();
         });
       });
+
+      // Info Desk Schedule & Interactive 3-Desk Map Events
+      document.getElementById('id-panel-schedule_map')?.addEventListener('click', e => {
+        const deskBtn = e.target.closest('[data-active-desk]');
+        if (deskBtn) {
+          state.activeDesk = deskBtn.dataset.activeDesk;
+          syncShiftLogDeskSelect();
+          saveProgress();
+          renderInfoDeskScheduleMap();
+          refreshIcons();
+          return;
+        }
+        const zoneEl = e.target.closest('[data-select-zone]');
+        if (zoneEl) {
+          state.selectedZone = zoneEl.dataset.selectZone;
+          renderInfoDeskScheduleMap();
+          refreshIcons();
+          return;
+        }
+        const spZone = e.target.closest('[data-speak-zone]');
+        if (spZone && typeof VENUE_ZONES_2026 !== 'undefined') {
+          const z = VENUE_ZONES_2026.find(x => x.id === spZone.dataset.speakZone);
+          if (z) speakText((z.dirs[state.activeDesk] || z.dirs.desk1).en);
+          return;
+        }
+        const fdZone = e.target.closest('[data-field-zone]');
+        if (fdZone && typeof VENUE_ZONES_2026 !== 'undefined') {
+          const z = VENUE_ZONES_2026.find(x => x.id === fdZone.dataset.fieldZone);
+          if (z) {
+            const d = z.dirs[state.activeDesk] || z.dirs.desk1;
+            openFieldDisplay(d.en, `${z.vi} — ${d.vi}`, 'Directions • Gia Lam Airport Expo 2026');
+          }
+          return;
+        }
+        const dayBtn = e.target.closest('[data-sched-day]');
+        if (dayBtn) {
+          state.selectedScheduleDay = dayBtn.dataset.schedDay;
+          renderInfoDeskScheduleMap();
+          refreshIcons();
+          return;
+        }
+        const spRaw = e.target.closest('[data-speak-raw]');
+        if (spRaw) { speakText(spRaw.dataset.speakRaw); return; }
+        const fdRaw = e.target.closest('[data-field-text]');
+        if (fdRaw) { openFieldDisplay(fdRaw.dataset.fieldText, fdRaw.dataset.fieldSub || '', 'Schedule • VN Defence Expo 2026'); }
+      });
+      document.getElementById('live-schedule-note')?.addEventListener('input', debounce(e => {
+        state.liveScheduleNote = e.target.value;
+        saveProgress();
+      }, 250));
+
+      // Info Desk Multilingual 6-Language Events
+      document.getElementById('id-panel-multilang')?.addEventListener('click', e => {
+        const lBtn = e.target.closest('[data-mlang]');
+        if (lBtn) {
+          state.activeMultiLang = lBtn.dataset.mlang;
+          saveProgress();
+          renderInfoDeskMultiLang();
+          refreshIcons();
+          return;
+        }
+        const spBtn = e.target.closest('[data-ml-speak]');
+        if (spBtn && typeof MULTILINGUAL_CARDS !== 'undefined') {
+          const card = MULTILINGUAL_CARDS.find(c => c.id === spBtn.dataset.mlSpeak);
+          const langMeta = MULTILINGUAL_LANGS.find(l => l.code === state.activeMultiLang) || MULTILINGUAL_LANGS[0];
+          if (card) speakText(card[langMeta.code] || card.en, null, langMeta.tts);
+          return;
+        }
+        const fdBtn = e.target.closest('[data-ml-field]');
+        if (fdBtn && typeof MULTILINGUAL_CARDS !== 'undefined') {
+          const card = MULTILINGUAL_CARDS.find(c => c.id === fdBtn.dataset.mlField);
+          const langMeta = MULTILINGUAL_LANGS.find(l => l.code === state.activeMultiLang) || MULTILINGUAL_LANGS[0];
+          if (card) {
+            openFieldDisplay(
+              card[langMeta.code] || card.en,
+              `${card.en}  •  (${card.vi})`,
+              `VN Defence Expo 2026 • ${langMeta.label}`,
+              { lang: langMeta.tts, rtl: langMeta.rtl }
+            );
+          }
+        }
+      });
+
       document.getElementById('id-checklist-items').addEventListener('click', e => {
         const btn = e.target.closest('[data-toggle-chk]');
         if (!btn) return;
@@ -3172,24 +4242,79 @@
         refreshIcons();
       });
 
-      // Info Desk Hotlines & Shift Log
+      // Info Desk Hotlines (Live tel: link update + 3-Desk Sync Copy/Paste) & Shift Log
       document.getElementById('id-hotlines-form').addEventListener('input', e => {
         const key = e.target && e.target.dataset && e.target.dataset.hotlineKey;
         if (!key) return;
         state.idHotlines[key] = e.target.value;
         saveProgress();
+        const callBtn = document.querySelector(`[data-hotline-call="${key}"]`);
+        if (callBtn) {
+          const digits = extractPhoneDigits(e.target.value);
+          callBtn.setAttribute('href', digits ? 'tel:' + digits : '#');
+          callBtn.className = `px-2.5 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1 shrink-0 transition ${
+            digits ? 'bg-emerald-600 hover:bg-emerald-700 text-white' : 'bg-slate-100 text-slate-400 pointer-events-none'
+          }`;
+        }
       });
+      document.getElementById('hotlines-copy-sync-btn')?.addEventListener('click', () => {
+        const payload = JSON.stringify({ vnExpo26Hotlines: state.idHotlines });
+        copyText(payload);
+        showToast('Đã chép mã Danh bạ 8 Hotline — gửi qua Zalo/SMS cho 2 quầy còn lại!', 'success');
+      });
+      document.getElementById('hotlines-paste-sync-btn')?.addEventListener('click', () => {
+        const raw = window.prompt('Dán mã Danh bạ Hotline mà đồng đội gửi (bắt đầu bằng {"vnExpo26Hotlines":...}):');
+        if (!raw) return;
+        try {
+          const parsed = JSON.parse(raw.trim());
+          const data = parsed.vnExpo26Hotlines || parsed;
+          let count = 0;
+          HOTLINE_FIELDS.forEach(f => {
+            if (typeof data[f.key] === 'string') {
+              state.idHotlines[f.key] = data[f.key];
+              count++;
+            }
+          });
+          if (count > 0) {
+            saveProgress();
+            renderInfoDeskLog();
+            refreshIcons();
+            showToast(`Đã đồng bộ ${count} số Hotline từ đồng đội thành công!`, 'success');
+          } else {
+            showToast('Không tìm thấy số Hotline hợp lệ trong đoạn mã.', 'warn');
+          }
+        } catch (err) {
+          showToast('Mã Danh bạ không hợp lệ, vui lòng kiểm tra lại.', 'warn');
+        }
+      });
+
+      // Shift Log desk & status filters
+      document.getElementById('id-log-desk-filters')?.addEventListener('click', e => {
+        const btn = e.target.closest('[data-log-desk]');
+        if (!btn) return;
+        state.idLogDeskFilter = btn.dataset.logDesk;
+        renderInfoDeskLog();
+        refreshIcons();
+      });
+      document.getElementById('id-log-pending-btn')?.addEventListener('click', () => {
+        state.idLogPendingOnly = !state.idLogPendingOnly;
+        renderInfoDeskLog();
+        refreshIcons();
+      });
+
       document.getElementById('id-log-form').addEventListener('submit', e => {
         e.preventDefault();
         const note = document.getElementById('id-log-note').value.trim();
         if (!note) return;
         const now = new Date();
+        const ddmm = String(now.getDate()).padStart(2, '0') + '/' + String(now.getMonth() + 1).padStart(2, '0');
         const hhmm = String(now.getHours()).padStart(2, '0') + ':' + String(now.getMinutes()).padStart(2, '0');
         state.idLogs.unshift({
           id: 'log_' + Date.now(),
           type: document.getElementById('id-log-type').value,
           desk: document.getElementById('id-log-desk').value,
           note,
+          date: ddmm,
           time: hhmm,
           done: false
         });
@@ -3218,22 +4343,26 @@
           lines.push('- Ca trực ổn định, chưa có sự vụ tồn đọng.');
         } else {
           state.idLogs.forEach((x, i) => {
-            lines.push(`${i + 1}. [${x.time} | ${x.desk} | ${x.type}] ${x.note} (${x.done ? 'Đã xong' : 'Đang xử lý'})`);
+            const stamp = (x.date ? x.date + ' ' : '') + x.time;
+            lines.push(`${i + 1}. [${stamp} | ${x.desk} | ${x.type}] ${x.note} (${x.done ? 'Đã xong' : 'Đang xử lý'})`);
           });
         }
         copyText(lines.join('\n'));
       });
 
-      // Global Quick Search Modal (Button + Ctrl+K)
+      // Global Quick Search Modal (Button + Overview + Field Mode + Ctrl+K + Jump-to-Source)
       const gsModal = document.getElementById('global-search-modal');
       const gsInput = document.getElementById('global-search-input');
       const openGlobalSearch = () => {
+        if (fmModal) fmModal.classList.add('hidden');
         gsModal.classList.remove('hidden');
         syncBodyScrollLock();
         renderGlobalSearchResults(gsInput.value);
         setTimeout(() => gsInput.focus(), 40);
       };
       document.getElementById('open-global-search-btn').addEventListener('click', openGlobalSearch);
+      document.getElementById('ov-quick-search-btn')?.addEventListener('click', openGlobalSearch);
+      document.getElementById('fm-open-search-btn')?.addEventListener('click', openGlobalSearch);
       document.getElementById('close-global-search-btn').addEventListener('click', () => { gsModal.classList.add('hidden'); syncBodyScrollLock(); });
       gsModal.addEventListener('click', e => { if (e.target === gsModal) { gsModal.classList.add('hidden'); syncBodyScrollLock(); } });
       gsInput.addEventListener('input', debounce(e => renderGlobalSearchResults(e.target.value), 160));
@@ -3247,7 +4376,9 @@
         const sp = e.target.closest('[data-gs-speak]');
         if (sp) { speakText(sp.dataset.gsSpeak); return; }
         const cp = e.target.closest('[data-gs-copy]');
-        if (cp) copyText(cp.dataset.gsCopy);
+        if (cp) { copyText(cp.dataset.gsCopy); return; }
+        const jp = e.target.closest('[data-gs-jump]');
+        if (jp) { jumpToSearchHit(Number(jp.dataset.gsJump)); }
       });
 
       document.getElementById('id-sos-grid').addEventListener('click', e => {
@@ -3283,10 +4414,49 @@
         const btn = e.target.closest('[data-speak-unit]');
         if (btn) speakText(btn.dataset.speakUnit);
       });
-      // Expert Panel: Four No's TTS, Unit Converter & NATO Phonetic
+
+      // Expert Panel: Four No's TTS, VN 2026 Showcase Pitches, Unit Converter & NATO Phonetic
       document.getElementById('speak-four-nos-btn').addEventListener('click', () => {
         speakText('Vietnam consistently adheres to its Four Nos defence policy: no military alliances; no siding with one country against another; no foreign military bases or using Vietnamese territory to oppose other countries; and no using force or threatening to use force in international relations.');
       });
+      document.getElementById('showcase-pitches-grid')?.addEventListener('click', e => {
+        const termBtn = e.target.closest('[data-speak-term]');
+        if (termBtn) {
+          speakText(termBtn.dataset.speakTerm);
+          return;
+        }
+        const pitches = getShowcasePitches();
+        const sp = e.target.closest('[data-speak-pitch]');
+        if (sp) {
+          const item = pitches.find(x => x.id === sp.dataset.speakPitch);
+          if (item) speakText(item.en, 1.0);
+          return;
+        }
+        const sl = e.target.closest('[data-slow-pitch]');
+        if (sl) {
+          const item = pitches.find(x => x.id === sl.dataset.slowPitch);
+          if (item) speakText(item.en, 0.75);
+          return;
+        }
+        const pr = e.target.closest('[data-practice-pitch]');
+        if (pr) {
+          const item = pitches.find(x => x.id === pr.dataset.practicePitch);
+          if (item) practicePronunciation(item.en);
+          return;
+        }
+        const fd = e.target.closest('[data-field-pitch]');
+        if (fd) {
+          const item = pitches.find(x => x.id === fd.dataset.fieldPitch);
+          if (item) openFieldDisplay(item.en, item.vi, `${item.tag} • VN Defence Expo 2026`);
+        }
+      });
+      document.getElementById('pronunciation-traps-grid')?.addEventListener('click', e => {
+        const usBtn = e.target.closest('[data-speak-trap]');
+        if (usBtn) { speakText(usBtn.dataset.speakTrap, 0.9, 'en-US'); return; }
+        const ukBtn = e.target.closest('[data-speak-trap-uk]');
+        if (ukBtn) { speakText(ukBtn.dataset.speakTrapUk, 0.9, 'en-GB'); }
+      });
+
       const bindPair = (idA, idB, factor) => {
         const a = document.getElementById(idA);
         const b = document.getElementById(idB);
@@ -3324,10 +4494,10 @@
         state.speechRate = 1.0; updateVoiceButtons(); saveProgress(); showToast('Đã chỉnh tốc độ đọc chuẩn (1.0x).');
       });
 
-      // Export & Import JSON progress + custom glossary
+      // Export & Import JSON progress + custom glossary + V9 state
       document.getElementById('export-progress-btn').addEventListener('click', () => {
         const payload = {
-          version: 'v7',
+          version: 'v9',
           exportedAt: new Date().toISOString(),
           masteredVocab: state.masteredVocab,
           reviewVocab: state.reviewVocab,
@@ -3336,12 +4506,16 @@
           bestQuizScore: state.bestQuizScore,
           bestQuizPct: state.bestQuizPct,
           bestQuizDetail: state.bestQuizDetail,
+          bestQuizByTrack: state.bestQuizByTrack,
           customVocab: state.customVocab,
           dailyProgress: state.dailyProgress,
           idChecklistDone: state.idChecklistDone,
           idPinnedPhrases: state.idPinnedPhrases,
           idHotlines: state.idHotlines,
           idLogs: state.idLogs,
+          activeDesk: state.activeDesk,
+          liveScheduleNote: state.liveScheduleNote,
+          activeMultiLang: state.activeMultiLang,
           accent: state.accent,
           speechRate: state.speechRate,
           theme: state.theme,
@@ -3351,12 +4525,12 @@
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
         a.href = url;
-        a.download = 'vn_defence_expo_2026_backup.json';
+        a.download = 'vn_defence_expo_2026_v9_backup.json';
         document.body.appendChild(a);
         a.click();
         a.remove();
         setTimeout(() => URL.revokeObjectURL(url), 500);
-        showToast('Đã xuất file sao lưu tiến độ & từ đơn vị (.json)!', 'success');
+        showToast('Đã xuất file sao lưu tiến độ & dữ liệu Quầy TT (.json)!', 'success');
       });
       const importInput = document.getElementById('import-progress-file');
       document.getElementById('import-progress-btn').addEventListener('click', () => importInput.click());
@@ -3374,12 +4548,16 @@
             if (typeof parsed.bestQuizScore === 'number') state.bestQuizScore = parsed.bestQuizScore;
             if (typeof parsed.bestQuizPct === 'number') state.bestQuizPct = parsed.bestQuizPct;
             if (typeof parsed.bestQuizDetail === 'string') state.bestQuizDetail = parsed.bestQuizDetail;
+            if (parsed.bestQuizByTrack && typeof parsed.bestQuizByTrack === 'object') state.bestQuizByTrack = parsed.bestQuizByTrack;
             if (Array.isArray(parsed.customVocab)) state.customVocab = parsed.customVocab;
             if (parsed.dailyProgress && typeof parsed.dailyProgress === 'object') state.dailyProgress = parsed.dailyProgress;
             if (Array.isArray(parsed.idChecklistDone)) state.idChecklistDone = parsed.idChecklistDone;
             if (Array.isArray(parsed.idPinnedPhrases)) state.idPinnedPhrases = parsed.idPinnedPhrases;
             if (parsed.idHotlines && typeof parsed.idHotlines === 'object') state.idHotlines = { ...state.idHotlines, ...parsed.idHotlines };
             if (Array.isArray(parsed.idLogs)) state.idLogs = parsed.idLogs;
+            if (['desk1', 'desk2', 'desk3'].includes(parsed.activeDesk)) state.activeDesk = parsed.activeDesk;
+            if (typeof parsed.liveScheduleNote === 'string') state.liveScheduleNote = parsed.liveScheduleNote;
+            if (['ru', 'zh', 'fr', 'ja', 'ko', 'ar'].includes(parsed.activeMultiLang)) state.activeMultiLang = parsed.activeMultiLang;
             if (parsed.accent === 'en-US' || parsed.accent === 'en-GB') state.accent = parsed.accent;
             if (parsed.speechRate === 0.75 || parsed.speechRate === 1.0) state.speechRate = parsed.speechRate;
             if (parsed.theme === 'dark' || parsed.theme === 'light') state.theme = parsed.theme;
@@ -3421,13 +4599,21 @@
         showToast(state.fcReversed ? 'Đã chuyển sang chế độ Việt → Anh!' : 'Đã chuyển sang chế độ Anh → Việt.');
       });
 
-      // Quiz length buttons
+      // Quiz track & length controls
+      document.getElementById('quiz-track-pills')?.addEventListener('click', e => {
+        const btn = e.target.closest('[data-qtrack]');
+        if (!btn) return;
+        state.quizTrack = btn.dataset.qtrack;
+        initQuiz();
+        renderQuiz();
+        showToast(`Đã chọn bộ đề: ${btn.textContent.trim()} (${state.quizPool.length} câu).`);
+      });
       document.querySelectorAll('.qlen-btn').forEach(btn => {
         btn.addEventListener('click', () => {
-          state.quizLength = Number(btn.dataset.qlen);
+          state.quizLength = btn.dataset.qlen === 'all' ? 'all' : Number(btn.dataset.qlen);
           initQuiz();
           renderQuiz();
-          showToast(`Đã tạo đề kiểm tra ngẫu nhiên ${state.quizLength} câu.`);
+          showToast(`Đã tạo đề kiểm tra ngẫu nhiên ${state.quizPool.length} câu.`);
         });
       });
 
@@ -3459,6 +4645,11 @@
 
       // Quiz controls
       document.getElementById('quiz-card').addEventListener('click', e => {
+        const spBtn = e.target.closest('[data-quiz-speak]');
+        if (spBtn) {
+          speakText(spBtn.dataset.quizSpeak, 0.9);
+          return;
+        }
         const optBtn = e.target.closest('[data-quiz-opt]');
         if (optBtn && !state.quizAnswered) {
           const idx = Number(optBtn.dataset.quizOpt);
@@ -3482,12 +4673,24 @@
             state.quizFinished = true;
             const totalQ = state.quizPool.length || 1;
             const pct = Math.round((state.quizScore / totalQ) * 100);
-            if (!state.quizReviewMode && (state.bestQuizPct === null || pct > state.bestQuizPct || (pct === state.bestQuizPct && state.quizScore > (state.bestQuizScore || 0)))) {
-              state.bestQuizScore = state.quizScore;
-              state.bestQuizPct = pct;
-              state.bestQuizDetail = `${state.quizScore} / ${totalQ} (${pct}%)`;
-              saveProgress();
-              renderOverview();
+            if (!state.quizReviewMode) {
+              let changed = false;
+              if (state.bestQuizPct === null || pct > state.bestQuizPct || (pct === state.bestQuizPct && state.quizScore > (state.bestQuizScore || 0))) {
+                state.bestQuizScore = state.quizScore;
+                state.bestQuizPct = pct;
+                state.bestQuizDetail = `${state.quizScore} / ${totalQ} (${pct}%)`;
+                changed = true;
+              }
+              const trackKey = state.quizTrack || 'all';
+              const prevTrack = state.bestQuizByTrack && state.bestQuizByTrack[trackKey];
+              if (!prevTrack || pct > prevTrack.pct || (pct === prevTrack.pct && state.quizScore > prevTrack.score)) {
+                state.bestQuizByTrack = { ...state.bestQuizByTrack, [trackKey]: { score: state.quizScore, total: totalQ, pct } };
+                changed = true;
+              }
+              if (changed) {
+                saveProgress();
+                renderOverview();
+              }
             }
           }
           renderQuiz();
@@ -3515,8 +4718,8 @@
           resetModal.classList.add('hidden');
           cvModal.classList.add('hidden');
           gsModal.classList.add('hidden');
-          document.getElementById('field-display-modal')?.classList.add('hidden');
-          syncBodyScrollLock();
+          if (fmModal) fmModal.classList.add('hidden');
+          closeFieldDisplayModal();
           return;
         }
         const tag = (e.target && e.target.tagName) || '';
@@ -3548,20 +4751,52 @@
       loadProgress();
       applyThemeAndFont();
       updateVoiceButtons();
+      syncShiftLogDeskSelect();
       bindEvents();
-      // Field Display Card modal controls
+      // Field Display Card modal controls (with 180° flip, Sunlight, Quick Slate, Wake Lock)
       const fdModal = document.getElementById('field-display-modal');
-      const closeFd = () => { fdModal?.classList.add('hidden'); syncBodyScrollLock(); };
-      document.getElementById('close-field-display-btn')?.addEventListener('click', closeFd);
-      fdModal?.addEventListener('click', e => { if (e.target === fdModal) closeFd(); });
-      document.getElementById('field-display-speak-btn')?.addEventListener('click', () => speakText(activeFieldDisplayText, 1.0));
-      document.getElementById('field-display-slow-btn')?.addEventListener('click', () => speakText(activeFieldDisplayText, 0.75));
+      document.getElementById('close-field-display-btn')?.addEventListener('click', closeFieldDisplayModal);
+      fdModal?.addEventListener('click', e => { if (e.target === fdModal) closeFieldDisplayModal(); });
+      document.getElementById('field-display-speak-btn')?.addEventListener('click', () => speakText(activeFieldDisplayText, 1.0, activeFieldDisplayLang));
+      document.getElementById('field-display-slow-btn')?.addEventListener('click', () => speakText(activeFieldDisplayText, 0.75, activeFieldDisplayLang));
+      document.getElementById('field-display-flip-btn')?.addEventListener('click', () => {
+        if (!fdModal) return;
+        const flipped = fdModal.classList.toggle('is-flipped-180');
+        const label = document.querySelector('#field-display-flip-btn span');
+        if (label) label.textContent = flipped ? 'Đã xoay 180°' : 'Xoay 180°';
+      });
       document.getElementById('field-display-contrast-btn')?.addEventListener('click', () => {
         if (!fdModal) return;
         const isSun = fdModal.classList.toggle('field-display-sunlight');
         const label = document.querySelector('#field-display-contrast-btn span');
-        if (label) label.textContent = isSun ? 'Nền tối (Trong nhà)' : 'Nền sáng (Ngoài trời)';
+        if (label) label.textContent = isSun ? 'Nền tối' : 'Nền sáng';
       });
+      document.getElementById('field-display-slate-btn')?.addEventListener('click', () => {
+        const bar = document.getElementById('field-display-slate-bar');
+        const inp = document.getElementById('field-display-slate-input');
+        if (!bar) return;
+        bar.classList.toggle('hidden');
+        if (!bar.classList.contains('hidden') && inp) {
+          inp.value = activeFieldDisplayText;
+          inp.focus();
+        }
+      });
+      const applyInlineSlate = () => {
+        const inp = document.getElementById('field-display-slate-input');
+        const txt = (inp && inp.value || '').trim();
+        if (!txt) return;
+        activeFieldDisplayText = txt;
+        activeFieldDisplayLang = null;
+        const enEl = document.getElementById('field-display-en');
+        if (enEl) { enEl.textContent = txt; enEl.setAttribute('dir', 'ltr'); }
+        document.getElementById('field-display-vi').textContent = 'Bảng viết nhanh • VN Defence Expo 2026';
+        document.getElementById('field-display-slate-bar')?.classList.add('hidden');
+      };
+      document.getElementById('field-display-slate-apply')?.addEventListener('click', applyInlineSlate);
+      document.getElementById('field-display-slate-input')?.addEventListener('keydown', e => {
+        if (e.key === 'Enter') { e.preventDefault(); applyInlineSlate(); }
+      });
+
       setTab('overview');
       // Register Offline PWA Service Worker (works on GitHub Pages HTTPS & localhost)
       if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
