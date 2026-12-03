@@ -56,7 +56,7 @@
       <div class="flex items-center justify-between h-16 gap-2">
         <!-- Brand with Official VDI Logo (User-Provided) -->
         <button id="brand-home-btn" type="button" class="flex items-center gap-2.5 text-left focus:outline-none group shrink-0">
-          <div class="bg-white px-2 py-1 rounded-lg shadow-md ring-1 ring-amber-400/80 flex items-center justify-center shrink-0">
+          <div class="logo-badge-light bg-white px-2 py-1 rounded-lg shadow-md ring-1 ring-amber-400/80 flex items-center justify-center shrink-0">
             <img
               src="./assets/images/logo-expo.png"
               alt="Logo VDI - Triển lãm Quốc phòng quốc tế Việt Nam 2026"
@@ -65,7 +65,7 @@
           </div>
           <div class="leading-tight hidden sm:block">
             <div class="font-extrabold text-sm tracking-tight text-white group-hover:text-amber-300 transition">VN Defence 2026</div>
-            <div class="text-[10px] text-amber-300/95 font-semibold tracking-wider uppercase">English Command Hub</div>
+            <div class="text-[10px] text-amber-300/95 font-semibold tracking-wider uppercase">English Command Hub v9</div>
           </div>
         </button>
 
@@ -91,8 +91,11 @@
           </button>
         </nav>
 
-        <!-- Right Controls: Global Search + Theme + Font Size + Accent + Compact Speed + Mobile Settings -->
+        <!-- Right Controls: Live Field Mode + Global Search + Theme + Font Size + Accent + Compact Speed + Mobile Settings -->
         <div class="flex items-center gap-1 shrink-0">
+          <button id="open-field-mode-btn" type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-crimson-700 hover:bg-crimson-600 border border-amber-400/60 text-amber-100 text-xs font-bold shadow-sm transition" title="Mở Bảng điều khiển Trực chiến 1 chạm (Field Ops Mode)" aria-label="Bật chế độ Trực chiến">
+            <i data-lucide="radio" class="w-3.5 h-3.5 text-amber-300"></i><span class="hidden sm:inline">Trực chiến</span><span class="sm:hidden">SOS</span>
+          </button>
           <button id="open-global-search-btn" type="button" class="p-2 rounded-lg bg-navy-800 hover:bg-amber-500 hover:text-navy-950 border border-navy-700 text-slate-200 transition" title="Tìm kiếm toàn cục (Ctrl+K)" aria-label="Tìm kiếm nhanh toàn ứng dụng">
             <i data-lucide="search" class="w-4 h-4"></i>
           </button>
@@ -126,13 +129,13 @@
         <i data-lucide="messages-square" class="w-4 h-4"></i>Mẫu câu Giao tiếp
       </button>
       <button type="button" data-tab="roleplay" class="mobile-nav-tab w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium flex items-center gap-2.5">
-        <i data-lucide="mic" class="w-4 h-4"></i>Hội thoại Thực chiến
+        <i data-lucide="mic" class="w-4 h-4"></i>Hội thoại Thực chiến (14 kịch bản)
       </button>
       <button type="button" data-tab="infodesk" class="mobile-nav-tab w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium flex items-center gap-2.5">
-        <i data-lucide="life-buoy" class="w-4 h-4"></i>Quầy Thông tin Chung (3 Quầy)
+        <i data-lucide="life-buoy" class="w-4 h-4"></i>Quầy Thông tin, Sơ đồ &amp; Đa ngôn ngữ
       </button>
       <button type="button" data-tab="reference" class="mobile-nav-tab w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium flex items-center gap-2.5">
-        <i data-lucide="award" class="w-4 h-4"></i>Quân hàm, Viết tắt &amp; Kiểm tra
+        <i data-lucide="award" class="w-4 h-4"></i>Quân hàm, Khí tài 2026 &amp; Thi (80 câu)
       </button>
       <div class="pt-2 mt-2 border-t border-navy-800 space-y-2 px-3 py-1.5">
         <div class="flex items-center justify-between">
@@ -155,72 +158,66 @@
   </header>
 
   <!-- Main Content -->
-  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-5 sm:py-7 pb-24 lg:pb-10">
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-6 pb-24 lg:pb-10">
 
     <!-- ==================== TAB 1: OVERVIEW ==================== -->
-    <section id="view-overview" class="space-y-6">
-      <!-- Hero Banner -->
-      <div class="relative rounded-2xl overflow-hidden shadow-lg bg-navy-900 min-h-[280px] sm:min-h-[320px] flex items-end">
+    <section id="view-overview" class="space-y-5">
+      <!-- Compact Ceremonial Hero Banner -->
+      <div class="relative rounded-2xl overflow-hidden shadow-lg bg-navy-900 min-h-[210px] sm:min-h-[260px] flex items-end">
         <img
           src="./assets/images/hero-banner.jpg"
           alt="Không gian Triển lãm Quốc phòng quốc tế"
-          class="absolute inset-0 w-full h-full object-cover object-center opacity-70"
+          class="absolute inset-0 w-full h-full object-cover object-center opacity-65"
         />
-        <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-900/80 to-navy-900/35 tactical-grid-bg"></div>
-        <div class="relative z-10 w-full p-6 sm:p-8 flex flex-col lg:flex-row lg:items-end justify-between gap-6">
-          <div class="max-w-2xl space-y-3">
-            <div class="flex flex-wrap items-center gap-3.5 mb-1">
-              <div class="flex items-center gap-2.5 bg-white/10 backdrop-blur-md px-3 py-2 rounded-2xl border border-amber-400/40 shadow-lg">
+        <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-900/85 to-navy-900/40 tactical-grid-bg"></div>
+        <div class="relative z-10 w-full p-5 sm:p-7 flex flex-col lg:flex-row lg:items-end justify-between gap-5">
+          <div class="max-w-2xl space-y-2.5">
+            <div class="flex flex-wrap items-center gap-3">
+              <div class="flex items-center gap-2 bg-white/10 backdrop-blur-md px-2.5 py-1.5 rounded-xl border border-amber-400/40 shadow-md">
                 <img
                   src="./assets/images/emblem-left.png"
                   alt="Biểu trưng Bộ Quốc phòng Việt Nam"
-                  class="h-12 sm:h-14 w-auto object-contain drop-shadow"
+                  class="h-10 sm:h-12 w-auto object-contain drop-shadow"
                 />
-                <div class="w-px h-10 bg-amber-400/35"></div>
+                <div class="w-px h-8 bg-amber-400/35"></div>
                 <img
                   src="./assets/images/emblem-right.png"
                   alt="Quân huy Quân đội Nhân dân Việt Nam"
-                  class="h-11 sm:h-14 w-auto object-contain drop-shadow"
+                  class="h-9 sm:h-12 w-auto object-contain drop-shadow"
                 />
               </div>
               <div class="space-y-1">
                 <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md bg-crimson-700/95 border border-amber-400/60 text-amber-200 text-[10px] sm:text-[11px] font-bold uppercase tracking-widest shadow-sm">
                   ★ Bộ Quốc phòng Việt Nam • Vietnam Defence Expo 2026 ★
                 </div>
-                <div class="text-xs text-slate-100 font-medium">Sân bay Gia Lâm, Hà Nội • 10–13/12/2026</div>
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="text-xs text-amber-200 font-semibold">10–13/12/2026 • Sân bay Gia Lâm, Hà Nội</span>
+                  <span id="expo-countdown-text" class="px-2.5 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-[11px] font-semibold">
+                    Đang tính trạng thái...
+                  </span>
+                </div>
               </div>
             </div>
-            <div class="inline-flex flex-wrap items-center gap-2">
-              <span class="px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-300 text-xs font-semibold tracking-wide uppercase">
-                10–13/12/2026 • Sân bay Gia Lâm, Hà Nội
-              </span>
-              <span class="px-3 py-1 rounded-full bg-white/10 border border-white/20 text-slate-200 text-xs font-medium">
-                Mở cửa tự do: 12/12 (09:00–17:00) &amp; 13/12 (09:00–15:00)
-              </span>
-              <span id="expo-countdown-text" class="px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-xs font-semibold">
-                Đang tính đếm ngược...
-              </span>
-            </div>
-            <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight leading-tight">
-              Cẩm nang Tiếng Anh Chuyên ngành Triển lãm Quốc phòng 2026
+            <h1 class="text-xl sm:text-3xl font-extrabold text-white tracking-tight leading-tight">
+              Trung tâm Tiếng Anh Quốc phòng &amp; Tác nghiệp Hiện trường 2026
             </h1>
-            <p class="text-sm sm:text-base text-slate-200 leading-relaxed">
-              Chủ đề: <span class="text-amber-300 font-semibold italic">“Peace, Friendship, Cooperation for Mutual Development”</span>
-              (Hòa bình, Hữu nghị, Hợp tác cùng phát triển). Kho nội dung toàn diện (chạy 100% offline): 280 thuật ngữ (16 chuyên ngành gồm Quân hàm, Đảng–Nhà nước TT 05/2026, C-UAS, Hải quan ATA Carnet &amp; Quầy Thông tin), 126 mẫu câu (gồm 66 mẫu chuyên biệt Quầy Thông tin), 15 thẻ SOS, 10 kịch bản Hội thoại Thực chiến &amp; 40 câu trắc nghiệm.
+            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">
+              Chủ đề: <span class="text-amber-300 font-semibold italic">“Peace, Friendship, Cooperation for Mutual Development”</span> —
+              <span id="hero-summary-counts">300 thuật ngữ, 126 mẫu câu, 14 kịch bản Hội thoại, 80 câu Trắc nghiệm theo vai trò, 10 Elevator Pitch khí tài VN 2026, 15 SOS &amp; 12 thẻ Đa ngôn ngữ</span>. Chạy 100% offline.
             </p>
           </div>
           <!-- Overall Progress Widget -->
-          <div class="bg-navy-950/85 backdrop-blur-md border border-white/15 rounded-xl p-4 w-full lg:w-80 shrink-0 space-y-3">
+          <div class="bg-navy-950/85 backdrop-blur-md border border-white/15 rounded-xl p-3.5 sm:p-4 w-full lg:w-80 shrink-0 space-y-2.5">
             <div>
-              <div class="flex items-center justify-between text-xs text-slate-300 mb-1.5">
+              <div class="flex items-center justify-between text-xs text-slate-300 mb-1">
                 <span class="font-semibold uppercase tracking-wider">Mức độ sẵn sàng</span>
                 <span id="overview-readiness-pct" class="font-bold text-amber-400 text-sm">0%</span>
               </div>
-              <div class="w-full h-2.5 bg-slate-800 rounded-full overflow-hidden mb-1.5">
+              <div class="w-full h-2 bg-slate-800 rounded-full overflow-hidden mb-1">
                 <div id="overview-readiness-bar" class="h-full bg-gradient-to-r from-amber-500 to-emerald-400 rounded-full transition-all duration-500" style="width: 0%"></div>
               </div>
               <div class="flex items-center justify-between text-xs text-slate-400">
-                <span id="overview-readiness-detail">0/280 thuật ngữ đã thuộc</span>
+                <span id="overview-readiness-detail">0/300 thuật ngữ đã thuộc</span>
                 <button id="open-reset-modal-btn" type="button" class="text-slate-300 hover:text-amber-300 underline transition">Đặt lại</button>
               </div>
             </div>
@@ -249,15 +246,64 @@
         </div>
       </div>
 
+      <!-- Quick Field Command Strip (Above the Fold on Mobile & Desktop) -->
+      <div class="grid grid-cols-2 lg:grid-cols-5 gap-2.5 sm:gap-3">
+        <button id="ov-open-field-mode-btn" type="button" class="p-3 sm:p-3.5 rounded-xl bg-crimson-700 hover:bg-crimson-600 text-white shadow-sm flex items-center gap-2.5 text-left transition border border-amber-400/50">
+          <div class="w-9 h-9 rounded-lg bg-white/15 flex items-center justify-center shrink-0">
+            <i data-lucide="radio" class="w-5 h-5 text-amber-300"></i>
+          </div>
+          <div class="min-w-0">
+            <div class="font-bold text-xs sm:text-sm leading-tight">Chế độ Trực chiến</div>
+            <div class="text-[11px] text-amber-200/90 truncate">SOS, Hotline, Bảng viết</div>
+          </div>
+        </button>
+        <button id="ov-quick-search-btn" type="button" class="p-3 sm:p-3.5 rounded-xl bg-white hover:border-amber-500 border border-slate-200 shadow-sm flex items-center gap-2.5 text-left transition">
+          <div class="w-9 h-9 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center shrink-0">
+            <i data-lucide="search" class="w-5 h-5"></i>
+          </div>
+          <div class="min-w-0">
+            <div class="font-bold text-xs sm:text-sm text-navy-900 leading-tight">Tra cứu nhanh</div>
+            <div class="text-[11px] text-slate-500 truncate">Gõ không dấu (Ctrl+K)</div>
+          </div>
+        </button>
+        <button id="ov-open-map-btn" type="button" class="p-3 sm:p-3.5 rounded-xl bg-white hover:border-amber-500 border border-slate-200 shadow-sm flex items-center gap-2.5 text-left transition">
+          <div class="w-9 h-9 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+            <i data-lucide="map" class="w-5 h-5"></i>
+          </div>
+          <div class="min-w-0">
+            <div class="font-bold text-xs sm:text-sm text-navy-900 leading-tight">Lịch 4 ngày &amp; Sơ đồ</div>
+            <div class="text-[11px] text-slate-500 truncate">Chỉ đường từ 3 Quầy</div>
+          </div>
+        </button>
+        <button id="ov-open-multilang-btn" type="button" class="p-3 sm:p-3.5 rounded-xl bg-white hover:border-amber-500 border border-slate-200 shadow-sm flex items-center gap-2.5 text-left transition">
+          <div class="w-9 h-9 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center shrink-0">
+            <i data-lucide="languages" class="w-5 h-5"></i>
+          </div>
+          <div class="min-w-0">
+            <div class="font-bold text-xs sm:text-sm text-navy-900 leading-tight">Giơ thẻ 6 Ngôn ngữ</div>
+            <div class="text-[11px] text-slate-500 truncate">Nga, Trung, Pháp, Nhật...</div>
+          </div>
+        </button>
+        <button id="ov-open-pitches-btn" type="button" class="col-span-2 lg:col-span-1 p-3 sm:p-3.5 rounded-xl bg-white hover:border-amber-500 border border-slate-200 shadow-sm flex items-center gap-2.5 text-left transition">
+          <div class="w-9 h-9 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center shrink-0">
+            <i data-lucide="presentation" class="w-5 h-5"></i>
+          </div>
+          <div class="min-w-0">
+            <div class="font-bold text-xs sm:text-sm text-navy-900 leading-tight">10 Khí tài VN 2026</div>
+            <div class="text-[11px] text-slate-500 truncate">Elevator Pitch &amp; Hình vẽ</div>
+          </div>
+        </button>
+      </div>
+
       <!-- KPI Cards -->
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
         <div class="bg-white rounded-xl p-4 border border-slate-200 shadow-sm">
           <div class="flex items-center justify-between mb-2">
             <span class="text-xs font-semibold text-slate-500 uppercase">Từ vựng đã thuộc</span>
             <div class="w-8 h-8 rounded-lg bg-blue-50 text-blue-700 flex items-center justify-center"><i data-lucide="book-open" class="w-4 h-4"></i></div>
           </div>
-          <div id="stat-vocab" class="text-2xl font-bold text-navy-900">0 / 280</div>
-          <p class="text-xs text-slate-500 mt-1">16 nhóm (gồm Quầy TT, Đảng, Quân hàm)</p>
+          <div id="stat-vocab" class="text-2xl font-bold text-navy-900">0 / 300</div>
+          <p class="text-xs text-slate-500 mt-1">16 chuyên ngành + Khí tài 2026 &amp; Hải quân</p>
         </div>
         <div class="bg-white rounded-xl p-4 border border-slate-200 shadow-sm">
           <div class="flex items-center justify-between mb-2">
@@ -272,8 +318,8 @@
             <span class="text-xs font-semibold text-slate-500 uppercase">Hội thoại hoàn thành</span>
             <div class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center"><i data-lucide="mic" class="w-4 h-4"></i></div>
           </div>
-          <div id="stat-roleplay" class="text-2xl font-bold text-navy-900">0 / 10</div>
-          <p class="text-xs text-slate-500 mt-1">10 kịch bản (gồm 3 kịch bản trực Quầy TT)</p>
+          <div id="stat-roleplay" class="text-2xl font-bold text-navy-900">0 / 14</div>
+          <p class="text-xs text-slate-500 mt-1">14 kịch bản (VIP, B2B, ATA Carnet, Quầy TT, Y tế)</p>
         </div>
         <div class="bg-white rounded-xl p-4 border border-slate-200 shadow-sm">
           <div class="flex items-center justify-between mb-2">
@@ -281,7 +327,7 @@
             <div class="w-8 h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center"><i data-lucide="trophy" class="w-4 h-4"></i></div>
           </div>
           <div id="stat-quiz" class="text-2xl font-bold text-navy-900">Chưa thi</div>
-          <p class="text-xs text-slate-500 mt-1">40 câu trắc nghiệm trộn ngẫu nhiên</p>
+          <p class="text-xs text-slate-500 mt-1">80 câu trắc nghiệm phân theo 4 vai trò</p>
         </div>
       </div>
 
@@ -396,12 +442,21 @@
 
     <!-- ==================== TAB 2: VOCABULARY, FLASHCARDS & LISTENING ==================== -->
     <section id="view-vocab" class="hidden space-y-5">
+      <!-- Mobile Study Sub-Switch (Pairs with 5-tab iOS Bottom Nav) -->
+      <div class="lg:hidden grid grid-cols-2 gap-1.5 bg-white p-1.5 rounded-xl border border-slate-200 shadow-sm">
+        <button type="button" data-tab="vocab" class="py-2 rounded-lg text-xs font-bold bg-navy-900 text-amber-300 flex items-center justify-center gap-1.5 shadow-sm">
+          <i data-lucide="book-open" class="w-4 h-4"></i>Từ vựng &amp; Flashcard
+        </button>
+        <button type="button" data-tab="phrases" class="py-2 rounded-lg text-xs font-semibold text-slate-600 hover:bg-slate-100 flex items-center justify-center gap-1.5">
+          <i data-lucide="messages-square" class="w-4 h-4"></i>60 Mẫu câu Đối ngoại
+        </button>
+      </div>
       <!-- Toolbar -->
       <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-4">
         <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
           <div>
-            <h2 id="vocab-section-title" class="text-xl font-bold text-navy-900">Từ vựng &amp; Thuật ngữ Quân sự – Đối ngoại – Quầy Thông tin (280 thuật ngữ)</h2>
-            <p class="text-sm text-slate-500">Đầy đủ 16 chuyên ngành: Toàn bộ Quân hàm (từ Binh nhì, Chuẩn úy đến Đại tướng), Chức danh &amp; Cơ quan Quân đội, Tổ chức Đảng – Nhà nước (TT 05/2026/TT-BNG), Khí tài 2026 (C-UAS, T-1, VR), Hải quan ATA Carnet &amp; Quầy Thông tin.</p>
+            <h2 id="vocab-section-title" class="text-xl font-bold text-navy-900">Từ vựng &amp; Thuật ngữ Quân sự – Đối ngoại – Quầy Thông tin (300 thuật ngữ)</h2>
+            <p class="text-sm text-slate-500">Đầy đủ 16 chuyên ngành: Toàn bộ Quân hàm (VN, Hải quân &amp; NATO OF-6), Chức danh Ngoại giao–Quân đội, Đảng–Nhà nước (TT 05/2026), Khí tài 2026 (XCB-01, VCS-01, S-125-VT, T-1, C-UAS, VR), Hải quan ATA Carnet &amp; Quầy Thông tin.</p>
           </div>
           <div class="flex flex-wrap items-center gap-2">
             <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-xl">
@@ -449,7 +504,7 @@
       <!-- Flashcard View -->
       <div id="vocab-flashcard-container" class="hidden max-w-2xl mx-auto space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-2 text-sm text-slate-600 px-1">
-          <span id="fc-counter" class="font-semibold text-navy-900">Thẻ 1 / 280</span>
+          <span id="fc-counter" class="font-semibold text-navy-900">Thẻ 1 / 300</span>
           <div class="flex items-center gap-1.5">
             <button id="fc-shuffle-btn" type="button" class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:border-amber-500 text-xs font-semibold text-navy-900 flex items-center gap-1 transition">
               <i data-lucide="shuffle" class="w-3.5 h-3.5"></i>Trộn thẻ
@@ -476,7 +531,7 @@
                 <div id="fc-ipa" class="text-sm sm:text-base text-amber-600 font-mono"></div>
               </div>
               <div class="text-center text-xs text-slate-400 flex items-center justify-center gap-1.5">
-                <i data-lucide="rotate-cw" class="w-3.5 h-3.5"></i>Nhấn vào thẻ hoặc bấm Space để lật xem nghĩa tiếng Việt
+                <i data-lucide="rotate-cw" class="w-3.5 h-3.5"></i>Chạm thẻ / Space để lật • Vuốt trái/phải để chuyển thẻ
               </div>
             </div>
 
@@ -499,7 +554,7 @@
                   <div id="fc-ex-vi" class="text-xs text-slate-300 italic"></div>
                 </div>
               </div>
-              <div class="text-center text-xs text-slate-400">Nhấn vào thẻ để quay lại mặt trước</div>
+              <div class="text-center text-xs text-slate-400">Chạm thẻ để lật lại • Vuốt trái/phải để chuyển thẻ</div>
             </div>
           </div>
         </div>
@@ -551,6 +606,15 @@
 
     <!-- ==================== TAB 3: SITUATIONAL PHRASEBOOK ==================== -->
     <section id="view-phrases" class="hidden space-y-5">
+      <!-- Mobile Study Sub-Switch -->
+      <div class="lg:hidden grid grid-cols-2 gap-1.5 bg-white p-1.5 rounded-xl border border-slate-200 shadow-sm">
+        <button type="button" data-tab="vocab" class="py-2 rounded-lg text-xs font-semibold text-slate-600 hover:bg-slate-100 flex items-center justify-center gap-1.5">
+          <i data-lucide="book-open" class="w-4 h-4"></i>Từ vựng &amp; Flashcard
+        </button>
+        <button type="button" data-tab="phrases" class="py-2 rounded-lg text-xs font-bold bg-navy-900 text-amber-300 flex items-center justify-center gap-1.5 shadow-sm">
+          <i data-lucide="messages-square" class="w-4 h-4"></i>60 Mẫu câu Đối ngoại
+        </button>
+      </div>
       <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-4">
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
           <div>
@@ -575,10 +639,13 @@
 
     <!-- ==================== TAB 4: INTERACTIVE ROLE-PLAY ==================== -->
     <section id="view-roleplay" class="hidden space-y-5">
-      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5">
-        <h2 class="text-xl font-bold text-navy-900">Mô phỏng Hội thoại Thực chiến (10 Kịch bản)</h2>
-        <p class="text-sm text-slate-500 mt-1">Các lựa chọn được xáo trộn ngẫu nhiên mỗi lượt. Bấm nghe lại cả lời đối tác và câu trả lời của bạn để luyện nói nhại theo (shadowing).</p>
-        <div id="roleplay-scenario-cards" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 mt-4"></div>
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-3">
+        <div>
+          <h2 class="text-xl font-bold text-navy-900">Mô phỏng Hội thoại Thực chiến (14 Kịch bản)</h2>
+          <p class="text-sm text-slate-500 mt-1">Bao phủ toàn diện Đối ngoại VIP, Đàm phán B2B/ToT, Hải quan ATA Carnet, Trực 3 Quầy Thông tin &amp; Khủng hoảng Y tế – Lãnh sự. Các lựa chọn xáo trộn ngẫu nhiên mỗi lượt.</p>
+        </div>
+        <div id="roleplay-cat-pills" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+        <div id="roleplay-scenario-cards" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3"></div>
       </div>
 
       <!-- Active Roleplay Stage -->
@@ -608,7 +675,7 @@
       <!-- Header Card -->
       <div class="bg-gradient-to-r from-navy-950 via-navy-900 to-navy-800 tactical-grid-bg text-white rounded-2xl p-5 sm:p-6 shadow-md border border-amber-500/35 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
         <div class="flex items-start gap-4">
-          <div class="hidden sm:flex bg-white p-2 rounded-xl shadow-lg ring-2 ring-amber-400/75 shrink-0 mt-0.5 items-center justify-center">
+          <div class="logo-badge-light hidden sm:flex bg-white p-2 rounded-xl shadow-lg ring-2 ring-amber-400/75 shrink-0 mt-0.5 items-center justify-center">
             <img
               src="./assets/images/logo-expo.png"
               alt="Logo VDI"
@@ -621,7 +688,7 @@
           </div>
           <h2 class="text-xl sm:text-2xl font-extrabold tracking-tight">Cẩm nang Tác nghiệp Quầy Thông tin Chung (Information Desk)</h2>
           <p class="text-xs sm:text-sm text-slate-300 max-w-3xl leading-relaxed">
-            Bản hoàn thiện chuyên sâu cho Nhóm 3 Quầy Thông tin: quy trình trực, checklist 12 mục, 66 mẫu câu phản xạ (10 nhóm tình huống), 15 thẻ xử lý sự cố khẩn (SOS), chế độ giơ màn hình 1 chạm và 3 kịch bản mô phỏng trực quầy liên hoàn.
+            Bản hoàn thiện v9 cho Nhóm 3 Quầy Thông tin: Lịch trình 4 ngày, Sơ đồ chỉ đường tương tác từ 3 Quầy, 66 mẫu câu phản xạ, 15 thẻ SOS, 12 thẻ Đa ngôn ngữ (Nga/Trung/Pháp/Nhật/Hàn/Ả Rập), 4 kịch bản diễn tập, Sổ trực &amp; Danh bạ gọi nhanh 1 chạm.
           </p>
           </div>
         </div>
@@ -633,20 +700,26 @@
       </div>
 
       <!-- Info Desk Sub-tabs -->
-      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-2.5 flex flex-wrap items-center gap-1.5">
-        <button type="button" data-idtab="handbook" class="id-subtab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center gap-1.5">
-          <i data-lucide="book-marked" class="w-4 h-4"></i>Cẩm nang &amp; Checklist ca trực
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-2.5 flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+        <button type="button" data-idtab="handbook" class="id-subtab shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center gap-1.5">
+          <i data-lucide="book-marked" class="w-4 h-4"></i>Cẩm nang &amp; Checklist
         </button>
-        <button type="button" data-idtab="phrases" class="id-subtab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center gap-1.5">
+        <button type="button" data-idtab="schedule_map" class="id-subtab shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center gap-1.5">
+          <i data-lucide="map" class="w-4 h-4"></i>Lịch trình &amp; Sơ đồ 3 Quầy
+        </button>
+        <button type="button" data-idtab="phrases" class="id-subtab shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center gap-1.5">
           <i data-lucide="message-circle" class="w-4 h-4"></i>66 Mẫu câu Trực quầy
         </button>
-        <button type="button" data-idtab="sos" class="id-subtab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center gap-1.5">
-          <i data-lucide="zap" class="w-4 h-4"></i>15 Tình huống Bất ngờ (SOS)
+        <button type="button" data-idtab="sos" class="id-subtab shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center gap-1.5">
+          <i data-lucide="zap" class="w-4 h-4"></i>15 Thẻ SOS
         </button>
-        <button type="button" data-idtab="drill" class="id-subtab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center gap-1.5">
-          <i data-lucide="mic" class="w-4 h-4"></i>Luyện Hội thoại Trực quầy
+        <button type="button" data-idtab="multilang" class="id-subtab shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center gap-1.5">
+          <i data-lucide="languages" class="w-4 h-4"></i>Đa ngôn ngữ (6 tiếng)
         </button>
-        <button type="button" data-idtab="log" class="id-subtab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center gap-1.5">
+        <button type="button" data-idtab="drill" class="id-subtab shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center gap-1.5">
+          <i data-lucide="mic" class="w-4 h-4"></i>Hội thoại Trực quầy
+        </button>
+        <button type="button" data-idtab="log" class="id-subtab shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center gap-1.5">
           <i data-lucide="notebook-pen" class="w-4 h-4"></i>Sổ trực &amp; Hotline
         </button>
       </div>
@@ -722,7 +795,71 @@
         </div>
       </div>
 
-      <!-- Sub-tab 2: 30 Dedicated Info Desk Phrases -->
+      <!-- Sub-tab 2 (NEW V8): 4-Day Schedule, Interactive 3-Desk Venue Map & Hanoi Quick Guide -->
+      <div id="id-panel-schedule_map" class="hidden space-y-5">
+        <!-- Interactive Venue Map + Active Desk Directions -->
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-4">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+            <div>
+              <h3 class="text-base sm:text-lg font-bold text-navy-900 flex items-center gap-2">
+                <i data-lucide="map-pin" class="w-5 h-5 text-amber-600"></i>Sơ đồ Mặt bằng Sân bay Gia Lâm &amp; Chỉ đường theo 3 Quầy
+              </h3>
+              <p class="text-xs text-slate-500 mt-0.5">Chọn vị trí quầy bạn đang trực, sau đó chạm vào bất kỳ phân khu nào trên sơ đồ để lấy ngay câu chỉ đường tiếng Anh chuẩn.</p>
+            </div>
+            <div class="flex items-center gap-1.5 bg-slate-100 p-1 rounded-xl shrink-0">
+              <button type="button" data-active-desk="desk1" class="desk-selector-btn px-3 py-1.5 rounded-lg text-xs font-bold transition">Quầy 1 (Cổng A)</button>
+              <button type="button" data-active-desk="desk2" class="desk-selector-btn px-3 py-1.5 rounded-lg text-xs font-bold transition">Quầy 2 (Nhà chính)</button>
+              <button type="button" data-active-desk="desk3" class="desk-selector-btn px-3 py-1.5 rounded-lg text-xs font-bold transition">Quầy 3 (Ngoài trời)</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+            <!-- Schematic Offline SVG Map -->
+            <div class="lg:col-span-7 bg-slate-50 rounded-2xl border border-slate-200 p-3 space-y-2">
+              <div id="venue-map-svg-wrap" class="w-full overflow-x-auto"></div>
+              <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500 px-1">
+                <span>★ Vòng tròn vàng = Vị trí 3 Quầy Thông tin (đánh dấu Q1, Q2, Q3)</span>
+                <span class="font-semibold text-amber-700">Chạm vào từng khu để xem hướng đi</span>
+              </div>
+            </div>
+
+            <!-- Selected Zone Direction Card -->
+            <div id="venue-zone-detail" class="lg:col-span-5 space-y-3"></div>
+          </div>
+        </div>
+
+        <!-- 4-Day Official Bilingual Schedule -->
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <h3 class="text-base sm:text-lg font-bold text-navy-900 flex items-center gap-2">
+                <i data-lucide="calendar-clock" class="w-5 h-5 text-amber-600"></i>Lịch trình 4 Ngày Triển lãm (10–13/12/2026) — Song ngữ
+              </h3>
+              <p class="text-xs text-slate-500 mt-0.5">Tra cứu nhanh khung giờ thương mại vs. mở cửa tự do, giờ bay chào mừng, thao diễn &amp; đóng cửa sớm 15:00 ngày cuối.</p>
+            </div>
+            <div id="schedule-day-pills" class="flex flex-wrap items-center gap-1.5"></div>
+          </div>
+          <div id="schedule-day-content" class="space-y-3"></div>
+
+          <!-- Editable Live Schedule Bulletin (Auto-saved) -->
+          <div class="p-3.5 rounded-xl bg-amber-50/70 border border-amber-200 space-y-2">
+            <label for="live-schedule-note" class="text-xs font-bold text-amber-900 flex items-center gap-1.5">
+              <i data-lucide="megaphone" class="w-4 h-4 text-amber-600"></i>Ghi chú cập nhật giờ đột xuất trong ngày (Tự lưu trên máy):
+            </label>
+            <textarea id="live-schedule-note" rows="2" placeholder="VD: Giờ bay chào mừng dời sang 09:20 do sương mù; Xe buýt cổng A tạm điều tiết sang cổng phụ..." class="w-full px-3 py-2 rounded-lg border border-amber-200 bg-white text-xs focus:outline-none focus:ring-2 focus:ring-amber-500/40"></textarea>
+          </div>
+        </div>
+
+        <!-- Hanoi Quick Guide & Distances -->
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-3">
+          <h3 class="text-base font-bold text-navy-900 flex items-center gap-2">
+            <i data-lucide="compass" class="w-5 h-5 text-amber-600"></i>Cẩm nang Hà Nội nhanh cho Khách Quốc tế (Từ Sân bay Gia Lâm)
+          </h3>
+          <div id="hanoi-quick-guide-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+        </div>
+      </div>
+
+      <!-- Sub-tab 3: 66 Dedicated Info Desk Phrases -->
       <div id="id-panel-phrases" class="hidden space-y-4">
         <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-3">
           <div class="flex flex-col sm:flex-row gap-2.5">
@@ -739,22 +876,36 @@
         <div id="id-phrase-list" class="space-y-3"></div>
       </div>
 
-      <!-- Sub-tab 3: 8 SOS Unexpected Scenarios -->
+      <!-- Sub-tab 4: 15 SOS Unexpected Scenarios -->
       <div id="id-panel-sos" class="hidden space-y-4">
         <div class="bg-amber-50 border border-amber-200 rounded-2xl p-4 text-xs sm:text-sm text-amber-900 flex items-start gap-2.5">
           <i data-lucide="zap" class="w-5 h-5 text-amber-600 shrink-0 mt-0.5"></i>
-          <div><strong>Thẻ phản xạ nhanh khi gặp sự cố bất ngờ:</strong> Chọn đúng tình huống đang xảy ra để xem ngay 3 bước xử lý chuẩn và câu tiếng Anh đọc trực tiếp cho khách nghe.</div>
+          <div><strong>Thẻ phản xạ nhanh khi gặp sự cố bất ngờ:</strong> Chọn đúng tình huống đang xảy ra để xem ngay 3 bước xử lý chuẩn và câu tiếng Anh đọc trực tiếp hoặc giơ màn hình cho khách.</div>
         </div>
         <div id="id-sos-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
       </div>
 
-      <!-- Sub-tab 4: Quick launch into 2 Info Desk Role-Plays -->
+      <!-- Sub-tab 5 (NEW V8): Multilingual Mini SOS Cards (6 Languages) -->
+      <div id="id-panel-multilang" class="hidden space-y-4">
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-3">
+          <div>
+            <h3 class="text-base sm:text-lg font-bold text-navy-900 flex items-center gap-2">
+              <i data-lucide="languages" class="w-5 h-5 text-amber-600"></i>Thẻ Giơ Màn Hình Đa Ngôn Ngữ (6 Thứ Tiếng + Tiếng Anh)
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Dùng khi gặp đoàn/khách không thành thạo tiếng Anh (Nga, Trung, Pháp, Nhật, Hàn, Ả Rập). Bấm <strong>Giơ màn hình</strong> để phóng to kèm nút xoay 180° hướng về phía khách.</p>
+          </div>
+          <div id="multilang-pills" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+        </div>
+        <div id="multilang-cards-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3.5"></div>
+      </div>
+
+      <!-- Sub-tab 6: Quick launch into 4 Info Desk & Crisis Role-Plays -->
       <div id="id-panel-drill" class="hidden bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-4">
         <div>
-          <h3 class="text-lg font-bold text-navy-900">Luyện tập 3 Kịch bản Mô phỏng Trực Quầy Thông tin</h3>
+          <h3 class="text-lg font-bold text-navy-900">Luyện tập 4 Kịch bản Mô phỏng Trực Quầy Thông tin &amp; Khẩn cấp</h3>
           <p class="text-sm text-slate-500 mt-0.5">Thực hành phản xạ liên hoàn 4 tình huống thực tế dồn dập trong cùng một ca trực để không bao giờ bị bất ngờ.</p>
         </div>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
           <div class="p-5 rounded-2xl border border-slate-200 bg-slate-50 space-y-3 flex flex-col justify-between">
             <div class="space-y-1.5">
               <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-navy-900 text-amber-300">Ngày Thương mại 10–11/12</span>
@@ -762,76 +913,117 @@
               <p class="text-xs text-slate-600 leading-relaxed">Xử lý liên hoàn 4 tình huống: chỉ đường tìm gian hàng B12, khách thương mại chưa có thẻ, Tùy viên Quốc phòng hỏi lịch song phương, và khách báo thất lạc hộ chiếu.</p>
             </div>
             <button type="button" data-launch-id-rp="rp8" class="w-full py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-sm font-semibold transition flex items-center justify-center gap-2">
-              <i data-lucide="play" class="w-4 h-4 text-amber-400"></i>Bắt đầu mô phỏng (4 lượt)
+              <i data-lucide="play" class="w-4 h-4 text-amber-400"></i>Bắt đầu (4 lượt)
             </button>
           </div>
           <div class="p-5 rounded-2xl border border-slate-200 bg-slate-50 space-y-3 flex flex-col justify-between">
             <div class="space-y-1.5">
-              <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-700 text-white">Ngày Mở cửa tự do 12–13/12</span>
+              <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-700 text-white">Mở cửa tự do 12–13/12</span>
               <h4 class="font-bold text-base text-navy-900">Kịch bản 2: Xử lý Sự cố Khẩn &amp; Đông khách</h4>
               <p class="text-xs text-slate-600 leading-relaxed">Xử lý liên hoàn 4 tình huống: khách nước ngoài hỏi lịch Đặc công &amp; Khu Văn hóa, hỗ trợ người bị say nắng gọi First Aid, trẻ nhỏ bị lạc gia đình, và kẹt xe trung chuyển.</p>
             </div>
             <button type="button" data-launch-id-rp="rp9" class="w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-950 text-sm font-bold transition flex items-center justify-center gap-2">
-              <i data-lucide="play" class="w-4 h-4"></i>Bắt đầu mô phỏng (4 lượt)
+              <i data-lucide="play" class="w-4 h-4"></i>Bắt đầu (4 lượt)
             </button>
           </div>
           <div class="p-5 rounded-2xl border border-slate-200 bg-slate-50 space-y-3 flex flex-col justify-between">
             <div class="space-y-1.5">
-              <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-blue-700 text-white">Cao điểm Giờ đóng cửa</span>
+              <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-blue-700 text-white">Cao điểm Đóng cửa</span>
               <h4 class="font-bold text-base text-navy-900">Kịch bản 3: Điều phối Cuối ngày &amp; Khách Quốc tế</h4>
               <p class="text-xs text-slate-600 leading-relaxed">Xử lý 4 tình huống cuối ngày: nghẽn mạng 4G không mở được QR, hỏi đồ ăn Halal &amp; điểm đón Grab về trung tâm Hà Nội, phóng viên hỏi chương trình tối và thông báo đóng cửa 17:00.</p>
             </div>
             <button type="button" data-launch-id-rp="rp10" class="w-full py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-sm font-semibold transition flex items-center justify-center gap-2">
-              <i data-lucide="play" class="w-4 h-4 text-amber-400"></i>Bắt đầu mô phỏng (4 lượt)
+              <i data-lucide="play" class="w-4 h-4 text-amber-400"></i>Bắt đầu (4 lượt)
+            </button>
+          </div>
+          <div class="p-5 rounded-2xl border border-red-200 bg-red-50/40 space-y-3 flex flex-col justify-between">
+            <div class="space-y-1.5">
+              <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-crimson-700 text-amber-200">MỚI • Khủng hoảng Y tế</span>
+              <h4 class="font-bold text-base text-navy-900">Kịch bản 4: Cấp cứu Dị ứng Nặng, BV 108 &amp; Thẻ VIP</h4>
+              <p class="text-xs text-slate-600 leading-relaxed">Xử lý khẩn tại Quầy 3: đại biểu sốc phản vệ/dị ứng nặng, gọi First Aid &amp; xe cứu thương chuyển BV TWQĐ 108, báo Lãnh sự Đại sứ quán và niêm phong túi laptop + thẻ VIP.</p>
+            </div>
+            <button type="button" data-launch-id-rp="rp14" class="w-full py-2.5 rounded-xl bg-crimson-700 hover:bg-crimson-600 text-white text-sm font-bold transition flex items-center justify-center gap-2">
+              <i data-lucide="play" class="w-4 h-4 text-amber-300"></i>Bắt đầu (4 lượt)
             </button>
           </div>
         </div>
       </div>
 
-      <!-- Sub-tab 5: Electronic Shift Log & Internal Hotlines -->
-      <div id="id-panel-log" class="hidden grid grid-cols-1 lg:grid-cols-3 gap-5">
-        <!-- Internal Hotlines -->
-        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-3.5">
-          <div>
-            <h3 class="text-base font-bold text-navy-900 flex items-center gap-2">
-              <i data-lucide="phone-call" class="w-4 h-4 text-amber-600"></i>Danh bạ Nóng Nội bộ (Tự lưu)
-            </h3>
-            <p class="text-xs text-slate-500 mt-0.5">Nhập số điện thoại hoặc kênh bộ đàm thực tế sáng ngày khai mạc để tra ngay trong 1 giây.</p>
-          </div>
-          <div id="id-hotlines-form" class="space-y-2.5"></div>
-        </div>
-
-        <!-- Shift Incident / Lost & Found Log -->
-        <div class="lg:col-span-2 bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-4">
-          <div class="flex flex-wrap items-center justify-between gap-2">
+      <!-- Sub-tab 7: Electronic Shift Log, 1-Tap Hotlines & Hanoi Emergency -->
+      <div id="id-panel-log" class="hidden space-y-5">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+          <!-- Internal Hotlines with 1-tap Call + 3-Desk Sync -->
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-3.5">
             <div>
               <h3 class="text-base font-bold text-navy-900 flex items-center gap-2">
-                <i data-lucide="notebook-pen" class="w-4 h-4 text-amber-600"></i>Sổ ghi nhanh Ca trực &amp; Đồ thất lạc
+                <i data-lucide="phone-call" class="w-4 h-4 text-amber-600"></i>Danh bạ Nóng Nội bộ (Gọi 1 chạm)
               </h3>
-              <p class="text-xs text-slate-500 mt-0.5">Ghi nhanh sự vụ phát sinh tại 3 quầy và chép biên bản bàn giao ca chỉ với 1 chạm.</p>
+              <p class="text-xs text-slate-500 mt-0.5">Nhập SĐT thực tế để hiện nút <strong>Gọi ngay (tel:)</strong>. Dùng nút đồng bộ để gửi cấu hình sang 2 quầy còn lại.</p>
             </div>
-            <button id="id-copy-handover-btn" type="button" class="px-3.5 py-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-semibold flex items-center gap-1.5 transition">
-              <i data-lucide="copy" class="w-3.5 h-3.5 text-amber-400"></i>Chép biên bản bàn giao
-            </button>
+            <div class="grid grid-cols-2 gap-1.5">
+              <button id="hotlines-copy-sync-btn" type="button" class="px-2.5 py-1.5 rounded-lg bg-navy-900 hover:bg-navy-800 text-white text-[11px] font-semibold flex items-center justify-center gap-1 transition">
+                <i data-lucide="share-2" class="w-3.5 h-3.5 text-amber-400"></i>Chép gửi 3 Quầy
+              </button>
+              <button id="hotlines-paste-sync-btn" type="button" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-amber-100 text-navy-900 text-[11px] font-semibold flex items-center justify-center gap-1 transition">
+                <i data-lucide="clipboard-paste" class="w-3.5 h-3.5"></i>Nhập từ đồng đội
+              </button>
+            </div>
+            <div id="id-hotlines-form" class="space-y-2.5"></div>
           </div>
 
-          <form id="id-log-form" class="grid grid-cols-1 sm:grid-cols-12 gap-2.5 bg-slate-50 p-3.5 rounded-xl border border-slate-200">
-            <select id="id-log-type" aria-label="Loại sự vụ trực ca" class="sm:col-span-3 px-2.5 py-2 rounded-lg border border-slate-200 text-xs bg-white font-semibold">
-              <option value="Đồ thất lạc">Đồ thất lạc</option>
-              <option value="Lạc người">Lạc người thân</option>
-              <option value="Y tế / An ninh">Y tế / An ninh</option>
-              <option value="Lưu ý bàn giao">Lưu ý bàn giao</option>
-            </select>
-            <select id="id-log-desk" aria-label="Chọn quầy thông tin" class="sm:col-span-2 px-2.5 py-2 rounded-lg border border-slate-200 text-xs bg-white font-semibold">
-              <option value="Quầy 1">Quầy 1</option>
-              <option value="Quầy 2">Quầy 2</option>
-              <option value="Quầy 3">Quầy 3</option>
-            </select>
-            <input id="id-log-note" type="text" required placeholder="Mô tả sự việc, tên khách, SĐT liên hệ..." class="sm:col-span-5 px-3 py-2 rounded-lg border border-slate-200 text-xs bg-white" />
-            <button type="submit" class="sm:col-span-2 px-3 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-navy-950 text-xs font-bold transition">Ghi sổ</button>
-          </form>
+          <!-- Shift Incident / Lost & Found Log -->
+          <div class="lg:col-span-2 bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 class="text-base font-bold text-navy-900 flex items-center gap-2">
+                  <i data-lucide="notebook-pen" class="w-4 h-4 text-amber-600"></i>Sổ ghi nhanh Ca trực &amp; Đồ thất lạc
+                </h3>
+                <p class="text-xs text-slate-500 mt-0.5">Tự động lưu ngày giờ sự vụ, lọc theo Quầy 1–3 hoặc tình trạng xử lý, và chép biên bản bàn giao 1 chạm.</p>
+              </div>
+              <button id="id-copy-handover-btn" type="button" class="px-3.5 py-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-semibold flex items-center gap-1.5 transition">
+                <i data-lucide="copy" class="w-3.5 h-3.5 text-amber-400"></i>Chép biên bản bàn giao
+              </button>
+            </div>
 
-          <div id="id-log-list" class="space-y-2"></div>
+            <form id="id-log-form" class="grid grid-cols-1 sm:grid-cols-12 gap-2.5 bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+              <select id="id-log-type" aria-label="Loại sự vụ trực ca" class="sm:col-span-3 px-2.5 py-2 rounded-lg border border-slate-200 text-xs bg-white font-semibold">
+                <option value="Đồ thất lạc">Đồ thất lạc</option>
+                <option value="Lạc người">Lạc người thân</option>
+                <option value="Y tế / An ninh">Y tế / An ninh</option>
+                <option value="Lưu ý bàn giao">Lưu ý bàn giao</option>
+              </select>
+              <select id="id-log-desk" aria-label="Chọn quầy thông tin" class="sm:col-span-2 px-2.5 py-2 rounded-lg border border-slate-200 text-xs bg-white font-semibold">
+                <option value="Quầy 1">Quầy 1</option>
+                <option value="Quầy 2">Quầy 2</option>
+                <option value="Quầy 3">Quầy 3</option>
+              </select>
+              <input id="id-log-note" type="text" required placeholder="Mô tả sự việc, tên khách, SĐT liên hệ..." class="sm:col-span-5 px-3 py-2 rounded-lg border border-slate-200 text-xs bg-white" />
+              <button type="submit" class="sm:col-span-2 px-3 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-navy-950 text-xs font-bold transition">Ghi sổ</button>
+            </form>
+
+            <!-- Log Filters -->
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div id="id-log-desk-filters" class="flex flex-wrap items-center gap-1.5">
+                <button type="button" data-log-desk="all" class="log-desk-filter px-2.5 py-1 rounded-full text-xs font-semibold transition">Tất cả quầy</button>
+                <button type="button" data-log-desk="Quầy 1" class="log-desk-filter px-2.5 py-1 rounded-full text-xs font-semibold transition">Quầy 1</button>
+                <button type="button" data-log-desk="Quầy 2" class="log-desk-filter px-2.5 py-1 rounded-full text-xs font-semibold transition">Quầy 2</button>
+                <button type="button" data-log-desk="Quầy 3" class="log-desk-filter px-2.5 py-1 rounded-full text-xs font-semibold transition">Quầy 3</button>
+              </div>
+              <button id="id-log-pending-btn" type="button" class="px-2.5 py-1 rounded-lg border border-slate-200 text-xs font-semibold text-slate-600 hover:bg-amber-50 transition">
+                Chỉ hiện đang xử lý
+              </button>
+            </div>
+
+            <div id="id-log-list" class="space-y-2"></div>
+          </div>
+        </div>
+
+        <!-- Hanoi Emergency & Nearby Hospitals -->
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-3">
+          <h3 class="text-base font-bold text-navy-900 flex items-center gap-2">
+            <i data-lucide="hospital" class="w-5 h-5 text-red-600"></i>Đầu mối Cấp cứu Quốc gia &amp; Bệnh viện Gần Sân bay Gia Lâm (Gọi nhanh)
+          </h3>
+          <div id="hanoi-emergency-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
         </div>
       </div>
     </section>
@@ -853,7 +1045,7 @@
           <i data-lucide="hash" class="w-4 h-4"></i>Từ viết tắt Quốc phòng (56)
         </button>
         <button type="button" data-reftab="quiz" class="ref-subtab px-4 py-2 rounded-xl text-sm font-semibold transition flex items-center gap-2">
-          <i data-lucide="check-square" class="w-4 h-4"></i>Trắc nghiệm Kiểm tra (40 câu)
+          <i data-lucide="check-square" class="w-4 h-4"></i>Trắc nghiệm Kiểm tra (80 câu)
         </button>
       </div>
 
@@ -867,28 +1059,36 @@
               class="w-11 h-11 object-contain drop-shadow shrink-0"
             />
             <div>
-              <h3 class="text-lg font-bold text-navy-900">Bảng quy đổi Quân hàm &amp; Cách xưng hô Tiếng Anh</h3>
-              <p class="text-sm text-slate-500">Chuẩn hóa cách giới thiệu và xưng hô sĩ quan Quân đội Nhân dân Việt Nam (VPA) với các đoàn quân sự quốc tế.</p>
+              <h3 class="text-lg font-bold text-navy-900">Bảng quy đổi Quân hàm, Mã NATO &amp; Xưng hô Quốc tế</h3>
+              <p class="text-sm text-slate-500">Minh họa cấp hiệu trực quan đầy đủ QĐND Việt Nam (VPA), Hải quân quốc tế, cấp 1 sao NATO (OF-6) và chức danh Ngoại giao – Bộ Quốc phòng.</p>
             </div>
           </div>
           <select id="ranks-group-filter" aria-label="Lọc nhóm cấp bậc quân hàm" class="px-3.5 py-2 rounded-xl border border-slate-200 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40">
-            <option value="all">Tất cả cấp bậc</option>
-            <option value="general">Cấp Tướng (General Officers)</option>
-            <option value="field">Cấp Tá (Field Officers)</option>
-            <option value="company">Cấp Úy (Company Officers)</option>
-            <option value="nco">Hạ sĩ quan, Binh sĩ &amp; QNCN (NCOs &amp; Enlisted)</option>
+            <option value="all">Tất cả cấp bậc (VN + Quốc tế)</option>
+            <option value="general">Cấp Tướng VN (General Officers)</option>
+            <option value="field">Cấp Tá VN (Field Officers)</option>
+            <option value="company">Cấp Úy VN (Company Officers)</option>
+            <option value="nco">Hạ sĩ quan, Binh sĩ &amp; QNCN</option>
+            <option value="navy_intl">Hải quân Quốc tế (Naval Ranks)</option>
+            <option value="foreign_special">Đặc thù Nước ngoài (OF-6 &amp; Ngoại giao)</option>
           </select>
         </div>
 
-        <div class="p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900 leading-relaxed">
-          <span class="font-bold">Lưu ý nghi thức đối ngoại:</span> Khi gọi trực tiếp các cấp Tướng (Thiếu tướng, Trung tướng, Thượng tướng, Đại tướng), tiếng Anh thường gọi ngắn gọn là <span class="font-semibold">“General + [Họ]”</span> hoặc <span class="font-semibold">“Sir / Ma'am”</span>. Với Bộ trưởng Quốc phòng, dùng <span class="font-semibold">“Your Excellency”</span> hoặc <span class="font-semibold">“Minister”</span>.
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+          <div class="p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900 leading-relaxed">
+            <span class="font-bold">Nghi thức xưng hô nhanh:</span> Các cấp Tướng gọi ngắn là <span class="font-semibold">“General / Admiral + [Họ]”</span> hoặc <span class="font-semibold">“Sir / Ma'am”</span>. Bộ trưởng Quốc phòng &amp; Đại sứ dùng <span class="font-semibold">“Your Excellency”</span>.
+          </div>
+          <div class="p-3.5 rounded-xl bg-red-50 border border-red-200 text-xs text-red-900 leading-relaxed">
+            <span class="font-bold">2 bẫy dịch quân hàm hay gặp nhất:</span> (1) <strong>Captain (Hải quân, OF-5)</strong> = <strong>Đại tá HQ</strong> (không phải Đại úy); (2) <strong>Brigadier General / Commodore (OF-6, 1 sao)</strong> là Chuẩn tướng / Đề đốc — Việt Nam không có cấp này, không dịch nhầm thành Thiếu tướng (2 sao OF-7).
+          </div>
         </div>
 
         <div class="overflow-x-auto">
           <table class="w-full text-left border-collapse text-sm">
             <thead>
               <tr class="border-b border-slate-200 bg-slate-50 text-slate-600 text-xs uppercase">
-                <th class="py-3 px-4 font-semibold">Quân hàm (Việt Nam)</th>
+                <th class="py-3 px-4 font-semibold">Quân hàm / Cấp hiệu</th>
+                <th class="py-3 px-3 font-semibold text-center">Mã NATO</th>
                 <th class="py-3 px-4 font-semibold">Tiếng Anh chuẩn (VPA / NATO)</th>
                 <th class="py-3 px-4 font-semibold">Cách xưng hô trực tiếp</th>
                 <th class="py-3 px-4 font-semibold text-right">Phát âm</th>
@@ -913,6 +1113,8 @@
             <option value="navy_air">Hải quân, Không quân &amp; Liên quân</option>
           </select>
         </div>
+        <!-- Visual Echelon Hierarchy Diagram (V9) -->
+        <div id="units-hierarchy-diagram" class="rounded-xl bg-slate-50 border border-slate-200 p-3.5 overflow-x-auto"></div>
         <div class="overflow-x-auto">
           <table class="w-full text-left border-collapse text-sm">
             <thead>
@@ -929,7 +1131,7 @@
       </div>
 
 
-      <!-- Sub-tab A3: Expert Field Toolkit (Four No's, Diplomatic Landmines, Unit Converter & NATO Phonetic) -->
+      <!-- Sub-tab A3: Expert Field Toolkit (Four No's, Landmines, Cross-Cultural, 10 VN 2026 Pitches, Pronunciation Traps, Unit Converter & NATO) -->
       <div id="ref-panel-expert" class="hidden space-y-5">
         <!-- Four No's + Diplomatic Landmines -->
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
@@ -974,6 +1176,42 @@
               </table>
             </div>
           </div>
+        </div>
+
+        <!-- NEW V9: 10 VN 2026 Showcase 30-Second Elevator Pitches (With SVG Blueprints, Specs, Security Notes & Clickable Terms) -->
+        <div id="expert-pitches-section" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <h3 class="text-base font-bold text-navy-900 flex items-center gap-2">
+                <i data-lucide="presentation" class="w-5 h-5 text-amber-600"></i>10 Đoạn Thuyết minh 30 Giây (Elevator Pitch) — Khí tài Việt Nam 2026
+              </h3>
+              <p class="text-xs text-slate-500 mt-0.5">Kèm minh họa kỹ thuật SVG, thông số công khai, lưu ý bảo mật và từ khóa bấm nghe ngay — dùng khi thuyết minh tại gian hàng hoặc đón đoàn VIP.</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-amber-100 text-amber-900 border border-amber-200 text-[11px] font-bold self-start sm:self-center shrink-0">Bấm từ khóa để nghe phát âm</span>
+          </div>
+          <div id="showcase-pitches-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-4"></div>
+        </div>
+
+        <!-- NEW V9: 10 Military & Diplomatic Pronunciation Traps -->
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-4">
+          <div>
+            <h3 class="text-base font-bold text-navy-900 flex items-center gap-2">
+              <i data-lucide="ear" class="w-5 h-5 text-red-600"></i>10 “Bẫy Phát âm” Quân sự – Đối ngoại Hay đọc nhầm nhất
+            </h3>
+            <p class="text-xs text-slate-500 mt-0.5">Nắm chắc các từ gốc Pháp &amp; từ có chữ câm (Colonel, Army Corps, Attaché, ATA Carnet...) để nói chuẩn trước đoàn quốc tế.</p>
+          </div>
+          <div id="pronunciation-traps-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+        </div>
+
+        <!-- Cross-Cultural Protocol Guide (37 Countries) -->
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-4">
+          <div>
+            <h3 class="text-base font-bold text-navy-900 flex items-center gap-2">
+              <i data-lucide="globe" class="w-5 h-5 text-amber-600"></i>Cẩm nang Nghi thức Đa văn hóa &amp; Tôn giáo (Đón tiếp Đoàn 37 Quốc gia)
+            </h3>
+            <p class="text-xs text-slate-500 mt-0.5">Lưu ý thiết yếu về chào hỏi, bắt tay, ẩm thực Halal/Chay và trao danh thiếp khi tiếp đoàn quốc tế tại Gia Lâm.</p>
+          </div>
+          <div id="cross-cultural-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
         </div>
 
         <!-- Interactive Military Unit Converter -->
@@ -1087,14 +1325,21 @@
         <div id="acronyms-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
       </div>
 
-      <!-- Sub-tab C: Quiz -->
+      <!-- Sub-tab C: Quiz (80 Questions across 4 Role Tracks) -->
       <div id="ref-panel-quiz" class="hidden max-w-3xl mx-auto space-y-3">
-        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-3.5 flex flex-wrap items-center justify-between gap-2">
-          <span class="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Chọn số câu kiểm tra:</span>
-          <div class="flex items-center gap-1.5">
-            <button type="button" data-qlen="10" class="qlen-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition">10 câu (Thi nhanh)</button>
-            <button type="button" data-qlen="20" class="qlen-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition">20 câu</button>
-            <button type="button" data-qlen="40" class="qlen-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition">40 câu (Toàn bộ)</button>
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Chọn bộ đề theo vai trò (80 câu):</span>
+            <span id="quiz-track-stats" class="text-xs font-semibold text-amber-800 bg-amber-50 border border-amber-200 px-2.5 py-0.5 rounded-full"></span>
+          </div>
+          <div id="quiz-track-pills" class="flex flex-wrap gap-1.5"></div>
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-100">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Số câu mỗi lượt:</span>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <button type="button" data-qlen="10" class="qlen-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition">10 câu (Thi nhanh)</button>
+              <button type="button" data-qlen="20" class="qlen-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition">20 câu (Chuẩn vai trò)</button>
+              <button type="button" data-qlen="all" class="qlen-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition">Toàn bộ bộ lọc</button>
+            </div>
           </div>
         </div>
         <div id="quiz-card" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8 space-y-5"></div>
@@ -1104,25 +1349,22 @@
   </main>
 
 
-  <!-- iOS-Style Frosted Bottom Tab Bar (Mobile & Tablet) -->
-  <nav id="ios-bottom-nav" class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white/[0.92] backdrop-blur-xl border-t border-slate-200 shadow-[0_-4px_20px_rgba(0,0,0,0.06)]" aria-label="Thanh điều hướng di động">
-    <div class="grid grid-cols-6 max-w-xl mx-auto px-0.5 pt-1.5">
-      <button type="button" data-tab="overview" class="ios-tab flex flex-col items-center justify-center py-1 rounded-xl text-[10px] font-semibold gap-0.5 transition">
+  <!-- iOS-Style Frosted Bottom Tab Bar (5 Comfortable HIG Tabs on Mobile & Tablet) -->
+  <nav id="ios-bottom-nav" class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white/[0.94] backdrop-blur-xl border-t border-slate-200 shadow-[0_-4px_20px_rgba(0,0,0,0.06)]" aria-label="Thanh điều hướng di động">
+    <div class="grid grid-cols-5 max-w-xl mx-auto px-1 pt-1">
+      <button type="button" data-tab="overview" class="ios-tab flex flex-col items-center justify-center py-1 rounded-xl text-[11px] font-semibold gap-0.5 transition">
         <i data-lucide="layout-dashboard" class="w-5 h-5"></i><span>Tổng quan</span>
       </button>
-      <button type="button" data-tab="vocab" class="ios-tab flex flex-col items-center justify-center py-1 rounded-xl text-[10px] font-semibold gap-0.5 transition">
-        <i data-lucide="book-open" class="w-5 h-5"></i><span>Từ vựng</span>
+      <button type="button" data-tab="vocab" data-study-group="true" class="ios-tab flex flex-col items-center justify-center py-1 rounded-xl text-[11px] font-semibold gap-0.5 transition">
+        <i data-lucide="book-open" class="w-5 h-5"></i><span>Từ &amp; Câu</span>
       </button>
-      <button type="button" data-tab="phrases" class="ios-tab flex flex-col items-center justify-center py-1 rounded-xl text-[10px] font-semibold gap-0.5 transition">
-        <i data-lucide="messages-square" class="w-5 h-5"></i><span>Mẫu câu</span>
-      </button>
-      <button type="button" data-tab="roleplay" class="ios-tab flex flex-col items-center justify-center py-1 rounded-xl text-[10px] font-semibold gap-0.5 transition">
+      <button type="button" data-tab="roleplay" class="ios-tab flex flex-col items-center justify-center py-1 rounded-xl text-[11px] font-semibold gap-0.5 transition">
         <i data-lucide="mic" class="w-5 h-5"></i><span>Hội thoại</span>
       </button>
-      <button type="button" data-tab="infodesk" class="ios-tab flex flex-col items-center justify-center py-1 rounded-xl text-[10px] font-semibold gap-0.5 transition">
+      <button type="button" data-tab="infodesk" class="ios-tab flex flex-col items-center justify-center py-1 rounded-xl text-[11px] font-semibold gap-0.5 transition">
         <i data-lucide="life-buoy" class="w-5 h-5"></i><span>Quầy TT</span>
       </button>
-      <button type="button" data-tab="reference" class="ios-tab flex flex-col items-center justify-center py-1 rounded-xl text-[10px] font-semibold gap-0.5 transition">
+      <button type="button" data-tab="reference" class="ios-tab flex flex-col items-center justify-center py-1 rounded-xl text-[11px] font-semibold gap-0.5 transition">
         <i data-lucide="award" class="w-5 h-5"></i><span>Tra cứu</span>
       </button>
     </div>
@@ -1131,8 +1373,8 @@
   <!-- Footer -->
   <footer class="bg-white border-t border-slate-200 mt-auto pb-20 lg:pb-0">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
-      <div>Ứng dụng ôn luyện tiếng Anh phục vụ <span class="font-semibold text-navy-900">Triển lãm Quốc phòng quốc tế Việt Nam 2026</span> (10–13/12/2026 • Sân bay Gia Lâm).</div>
-      <div>Chạy 100% Offline (PWA) • Web Speech API • iOS: Safari → Chia sẻ → Thêm vào MH chính để dùng không cần 4G tại Sân bay Gia Lâm.</div>
+      <div>Ứng dụng ôn luyện &amp; tác nghiệp tiếng Anh <span class="font-semibold text-navy-900">Triển lãm Quốc phòng quốc tế Việt Nam 2026 (v9)</span> • 10–13/12/2026 • Sân bay Gia Lâm.</div>
+      <div>Chạy 100% Offline (PWA) • Web Speech API • iOS: Safari → Chia sẻ → Thêm vào MH chính.</div>
     </div>
   </footer>
 
@@ -1145,7 +1387,7 @@
         </div>
         <div>
           <h3 class="font-bold text-navy-900 text-base">Đặt lại toàn bộ tiến độ học?</h3>
-          <p class="text-xs text-slate-500">Hành động này sẽ xóa danh sách từ đã thuộc, mẫu câu đã lưu, từ đơn vị tự thêm và điểm kiểm tra.</p>
+          <p class="text-xs text-slate-500">Hành động này sẽ xóa danh sách từ đã thuộc, mẫu câu đã lưu, từ đơn vị tự thêm và điểm kiểm tra (Sổ trực &amp; Hotline được giữ an toàn).</p>
         </div>
       </div>
       <div class="flex justify-end gap-2 pt-2">
@@ -1200,13 +1442,92 @@
   <!-- Printable Pocket Cheat Sheet Container -->
   <div id="print-sheet-area"></div>
 
+  <!-- NEW V8: Live Field Ops Mode Modal (1-Tap Duty Command Panel) -->
+  <div id="field-mode-modal" role="dialog" aria-modal="true" aria-label="Bảng điều khiển Trực chiến Hiện trường" class="hidden fixed inset-0 z-50 bg-navy-950/95 backdrop-blur-md overflow-y-auto text-white">
+    <div class="max-w-4xl mx-auto p-4 sm:p-6 space-y-5 pb-12">
+      <!-- Top Bar -->
+      <div class="flex items-center justify-between gap-3 border-b border-white/15 pb-3">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-crimson-700 border border-amber-400/70 flex items-center justify-center shrink-0">
+            <i data-lucide="radio" class="w-5 h-5 text-amber-300"></i>
+          </div>
+          <div>
+            <div class="font-extrabold text-base sm:text-lg tracking-tight text-white">CHẾ ĐỘ TRỰC CHIẾN (LIVE FIELD MODE)</div>
+            <div class="text-[11px] text-amber-300 font-medium">Thao tác 1 chạm ngoài hiện trường • Sân bay Gia Lâm</div>
+          </div>
+        </div>
+        <button id="close-field-mode-btn" type="button" class="px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold flex items-center gap-1.5 transition">
+          <i data-lucide="x" class="w-4 h-4"></i>Thoát
+        </button>
+      </div>
+
+      <!-- Quick Slate (Type anything & display huge) -->
+      <div class="bg-navy-900/90 border border-amber-400/40 rounded-2xl p-4 space-y-2.5">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-300 flex items-center gap-1.5">
+            <i data-lucide="maximize-2" class="w-4 h-4"></i>Bảng viết nhanh Phóng to (Quick Slate)
+          </span>
+          <span class="text-[11px] text-slate-300">Dùng khi máy bay bay ồn</span>
+        </div>
+        <form id="fm-slate-form" class="flex flex-col sm:flex-row gap-2">
+          <input id="fm-slate-input" type="text" placeholder="Nhập nhanh số gian hàng / giờ hẹn (VD: Hall A — Booth B12 • 14:30)..." class="flex-1 px-3.5 py-2.5 rounded-xl bg-navy-950 border border-white/20 text-white placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400" />
+          <button type="submit" class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-950 text-xs sm:text-sm font-extrabold flex items-center justify-center gap-1.5 transition shrink-0">
+            <i data-lucide="maximize-2" class="w-4 h-4"></i>Phóng to ngay
+          </button>
+        </form>
+      </div>
+
+      <!-- Quick Action Row: Global Search + Active Desk + Multilingual -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+        <button id="fm-open-search-btn" type="button" class="p-3 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 flex items-center gap-2.5 text-left transition">
+          <i data-lucide="search" class="w-5 h-5 text-amber-400 shrink-0"></i>
+          <div><div class="text-xs font-bold">Tìm toàn bộ (Không dấu)</div><div class="text-[11px] text-slate-300">300 từ, 126 câu, 15 SOS</div></div>
+        </button>
+        <button id="fm-open-map-btn" type="button" class="p-3 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 flex items-center gap-2.5 text-left transition">
+          <i data-lucide="map" class="w-5 h-5 text-emerald-400 shrink-0"></i>
+          <div><div class="text-xs font-bold">Sơ đồ &amp; Chỉ đường</div><div class="text-[11px] text-slate-300">Từ Quầy 1 / 2 / 3</div></div>
+        </button>
+        <button id="fm-open-multilang-btn" type="button" class="p-3 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 flex items-center gap-2.5 text-left transition">
+          <i data-lucide="languages" class="w-5 h-5 text-sky-400 shrink-0"></i>
+          <div><div class="text-xs font-bold">Giơ thẻ 6 Ngôn ngữ</div><div class="text-[11px] text-slate-300">Nga, Trung, Pháp, Nhật...</div></div>
+        </button>
+      </div>
+
+      <!-- 6 Priority SOS Cards -->
+      <div class="space-y-2.5">
+        <div class="text-xs font-bold uppercase tracking-wider text-red-300 flex items-center gap-1.5">
+          <i data-lucide="zap" class="w-4 h-4"></i>6 Sự cố Khẩn hay gặp nhất (1 chạm phát âm / giơ thẻ)
+        </div>
+        <div id="fm-sos-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5"></div>
+      </div>
+
+      <!-- 1-Tap Hotlines (tel:) -->
+      <div class="space-y-2.5">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-300 flex items-center gap-1.5">
+            <i data-lucide="phone-call" class="w-4 h-4"></i>Danh bạ Nóng Gọi Nhanh (tel:)
+          </span>
+          <button id="fm-edit-hotlines-btn" type="button" class="text-[11px] text-amber-300 hover:underline font-semibold">Sửa số Hotline →</button>
+        </div>
+        <div id="fm-hotlines-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-2"></div>
+      </div>
+
+      <!-- Pinned Phrases -->
+      <div class="space-y-2.5">
+        <div class="text-xs font-bold uppercase tracking-wider text-amber-300 flex items-center gap-1.5">
+          <i data-lucide="pin" class="w-4 h-4"></i>Mẫu câu Quầy TT đã ghim (Hoặc 6 câu dùng nhiều nhất)
+        </div>
+        <div id="fm-pinned-list" class="space-y-2"></div>
+      </div>
+    </div>
+  </div>
 
   <!-- Global Quick Search Modal (Ctrl+K) -->
   <div id="global-search-modal" role="dialog" aria-modal="true" aria-label="Tìm kiếm nhanh toàn ứng dụng" class="hidden fixed inset-0 z-50 bg-slate-900/65 backdrop-blur-sm flex items-start justify-center p-4 pt-12 sm:pt-20">
     <div class="bg-white rounded-2xl max-w-2xl w-full shadow-2xl border border-slate-200 overflow-hidden flex flex-col max-h-[80vh]">
       <div class="p-3.5 border-b border-slate-200 flex items-center gap-2.5">
         <i data-lucide="search" class="w-5 h-5 text-amber-600 shrink-0"></i>
-        <input id="global-search-input" type="text" placeholder="Tìm nhanh toàn ứng dụng (gõ không dấu: mat ho chieu, halal, cuc truong, chuan uy, 4 khong)..." class="flex-1 bg-transparent text-sm sm:text-base focus:outline-none text-navy-900" />
+        <input id="global-search-input" type="text" placeholder="Tìm nhanh toàn ứng dụng (gõ không dấu: mat ho chieu, halal, captain, xcb-01, 4 khong)..." class="flex-1 bg-transparent text-sm sm:text-base focus:outline-none text-navy-900" />
         <button id="close-global-search-btn" type="button" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100 hover:text-slate-700" aria-label="Đóng tìm kiếm">
           <i data-lucide="x" class="w-5 h-5"></i>
         </button>
@@ -1215,7 +1536,7 @@
     </div>
   </div>
 
-  <!-- Field Display Card Modal (1-tap large high-contrast screen for noisy venues) -->
+  <!-- Field Display Card Modal (1-tap fullscreen + 180-deg flip + Sunlight + Quick Slate + Wake Lock) -->
   <div id="field-display-modal" role="dialog" aria-modal="true" aria-label="Hiển thị toàn màn hình cho khách quốc tế" class="hidden fixed inset-0 z-50 bg-navy-950/95 backdrop-blur-md flex flex-col justify-between p-5 sm:p-8 text-white">
     <div class="flex items-center justify-between gap-3 max-w-4xl w-full mx-auto">
       <span id="field-display-badge" class="px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400/50 text-amber-300 text-xs font-bold uppercase tracking-wider">VN Defence Expo 2026 • Information</span>
@@ -1223,19 +1544,35 @@
         <i data-lucide="x" class="w-6 h-6"></i>
       </button>
     </div>
-    <div class="max-w-4xl w-full mx-auto my-auto py-6 space-y-5 text-center">
+
+    <!-- Inline Quick Slate Editor (hidden by default) -->
+    <div id="field-display-slate-bar" class="hidden max-w-3xl w-full mx-auto mt-3">
+      <div class="flex gap-2">
+        <input id="field-display-slate-input" type="text" placeholder="Gõ nhanh nội dung muốn giơ to cho khách (VD: Hall B — Booth C08 • 14:00)..." class="flex-1 px-3.5 py-2 rounded-xl bg-white/15 border border-white/25 text-white placeholder-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400" />
+        <button id="field-display-slate-apply" type="button" class="px-4 py-2 rounded-xl bg-amber-500 text-navy-950 font-bold text-xs shrink-0">Hiển thị</button>
+      </div>
+    </div>
+
+    <div id="field-display-card-body" class="max-w-4xl w-full mx-auto my-auto py-6 space-y-5 text-center">
       <div id="field-display-en" class="field-display-text font-extrabold text-white tracking-tight"></div>
       <div id="field-display-vi" class="text-sm sm:text-lg text-amber-200/90 font-medium max-w-2xl mx-auto"></div>
     </div>
-    <div class="max-w-4xl w-full mx-auto flex flex-wrap items-center justify-center gap-3 pb-2">
-      <button id="field-display-speak-btn" type="button" class="px-6 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold text-sm sm:text-base flex items-center gap-2 shadow-lg transition">
-        <i data-lucide="volume-2" class="w-5 h-5"></i>Đọc to (Tiếng Anh)
+
+    <div class="max-w-4xl w-full mx-auto flex flex-wrap items-center justify-center gap-2 sm:gap-3 pb-2">
+      <button id="field-display-speak-btn" type="button" class="px-5 py-2.5 sm:py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold text-xs sm:text-sm flex items-center gap-1.5 shadow-lg transition">
+        <i data-lucide="volume-2" class="w-4 h-4 sm:w-5 sm:h-5"></i>Đọc to
       </button>
-      <button id="field-display-slow-btn" type="button" class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-sm flex items-center gap-2 border border-white/20 transition">
-        <i data-lucide="snail" class="w-5 h-5"></i>Đọc chậm (0.75x)
+      <button id="field-display-slow-btn" type="button" class="px-4 py-2.5 sm:py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-xs sm:text-sm flex items-center gap-1.5 border border-white/20 transition">
+        <i data-lucide="snail" class="w-4 h-4"></i>Chậm 0.75x
       </button>
-      <button id="field-display-contrast-btn" type="button" class="px-4 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-sm flex items-center gap-2 border border-white/20 transition" title="Chuyển nền sáng tương phản cao khi đứng ngoài trời nắng">
-        <i data-lucide="sun" class="w-4 h-4"></i><span>Nền sáng (Ngoài trời)</span>
+      <button id="field-display-flip-btn" type="button" class="px-4 py-2.5 sm:py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-xs sm:text-sm flex items-center gap-1.5 border border-white/20 transition" title="Xoay ngược chữ 180° để đặt qua mặt quầy cho khách đối diện đọc">
+        <i data-lucide="flip-vertical-2" class="w-4 h-4"></i><span>Xoay 180°</span>
+      </button>
+      <button id="field-display-contrast-btn" type="button" class="px-4 py-2.5 sm:py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-xs sm:text-sm flex items-center gap-1.5 border border-white/20 transition" title="Chuyển nền sáng tương phản cao khi đứng ngoài trời nắng">
+        <i data-lucide="sun" class="w-4 h-4"></i><span>Nền sáng</span>
+      </button>
+      <button id="field-display-slate-btn" type="button" class="px-4 py-2.5 sm:py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-xs sm:text-sm flex items-center gap-1.5 border border-white/20 transition" title="Gõ nhanh câu/mã gian hàng tùy biến">
+        <i data-lucide="pencil" class="w-4 h-4"></i><span>Gõ nhanh</span>
       </button>
     </div>
   </div>
@@ -1243,6 +1580,8 @@
   <!-- Toast Container -->
   <div id="toast-container" class="fixed bottom-5 right-5 z-50 space-y-2 pointer-events-none"></div>
 
+  <script src="./assets/js/v8-data.js"></script>
+  <script src="./assets/js/v9-data.js"></script>
   <script src="./assets/js/app.js"></script>
 </body>
 </html>

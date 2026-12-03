@@ -2,12 +2,13 @@
 
 Ứng dụng web tĩnh (chạy **100% offline**, không phụ thuộc CDN ngoài) phục vụ ôn luyện và tác nghiệp tiếng Anh tại **Triển lãm Quốc phòng quốc tế Việt Nam 2026** (10–13/12/2026, Sân bay Gia Lâm, Hà Nội).
 
-## Nội dung & Tính năng nổi bật (Bản hoàn thiện v7 — đã tối ưu lỗi, Dark Mode & iOS PWA)
-- **280 thuật ngữ chuyên ngành** (16 chuyên ngành: Quân hàm đầy đủ, Chức danh & Cơ quan Quân đội, Đảng–Nhà nước chuẩn Thông tư 05/2026/TT-BNG, Khí tài 2026 gồm T-1/Z181/C-UAS/VR MiG-21, Hải quan ATA Carnet & Quầy Thông tin), kèm Flashcard, Luyện Nghe và cờ đánh dấu **Cần ôn lại (SRS)**.
-- **126 mẫu câu thực chiến** (60 mẫu Đối ngoại/B2B/Báo chí/4 Không + 66 mẫu chuyên biệt Quầy Thông tin) tích hợp **đọc phát âm Anh-Mỹ/Anh-Anh**, **Luyện nói chấm phát âm**, và nút **Giơ thẻ toàn màn hình** dùng khi khu vực bay chào mừng ồn.
-- **15 thẻ xử lý sự cố khẩn (SOS)**, checklist ca trực 12 mục, Sổ trực & Danh bạ Nóng tự lưu, **In Tờ trực Quầy (1 trang)** ưu tiên câu đã ghim & Danh bạ Nóng.
-- **10 kịch bản Hội thoại mô phỏng**, **Bảng Quân hàm & Cơ cấu đơn vị**, **Bộ đọc NATO**, **Đổi đơn vị & Giờ Quân sự (GMT+7 ↔ Zulu kèm cảnh báo D-1)**, **56 từ viết tắt** và **40 câu trắc nghiệm**.
-- **Sao lưu / Khôi phục JSON đầy đủ** (bao gồm tiến độ học, từ đơn vị, Danh bạ Nóng, Sổ trực và cài đặt).
+## Nội dung & Tính năng nổi bật (Bản hoàn thiện v9 — Đầy đủ Giai đoạn 1, 2 & 3)
+- **14 Kịch bản Mô phỏng Hội thoại (Role-play) có bộ lọc 4 vai trò**: bổ sung 4 kịch bản thực chiến chuyên sâu 2026 (`ATA Carnet & Vũ khí vô hiệu hóa / Tần số RF`, `Đàm phán B2B Chuyển giao công nghệ ToT / EUC / ILS-MRO`, `Nghi thức Quân hàm Hải quân OF-5 / Chuẩn tướng OF-6 & Đa văn hóa Halal/Đông Á`, `Xử lý cấp cứu dị ứng nặng, chuyển viện BV TWQĐ 108, báo Lãnh sự & niêm phong thẻ VIP`).
+- **80 Câu Trắc nghiệm kiểm tra phân theo 4 Vai trò (mỗi vai trò 20 câu)**: `Sĩ quan Liên lạc & VIP (20)`, `Gian hàng & B2B (20)`, `Quầy Thông tin & SOS (20)`, `Quân sự, Đơn vị & Viết tắt (20)`, hỗ trợ chọn `10 câu / 20 câu / Toàn bộ bộ lọc`, lưu điểm cao nhất theo từng vai trò và nút **Nghe phát âm mẫu** ngay trên câu hỏi.
+- **10 Đoạn Thuyết minh 30 giây (Elevator Pitch) — Khí tài Việt Nam 2026**: bao phủ toàn diện từ Tổng quan Expo 2026 đến `PTH-01`, `Xe tăng nhẹ T-1`, `XCB-01 & XTC-02`, `VCS-01 Trường Sơn`, `S-125-VT & Radar 3D`, `UAV / UUV`, `Z181 C-UAS & CMOS`, `STV-380/215 (Z111)` và `VR MiG-21 / SDR / Văn hóa Việt Nam gấm hoa`, kèm **minh họa kỹ thuật SVG**, thông số công khai, **lưu ý bảo mật**, từ khóa bấm nghe ngay, tốc độ `1.0x / 0.75x`, **Tập nói** và **Giơ thẻ**.
+- **Minh họa & Chú thích nâng cao**: **Cấp hiệu Quân hàm trực quan SVG** cho 31 cấp bậc (VN + Hải quân + NATO OF-6 + VIP), **Sơ đồ Phân cấp Biên chế Quân đội 9 bậc kèm ký hiệu NATO APP-6**, **10 “Bẫy Phát âm” Quân sự – Đối ngoại** (`Colonel`, `Lieutenant US/UK`, `Army Corps`, `Attaché`, `ATA Carnet`...) và sơ đồ đường băng/lối đi kết nối 3 Quầy Sân bay Gia Lâm.
+- **300 thuật ngữ chuyên ngành không trùng lặp** (16 chuyên ngành), **126 mẫu câu thực chiến**, **15 thẻ SOS**, **12 Thẻ Giơ màn hình 6 ngôn ngữ** (Nga, Trung, Pháp, Nhật, Hàn, Ả Rập RTL), **Chế độ Trực chiến 1 chạm (Live Field Mode)**, **Giơ thẻ Xoay ngược 180° + Quick Slate + Wake Lock**, **Sổ trực lọc theo Quầy & đồng bộ 8 Hotline sang 3 Quầy**, **Tìm kiếm toàn cục (`Ctrl+K`) nhảy thẳng tới mục gốc** (bao gồm Pitch, Bẫy phát âm, Đa văn hóa & 14 Role-play), và **Sao lưu / Khôi phục JSON (v9)**.
+
 
 ## Cách đưa lên GitHub Pages (3 bước)
 1. Tạo một repository mới trên GitHub (ví dụ `vn-defence-expo-2026`).
