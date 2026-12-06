@@ -1,4 +1,4 @@
-const CACHE_NAME = 'vn-defence-expo-2026-v9';
+const CACHE_NAME = 'vn-defence-expo-2026-v10';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
