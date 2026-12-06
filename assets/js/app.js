@@ -2657,22 +2657,28 @@
           : 'desk-selector-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-navy-900 transition';
       });
 
-      // 2. Interactive Offline SVG Map of Gia Lam Airport Expo 2026
+      // 2. Interactive Offline SVG Map of Gia Lam Airport Expo 2026 (Geographically aligned: Runway 02/20 North-South on East, 2 Gates on West)
       const mapWrap = document.getElementById('venue-map-svg-wrap');
       if (mapWrap && typeof VENUE_ZONES_2026 !== 'undefined') {
         const desks = [
-          { id: 'desk1', label: 'Q1', cx: 155, cy: 265 },
-          { id: 'desk2', label: 'Q2', cx: 340, cy: 172 },
-          { id: 'desk3', label: 'Q3', cx: 370, cy: 292 }
+          { id: 'desk1', label: 'Q1', cx: 149, cy: 192 },
+          { id: 'desk2', label: 'Q2', cx: 294, cy: 184 },
+          { id: 'desk3', label: 'Q3', cx: 436, cy: 246 }
         ];
         const zonesSvg = VENUE_ZONES_2026.map(z => {
           const isSel = z.id === state.selectedZone;
           const cx = z.svg.x + z.svg.w / 2;
           const cy = z.svg.y + z.svg.h / 2;
+          const lines = Array.isArray(z.shortLines) && z.shortLines.length ? z.shortLines : [z.short];
+          const lineH = 14;
+          const startY = cy - ((lines.length - 1) * lineH) / 2 + 4;
+          const textEls = lines.map((ln, idx) =>
+            `<tspan x="${cx}" y="${startY + idx * lineH}" font-size="${idx === 0 ? '11' : '9.5'}" font-weight="${idx === 0 ? '700' : '600'}" fill="${idx === 0 ? '#FFFFFF' : '#E2E8F0'}">${escapeHtml(ln)}</tspan>`
+          ).join('');
           return `
             <g class="venue-zone-group ${isSel ? 'is-selected' : ''}" data-select-zone="${z.id}" role="button" tabindex="0" aria-label="${escapeHtml(z.vi)}">
-              <rect x="${z.svg.x}" y="${z.svg.y}" width="${z.svg.w}" height="${z.svg.h}" rx="10" fill="${z.svg.fill}" fill-opacity="${isSel ? '0.98' : '0.84'}" stroke="${isSel ? '#FBBF24' : '#FFFFFF'}" stroke-width="${isSel ? '3.5' : '1.5'}"/>
-              <text x="${cx}" y="${cy + 4}" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="700" font-family="-apple-system, sans-serif">${escapeHtml(z.short)}</text>
+              <rect x="${z.svg.x}" y="${z.svg.y}" width="${z.svg.w}" height="${z.svg.h}" rx="9" fill="${z.svg.fill}" fill-opacity="${isSel ? '0.98' : '0.86'}" stroke="${isSel ? '#FBBF24' : 'rgba(255,255,255,0.75)'}" stroke-width="${isSel ? '3' : '1.4'}"/>
+              <text text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif">${textEls}</text>
             </g>
           `;
         }).join('');
@@ -2680,27 +2686,37 @@
           const isMe = d.id === state.activeDesk;
           return `
             <g data-active-desk="${d.id}" style="cursor:pointer;">
-              ${isMe ? `<circle cx="${d.cx}" cy="${d.cy}" r="18" fill="#FBBF24" fill-opacity="0.32" stroke="#FBBF24" stroke-width="1.5"/>` : ''}
-              <circle cx="${d.cx}" cy="${d.cy}" r="12" fill="${isMe ? '#F59E0B' : '#0E2416'}" stroke="#FDE68A" stroke-width="2"/>
-              <text x="${d.cx}" y="${d.cy + 4}" text-anchor="middle" fill="${isMe ? '#0E2416' : '#FDE68A'}" font-size="10" font-weight="800">${d.label}</text>
+              ${isMe ? `<circle cx="${d.cx}" cy="${d.cy}" r="17" fill="#FBBF24" fill-opacity="0.32" stroke="#FBBF24" stroke-width="1.5"/>` : ''}
+              <circle cx="${d.cx}" cy="${d.cy}" r="11.5" fill="${isMe ? '#F59E0B' : '#0E2416'}" stroke="#FDE68A" stroke-width="2"/>
+              <text x="${d.cx}" y="${d.cy + 3.5}" text-anchor="middle" fill="${isMe ? '#0E2416' : '#FDE68A'}" font-size="9.5" font-weight="800">${d.label}</text>
             </g>
           `;
         }).join('');
         mapWrap.innerHTML = `
-          <svg viewBox="0 0 680 390" class="w-full h-auto min-w-[460px] rounded-xl bg-slate-900/95 border border-slate-700" aria-label="Sơ đồ mô phỏng Sân bay Gia Lâm 2026">
+          <svg viewBox="0 0 720 430" class="w-full h-auto min-w-[480px] rounded-xl bg-slate-900/95 border border-slate-700" aria-label="Sơ đồ 7 phân khu Triển lãm Sân bay Gia Lâm 2026 (Trục Đường băng 02/20 Bắc-Nam)">
             <defs>
               <pattern id="mapGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-                <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(251,191,36,0.08)" stroke-width="1"/>
+                <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(251,191,36,0.07)" stroke-width="1"/>
               </pattern>
             </defs>
-            <rect width="680" height="390" fill="#0E2016"/>
-            <rect width="680" height="390" fill="url(#mapGrid)"/>
-            <!-- Runway & Main Pedestrian Spine Illustration -->
-            <line x1="26" y1="364" x2="654" y2="364" stroke="rgba(148,163,184,0.35)" stroke-width="8" stroke-dasharray="18 12"/>
-            <text x="340" y="380" text-anchor="middle" fill="#94A3B8" font-size="9" font-weight="700" letter-spacing="1.2">TRỤC ĐƯỜNG BĂNG SÂN BAY GIA LÂM • KHU BAY CHÀO MỪNG &amp; SÂN ĐỖ KHÍ TÀI</text>
-            <path d="M 155 265 L 340 172 L 370 292 Z" fill="none" stroke="rgba(251,191,36,0.45)" stroke-width="2" stroke-dasharray="5 4"/>
-            <text x="530" y="38" fill="#94A3B8" font-size="10" font-weight="700">SÂN BAY GIA LÂM • SƠ ĐỒ PHÂN KHU</text>
-            <text x="530" y="54" fill="#FCD34D" font-size="9.5">BẮC ↑ (Phía VIP &amp; Báo chí)</text>
+            <rect width="720" height="430" fill="#0E2016"/>
+            <rect width="720" height="430" fill="url(#mapGrid)"/>
+            <!-- Header Bar (Zero Clipping) -->
+            <rect x="0" y="0" width="720" height="32" fill="rgba(14,36,22,0.92)"/>
+            <line x1="0" y1="32" x2="720" y2="32" stroke="rgba(251,191,36,0.28)" stroke-width="1"/>
+            <text x="16" y="20" fill="#E2E8F0" font-size="10.5" font-weight="800" letter-spacing="0.4">SÂN BAY GIA LÂM (VVGL) • 7 PHÂN KHU 2026 (~123.800 m²)</text>
+            <text x="704" y="20" text-anchor="end" fill="#FCD34D" font-size="10" font-weight="700">BẮC ↑  •  TÂY (Nguyễn Sơn) ← → ĐÔNG (Đường băng 02/20)</text>
+            <!-- Runway 02/20 (Authentic North-South Orientation on East Side) -->
+            <rect x="636" y="44" width="66" height="362" rx="8" fill="#1E293B" stroke="rgba(148,163,184,0.5)" stroke-width="1.5"/>
+            <line x1="669" y1="70" x2="669" y2="380" stroke="rgba(226,232,240,0.45)" stroke-width="2.5" stroke-dasharray="14 10"/>
+            <text x="669" y="62" text-anchor="middle" fill="#FDE68A" font-size="11" font-weight="800" font-family="monospace">20</text>
+            <text x="669" y="398" text-anchor="middle" fill="#FDE68A" font-size="11" font-weight="800" font-family="monospace">02</text>
+            <text x="653" y="225" text-anchor="middle" fill="#94A3B8" font-size="9" font-weight="700" letter-spacing="1.4" transform="rotate(-90 653 225)">ĐƯỜNG BĂNG 02/20 • GIA LÂM (TRỤC BẮC–NAM)</text>
+            <!-- West Access Road Footer Note -->
+            <text x="16" y="421" fill="#94A3B8" font-size="9" font-weight="600">← PHÍA TÂY: Đường Nguyễn Sơn (Cổng A) &amp; Cổng ra Tạ Đông Trung (Cổng B / Xe buýt)</text>
+            <text x="704" y="421" text-anchor="end" fill="#64748B" font-size="9" font-weight="600">Sơ đồ định hướng thực địa • Chạm phân khu để chỉ đường</text>
+            <!-- 3-Desk Connecting Spine -->
+            <path d="M 149 192 L 294 184 L 436 246" fill="none" stroke="rgba(251,191,36,0.55)" stroke-width="2.2" stroke-dasharray="5 4"/>
             ${zonesSvg}
             ${desksSvg}
           </svg>
@@ -3455,23 +3471,23 @@
       const diagEl = document.getElementById('units-hierarchy-diagram');
       if (diagEl && !diagEl.dataset.built) {
         const nodes = [
-          { sym: 'MOD', vn: 'Bộ Quốc phòng', en: 'Ministry of National Defence', cmd: 'Đại tướng', fill: '#7F1D1D' },
-          { sym: 'XXX', vn: 'Quân đoàn / Quân khu', en: 'Army Corps / Military Region', cmd: 'Trung / Thiếu tướng', fill: '#183B23' },
-          { sym: 'XX', vn: 'Sư đoàn', en: 'Division', cmd: 'Đại tá / Thiếu tướng', fill: '#1F4B2C' },
-          { sym: 'X', vn: 'Lữ đoàn', en: 'Brigade', cmd: 'Đại tá', fill: '#1E3A5F' },
-          { sym: 'III', vn: 'Trung đoàn', en: 'Regiment', cmd: 'Thượng / Đại tá', fill: '#284B63' },
-          { sym: 'II', vn: 'Tiểu đoàn', en: 'Battalion', cmd: 'Trung / Thiếu tá', fill: '#334155' },
-          { sym: 'I', vn: 'Đại đội / Khẩu đội', en: 'Company / Battery', cmd: 'Đại / Thượng úy', fill: '#475569' },
-          { sym: '•••', vn: 'Trung đội', en: 'Platoon', cmd: 'Trung / Thiếu úy', fill: '#64748B' },
-          { sym: '•', vn: 'Tiểu đội', en: 'Squad / Section', cmd: 'Thượng / Trung sĩ', fill: '#475569' }
+          { sym: 'MOD', vn: 'Bộ Quốc phòng', en: 'Ministry of National Defence', cmd: 'Đại tướng', fill: '#7F1D1D', sep: '→' },
+          { sym: 'XXXX / XXX', vn: 'Quân khu / Quân đoàn', en: 'Military Region / Army Corps', cmd: 'Trung / Thiếu tướng', fill: '#183B23', sep: '→' },
+          { sym: 'XX', vn: 'Sư đoàn', en: 'Division', cmd: 'Đại tá / Thiếu tướng', fill: '#1F4B2C', sep: '║' },
+          { sym: 'X', vn: 'Lữ đoàn (Độc lập)', en: 'Independent Brigade', cmd: 'Đại tá', fill: '#1E3A5F', sep: '║' },
+          { sym: 'III', vn: 'Trung đoàn', en: 'Regiment (thuộc Sư đoàn)', cmd: 'Thượng / Đại tá', fill: '#284B63', sep: '→' },
+          { sym: 'II', vn: 'Tiểu đoàn', en: 'Battalion', cmd: 'Trung / Thiếu tá', fill: '#334155', sep: '→' },
+          { sym: 'I', vn: 'Đại đội / Pháo đội', en: 'Company / Battery', cmd: 'Đại / Thượng úy', fill: '#475569', sep: '→' },
+          { sym: '•••', vn: 'Trung đội', en: 'Platoon', cmd: 'Trung / Thiếu úy', fill: '#64748B', sep: '→' },
+          { sym: '•', vn: 'Tiểu đội / Khẩu đội', en: 'Squad / Gun Crew', cmd: 'Thượng / Trung sĩ', fill: '#475569', sep: '' }
         ];
         diagEl.innerHTML = `
           <div class="space-y-2">
-            <div class="flex items-center justify-between gap-2">
-              <div class="text-xs font-bold text-navy-900">Sơ đồ Phân cấp Biên chế Quân đội (Từ Chiến lược → Phân đội • Kèm Ký hiệu NATO APP-6)</div>
-              <span class="text-[10px] font-semibold text-slate-500 hidden sm:inline">Vuốt ngang trên điện thoại để xem đủ 9 bậc</span>
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="text-xs font-bold text-navy-900">Sơ đồ Phân cấp Biên chế Quân đội (Từ Chiến lược → Phân đội • Ký hiệu NATO APP-6)</div>
+              <span class="text-[10px] font-semibold text-slate-500">Ký hiệu ║ = Cấp song song (Lữ đoàn trực thuộc Quân khu/Quân đoàn/Quân chủng, không trực thuộc Sư đoàn)</span>
             </div>
-            <div class="flex items-center gap-1.5 min-w-[780px] pb-1">
+            <div class="flex items-center gap-1.5 min-w-[820px] pb-1">
               ${nodes.map((n, i) => `
                 <div class="flex items-center gap-1.5 flex-1">
                   <div class="w-full rounded-xl p-2 text-center text-white border border-amber-400/40 shadow-sm" style="background:${n.fill};">
@@ -3480,7 +3496,7 @@
                     <div class="text-[9.5px] text-slate-200 leading-tight mt-0.5">${n.en}</div>
                     <div class="text-[9px] text-amber-200/90 mt-1 border-t border-white/15 pt-0.5">${n.cmd}</div>
                   </div>
-                  ${i < nodes.length - 1 ? '<span class="text-amber-600 font-extrabold text-xs shrink-0">→</span>' : ''}
+                  ${i < nodes.length - 1 ? `<span class="text-amber-600 font-extrabold text-xs shrink-0" title="${n.sep === '║' ? 'Cấp tương đương / nhánh song song' : 'Cấp trực thuộc'}">${n.sep}</span>` : ''}
                 </div>
               `).join('')}
             </div>
@@ -4497,7 +4513,7 @@
       // Export & Import JSON progress + custom glossary + V9 state
       document.getElementById('export-progress-btn').addEventListener('click', () => {
         const payload = {
-          version: 'v9',
+          version: 'v10',
           exportedAt: new Date().toISOString(),
           masteredVocab: state.masteredVocab,
           reviewVocab: state.reviewVocab,
@@ -4525,7 +4541,7 @@
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
         a.href = url;
-        a.download = 'vn_defence_expo_2026_v9_backup.json';
+        a.download = 'vn_defence_expo_2026_v10_backup.json';
         document.body.appendChild(a);
         a.click();
         a.remove();

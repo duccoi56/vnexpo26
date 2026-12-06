@@ -962,10 +962,10 @@ function getRankInsigniaSvg(rank) {
   if (n === 'OF-6') {
     return '<svg viewBox="0 0 46 24" class="w-11 h-6 shrink-0" aria-hidden="true"><rect x="1" y="1" width="44" height="22" rx="4" fill="#7F1D1D" stroke="#FBBF24" stroke-width="1.4"/><text x="23" y="16" text-anchor="middle" fill="#FDE047" font-size="13">★</text></svg>';
   }
-  // VPA Generals (4, 3, 2, 1 stars on crimson/gold shoulder board)
+  // VPA Generals (4, 3, 2, 1 stars on authentic gold shoulder board with crimson border)
   if (g === 'general') {
     const stars = n === 'OF-9' ? '★★★★' : n === 'OF-8/9' ? '★★★' : n === 'OF-8' ? '★★' : '★';
-    return `<svg viewBox="0 0 46 24" class="w-11 h-6 shrink-0" aria-hidden="true"><rect x="1" y="1" width="44" height="22" rx="4" fill="#B91C1C" stroke="#FBBF24" stroke-width="1.8"/><text x="23" y="15.5" text-anchor="middle" fill="#FDE047" font-size="${stars.length >= 4 ? '9' : '11'}" letter-spacing="0.5">${stars}</text></svg>`;
+    return `<svg viewBox="0 0 46 24" class="w-11 h-6 shrink-0" aria-hidden="true"><rect x="1" y="1" width="44" height="22" rx="4" fill="#EAB308" stroke="#B91C1C" stroke-width="2"/><text x="23" y="15.5" text-anchor="middle" fill="#FFFBEB" stroke="#991B1B" stroke-width="0.6" paint-order="stroke" font-size="${stars.length >= 4 ? '9' : '11'}" letter-spacing="0.5">${stars}</text></svg>`;
   }
   // VPA Field Officers (2 bars + 1..4 stars)
   if (g === 'field') {

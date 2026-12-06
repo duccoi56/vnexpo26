@@ -85,16 +85,16 @@ const EXPO_SCHEDULE_2026 = [
     dayId: 'd3',
     date: '12/12/2026',
     label: 'Ngày 3 (12/12)',
-    badge: 'Mở cửa tự do (Miễn phí)',
+    badge: 'Sáng Thương mại • Chiều Tự do',
     badgeType: 'public',
-    hours: '09:00 – 17:00',
-    accessVi: 'Mở cửa tự do cho Nhân dân & khách quốc tế (không giới hạn độ tuổi; đăng ký QR qua Viettel Tammi + mang CCCD/Hộ chiếu).',
-    accessEn: 'Free public admission (09:00–17:00). Register QR pass via Viettel Tammi/Expo portal and bring Passport or ID.',
+    hours: 'Sáng 09:00–13:00 (Thương mại) • Chiều 13:00–17:00 (Nhân dân)',
+    accessVi: 'Sáng dành cho khách thương mại & đoàn đại biểu; từ 13:00–17:00 mở cửa tự do đón Nhân dân & khách quốc tế (đăng ký QR qua Viettel Tammi/cổng BTC + mang CCCD/Hộ chiếu).',
+    accessEn: 'Trade visitors in the morning (09:00–13:00); free public admission from 13:00 to 17:00. Register QR pass via Viettel Tammi/Expo portal and bring Passport or ID.',
     events: [
-      { time: '09:00', titleVi: 'Mở cửa đón khách tham quan tự do tại Cổng A & Cổng B', titleEn: 'Gates Open for Free Public Admission (Gate A & Gate B)', announce: 'Welcome! Today is a free public admission day. The expo is open from 09:00 to 17:00.' },
-      { time: '09:30 – 10:30', titleVi: 'Trình diễn Võ thuật Đặc công & Huấn luyện Quân khuyển Biên phòng (Khu Ngoài trời)', titleEn: 'Special Forces Martial Arts & Border Guard K9 Live Demo (Outdoor Arena)', announce: 'The Special Forces and K9 live demonstration is scheduled for 09:30 at the Outdoor Demonstration Arena.' },
-      { time: '10:00 – 16:30', titleVi: 'Tham quan Khí tài Ngoài trời (PTH-01, T-1, XCB-01, UAV/UUV), Trải nghiệm VR & Múa rối nước', titleEn: 'Outdoor Static Display, VR Simulators & Cultural Performances', announce: 'Explore the outdoor static display, MiG-21 VR simulator, and water puppetry shows throughout the day.' },
-      { time: '16:30 – 17:00', titleVi: 'Thông báo kết thúc ngày tham quan & Điều phối xe trung chuyển', titleEn: 'Closing Announcement & Shuttle Bus Coordination', announce: 'The exhibition closes at 17:00. Please head toward the Shuttle Pick-up Zone at Gate A.' }
+      { time: '09:00 – 12:30', titleVi: 'Tham quan Thương mại, Kết nối B2B & Trình diễn Đặc công – Quân khuyển', titleEn: 'Morning Trade Access, B2B Meetings & Special Forces / K9 Live Demo', announce: 'Morning hours from 09:00 to 13:00 are reserved for trade visitors and delegations; free public admission begins at 13:00.' },
+      { time: '13:00', titleVi: 'Mở cửa tự do đón Nhân dân qua 2 cổng kiểm soát (Cổng A & Cổng B)', titleEn: 'Gates Open for Free Public Admission (Gate A & Gate B)', announce: 'Welcome! Free public admission is now open from 13:00 to 17:00. Please have your QR code and ID ready.' },
+      { time: '13:00 – 16:30', titleVi: 'Tham quan Khí tài Ngoài trời, Khu Trải nghiệm QP 11.000 m², VR MiG-21 & Múa rối nước', titleEn: 'Outdoor Static Display, 11,000 m² Defence Experience Zone, VR & Cultural Shows', announce: 'Explore the outdoor static display, the new Defence Experience Zone, MiG-21 VR simulator, and cultural shows.' },
+      { time: '16:30 – 17:00', titleVi: 'Thông báo kết thúc ngày tham quan & Phân luồng ra Cổng Tạ Đông Trung', titleEn: 'Closing Notice & Exit Flow via Ta Dong Trung Gate / Shuttle Zone', announce: 'The exhibition closes at 17:00. Please exit via Ta Dong Trung Gate for the Shuttle Bus and Taxi/Grab pick-up zone.' }
     ]
   },
   {
@@ -119,220 +119,276 @@ const VENUE_ZONES_2026 = [
   {
     id: 'gate_a',
     short: 'Cổng A & Đăng ký',
-    en: 'Gate A, Security Screening & Registration',
-    vi: 'Cổng A, Soi chiếu An ninh & Quầy Cấp/In thẻ',
-    svg: { x: 20, y: 245, w: 125, h: 65, fill: '#B91C1C' },
-    descVi: 'Điểm kiểm tra QR/Hộ chiếu, quầy in lại thẻ thương mại bị lỗi, và làn ưu tiên cho người cao tuổi/xe lăn.',
+    shortLines: ['Cổng A', '& Đăng ký'],
+    en: 'Gate A (Nguyen Son St.), Security Screening & Registration',
+    vi: 'Cổng A (Phía Đường Nguyễn Sơn), Soi chiếu An ninh & Cấp thẻ',
+    svg: { x: 16, y: 144, w: 118, h: 96, fill: '#B91C1C' },
+    descVi: 'Cổng vào chính phía Tây (hướng đường Nguyễn Sơn): kiểm tra mã QR/CCCD/Hộ chiếu, kiosk đăng ký tự động, quầy in lại thẻ thương mại và làn ưu tiên.',
     dirs: {
       desk1: {
-        vi: 'Ngay phía sau lưng Quầy 1 (cách 20m về phía cổng chính).',
-        en: 'Right behind Information Desk 1, just 20 meters toward the main entrance.'
+        vi: 'Ngay phía sau lưng Quầy 1 (cách 15m về phía Tây, cửa kiểm soát Cổng A).',
+        en: 'Right behind Information Desk 1, just 15 meters west at the Gate A screening lane.'
       },
       desk2: {
-        vi: 'Đi thẳng ra sảnh chính Nhà A, rẽ trái đi khoảng 150m ra Cổng A.',
-        en: 'Exit the Main Hall straight ahead, turn left, and walk about 150 meters to Gate A.'
+        vi: 'Đi về phía Tây (bên trái Quầy 2), đi xuyên qua Nhà A khoảng 120m ra Cổng A.',
+        en: 'Head west through Hall A (to the left of Desk 2) for about 120 meters to reach Gate A.'
       },
       desk3: {
-        vi: 'Đi dọc lối đi bộ có mái che hướng về Nhà A khoảng 220m, Cổng A nằm bên phải.',
-        en: 'Follow the shaded walkway toward Hall A for about 220 meters; Gate A is on your right.'
-      }
-    }
-  },
-  {
-    id: 'hall_a',
-    short: 'Nhà trưng bày A',
-    en: 'Indoor Exhibition Hall A (Vietnam & Main Pavilions)',
-    vi: 'Nhà trưng bày trong nhà A (Gian hàng VN & Quốc tế chính)',
-    svg: { x: 165, y: 125, w: 165, h: 95, fill: '#183B23' },
-    descVi: 'Khu trưng bày các doanh nghiệp QP Việt Nam (Viettel, Tổng cục CNQP, Z111, Z181...), khí tài điện tử, radar và gian hàng quốc tế.',
-    dirs: {
-      desk1: {
-        vi: 'Đi thẳng từ Quầy 1 khoảng 60m là tới cửa chính Nhà trưng bày A.',
-        en: 'Walk straight ahead from Desk 1 for about 60 meters to reach the main entrance of Hall A.'
-      },
-      desk2: {
-        vi: 'Quý khách đang ở ngay sảnh kết nối Nhà A — đi vào cửa bên trái.',
-        en: 'You are right next to Hall A — simply enter through the doors on your left.'
-      },
-      desk3: {
-        vi: 'Đi từ khu ngoài trời vào cửa sau của Nhà A (cách 90m về hướng Bắc).',
-        en: 'Walk 90 meters toward the indoor complex and enter Hall A via the south connecting doors.'
-      }
-    }
-  },
-  {
-    id: 'hall_b',
-    short: 'Nhà trưng bày B',
-    en: 'Indoor Exhibition Hall B (International & B2B)',
-    vi: 'Nhà trưng bày trong nhà B (Gian hàng Quốc tế & Phòng cầu nguyện)',
-    svg: { x: 350, y: 125, w: 155, h: 95, fill: '#235331' },
-    descVi: 'Cụm gian hàng quốc gia từ 37 nước, khu vực kết nối đối tác và Phòng cầu nguyện (Prayer Room) yên tĩnh.',
-    dirs: {
-      desk1: {
-        vi: 'Đi thẳng qua Nhà A (hoặc lối hành lang nối bên phải) khoảng 150m để sang Nhà B.',
-        en: 'Go straight through Hall A or take the right-hand corridor for 150 meters to reach Hall B.'
-      },
-      desk2: {
-        vi: 'Rẽ phải từ Quầy 2, đi thẳng 40m là tới cửa vào Nhà B.',
-        en: 'Turn right from Desk 2 and walk straight 40 meters to the Hall B entrance.'
-      },
-      desk3: {
-        vi: 'Đi hướng lên tòa nhà bên phải từ khu ngoài trời (khoảng 110m).',
-        en: 'Head toward the indoor building on your right from the apron, about 110 meters away.'
-      }
-    }
-  },
-  {
-    id: 'vip_b2b',
-    short: 'VIP Lounge & B2B',
-    en: 'VIP Reception Lounge, Bilateral Rooms & B2B Center',
-    vi: 'Khu VIP, Phòng Họp Song phương & Trung tâm B2B',
-    svg: { x: 165, y: 20, w: 195, h: 80, fill: '#92400E' },
-    descVi: 'Khu vực dành riêng cho Đoàn Lãnh đạo, Tùy viên Quốc phòng, ký kết MoU và hội thảo quốc tế. Yêu cầu thẻ VIP/B2B.',
-    dirs: {
-      desk1: {
-        vi: 'Quý khách vui lòng chờ 1 phút để Sĩ quan Liên lạc đón, hoặc đi theo làn VIP bên trái Nhà A (120m).',
-        en: 'Please follow the dedicated VIP lane along the left side of Hall A for 120 meters, or allow me to call a Liaison Officer to escort you.'
-      },
-      desk2: {
-        vi: 'Đi lên cầu thang/thang máy ngay phía sau Quầy 2 theo biển chỉ dẫn VIP & B2B.',
-        en: 'Take the VIP corridor directly behind Desk 2 following the gold “VIP & B2B Center” signs.'
-      },
-      desk3: {
-        vi: 'Đi vào khu trong nhà tới Quầy 2 rồi rẽ theo hành lang VIP phía Bắc (160m).',
-        en: 'Enter the main indoor concourse toward Desk 2, then follow the VIP signs to the north wing (160m).'
-      }
-    }
-  },
-  {
-    id: 'media',
-    short: 'Trung tâm Báo chí',
-    en: 'International Media Center (Press Room)',
-    vi: 'Trung tâm Báo chí (Media Center)',
-    svg: { x: 380, y: 20, w: 125, h: 80, fill: '#1D4ED8' },
-    descVi: 'Nơi cấp Press Kit, hỗ trợ phỏng vấn chính thức, Wi-Fi tốc độ cao cho phóng viên trong nước & quốc tế.',
-    dirs: {
-      desk1: {
-        vi: 'Đi qua sảnh nối Nhà A–B tới Quầy 2, rẽ trái đi tiếp 50m về phía góc Đông Bắc.',
-        en: 'Walk through the central concourse to Desk 2, then continue 50 meters to the Media Center on the northeast wing.'
-      },
-      desk2: {
-        vi: 'Đi thẳng hướng cổng nối phía sau bên phải Quầy 2 khoảng 50m (có biển xanh Media Center).',
-        en: 'Walk straight 50 meters behind Desk 2 to your right; look for the blue “Media Center” signage.'
-      },
-      desk3: {
-        vi: 'Vào cửa Nhà B, đi xuyên thẳng lên góc phía sau bên phải (140m).',
-        en: 'Enter Hall B and walk straight through to the rear right corner (about 140 meters).'
-      }
-    }
-  },
-  {
-    id: 'cultural',
-    short: 'Khu Văn hóa & VR',
-    en: 'Cultural Space “Viet Nam Gam Hoa” & VR MiG-21 Zone',
-    vi: 'Không gian Văn hóa “Việt Nam gấm hoa” & Trải nghiệm VR',
-    svg: { x: 525, y: 125, w: 135, h: 95, fill: '#7C3AED' },
-    descVi: 'Trình diễn múa rối nước, nghệ thuật điêu khắc ánh sáng, biểu tượng Thánh Gióng, mô phỏng bay VR MiG-21 và Cờ Tư lệnh.',
-    dirs: {
-      desk1: {
-        vi: 'Đi thẳng qua khu sảnh giữa Nhà A và Nhà B, khu Văn hóa nằm ngay tiếp giáp cuối Nhà B (200m).',
-        en: 'Walk straight along the main concourse past Hall A and Hall B; the Cultural Space is right at the far end (200m).'
-      },
-      desk2: {
-        vi: 'Rẽ phải đi dọc hành lang Nhà B khoảng 90m là tới Không gian Văn hóa & VR.',
-        en: 'Turn right and walk 90 meters past Hall B to reach the Cultural Space and VR simulator zone.'
-      },
-      desk3: {
-        vi: 'Rẽ phải dọc sân trưng bày ngoài trời khoảng 80m, khu Văn hóa nằm ngay bên trái.',
-        en: 'Walk 80 meters to the right along the outdoor apron; the Cultural Pavilion is directly on your left.'
-      }
-    }
-  },
-  {
-    id: 'outdoor',
-    short: 'Khu Tĩnh Ngoài trời',
-    en: 'Outdoor Static Display & Live Demo Arena',
-    vi: 'Khu Trưng bày Tĩnh Ngoài trời & Sân Thao diễn',
-    svg: { x: 220, y: 240, w: 300, h: 105, fill: '#334155' },
-    descVi: 'Khu vực máy bay, trực thăng, pháo tự hành PTH-01, xe tăng T-1, XCB-01, VCS-01, tên lửa phòng không và sân biểu diễn Đặc công.',
-    dirs: {
-      desk1: {
-        vi: 'Rẽ phải ngay sau Quầy 1, đi thẳng 80m ra sân đỗ máy bay ngoài trời.',
-        en: 'Turn right right past Desk 1 and walk 80 meters straight onto the outdoor airfield apron.'
-      },
-      desk2: {
-        vi: 'Đi thẳng ra cửa phía Nam giữa Nhà A và Nhà B (cách 50m).',
-        en: 'Exit via the South doors between Hall A and Hall B — the outdoor static display is 50 meters straight ahead.'
-      },
-      desk3: {
-        vi: 'Quý khách đang đứng ngay trung tâm Khu Trưng bày Tĩnh Ngoài trời!',
-        en: 'You are right in the heart of the Outdoor Static Display! Heavy armor is to your left and air defence/aircraft are straight ahead.'
+        vi: 'Đi về phía Tây dọc trục giữa qua Nhà B và Nhà A khoảng 240m để ra Cổng A.',
+        en: 'Walk west along the central concourse past Hall B and Hall A for about 240 meters to Gate A.'
       }
     }
   },
   {
     id: 'firstaid',
     short: 'Y tế & Mẹ và Bé',
+    shortLines: ['Trạm Y tế', '& Mẹ và Bé'],
     en: 'First Aid Station & Mother-and-Baby Room',
     vi: 'Trạm Y tế Cấp cứu (First Aid) & Phòng Mẹ và Bé',
-    svg: { x: 20, y: 125, w: 125, h: 65, fill: '#DC2626' },
-    descVi: 'Trạm quân y trực 24/7 trong giờ mở cửa, có xe cứu thương chờ sẵn, nước bù điện giải và phòng nghỉ cho mẹ và bé.',
+    svg: { x: 16, y: 44, w: 118, h: 78, fill: '#DC2626' },
+    descVi: 'Trạm quân y trực xuyên suốt giờ mở cửa ở góc Tây Bắc gần Cổng A, có xe cứu thương chờ sẵn chuyển BV TWQĐ 108 và phòng nghỉ cho mẹ và bé.',
     dirs: {
       desk1: {
-        vi: 'Rẽ trái từ Quầy 1 đi dọc sảnh Nhà A khoảng 45m (có biển chữ thập đỏ).',
-        en: 'Turn left from Desk 1 and walk 45 meters along the west side of Hall A — look for the red cross First Aid sign.'
+        vi: 'Rẽ trái từ Quầy 1 về phía Bắc khoảng 45m (góc Tây Bắc cạnh Cổng A, biển chữ thập đỏ).',
+        en: 'Turn left (north) from Desk 1 and walk 45 meters toward the northwest corner — look for the red cross First Aid sign.'
       },
       desk2: {
-        vi: 'Đi qua Nhà A về phía cửa Tây khoảng 100m; nếu khẩn cấp, hãy ngồi đây để chúng tôi gọi Tổ Y tế ra ngay.',
-        en: 'Walk 100 meters through Hall A to the west side. If this is urgent, please sit right here and I will call our medical team immediately.'
+        vi: 'Đi về phía Tây qua Nhà A tới Quầy 1 rồi rẽ phải (hướng Bắc) 45m. Nếu khẩn cấp, mời ngồi tại Quầy 2 để gọi Tổ Y tế ra ngay.',
+        en: 'Head west through Hall A to Desk 1, then turn right (north) for 45 meters. If urgent, please sit here and I will summon First Aid immediately.'
       },
       desk3: {
-        vi: 'Đi hướng về Cổng A theo lối râm bên trái Nhà A (140m). Nếu khách mệt, hãy ngồi tại Quầy 3 để xe y tế tới đón.',
-        en: 'Head 140 meters toward Gate A along the shaded side of Hall A. If anyone feels unwell, please stay seated here and we will dispatch First Aid.'
+        vi: 'Đi về phía Tây xuyên qua Nhà B–A tới góc Tây Bắc (230m). Nếu khách mệt, hãy ngồi tại Quầy 3 để xe y tế tới hỗ trợ ngay.',
+        en: 'Head west through Hall B and Hall A to the northwest corner (230m). If anyone feels unwell, please stay seated here and we will dispatch First Aid.'
+      }
+    }
+  },
+  {
+    id: 'shuttle',
+    short: 'Cổng B / Tạ Đông Trung',
+    shortLines: ['Cổng B / Ra', 'Tạ Đông Trung', 'Xe buýt & Grab'],
+    en: 'Gate B / Ta Dong Trung Exit, Shuttle Bus & Grab/Taxi Zone',
+    vi: 'Cổng B / Lối ra Tạ Đông Trung, Bến Xe trung chuyển & Grab/Taxi',
+    svg: { x: 16, y: 264, w: 118, h: 142, fill: '#0369A1' },
+    descVi: 'Cổng kiểm soát thứ 2 & lối phân luồng ra về hướng đường Tạ Đông Trung – Nguyễn Văn Cừ – Nguyễn Sơn; bãi gửi xe miễn phí, xe buýt trung chuyển và điểm đón Grab/Taxi.',
+    dirs: {
+      desk1: {
+        vi: 'Rẽ phải từ Quầy 1 về phía Nam khoảng 80m để ra Cổng B / lối ra Tạ Đông Trung và Bến xe trung chuyển.',
+        en: 'Turn right (south) from Desk 1 and walk 80 meters to Gate B / Ta Dong Trung Exit for Shuttle Buses and Grab/Taxi pick-up.'
+      },
+      desk2: {
+        vi: 'Đi về phía Tây Nam qua góc Nhà A và Khu Văn hóa khoảng 150m để ra Cổng B / Tạ Đông Trung.',
+        en: 'Head southwest past Hall A and the Cultural Zone for about 150 meters to reach Gate B / Ta Dong Trung Exit and the Shuttle Zone.'
+      },
+      desk3: {
+        vi: 'Đi về phía Tây dọc rìa Nam (qua Khu Trải nghiệm & Văn hóa) khoảng 230m ra Cổng B / Tạ Đông Trung.',
+        en: 'Follow the southern walkway west past the Experience and Cultural Zones for 230 meters to Gate B / Ta Dong Trung Exit.'
+      }
+    }
+  },
+  {
+    id: 'vip_b2b',
+    short: 'VIP Lounge & B2B',
+    shortLines: ['Khu VIP &', 'Phòng họp B2B'],
+    en: 'VIP Reception Lounge, Bilateral Rooms & B2B Center',
+    vi: 'Khu Đón tiếp VIP, Phòng Họp Song phương & Trung tâm B2B',
+    svg: { x: 164, y: 44, w: 146, h: 72, fill: '#92400E' },
+    descVi: 'Phân khu đón tiếp Đoàn Lãnh đạo, Tùy viên Quốc phòng, ký kết MoU và hội thảo quốc tế ở phía Bắc khu nhà trưng bày. Yêu cầu thẻ VIP/B2B.',
+    dirs: {
+      desk1: {
+        vi: 'Mời quý khách chờ 1 phút để Sĩ quan Liên lạc ra đón, hoặc đi chếch trái (Đông Bắc) theo làn VIP phía Bắc Nhà A khoảng 95m.',
+        en: 'Please allow me to call a Liaison Officer to escort you, or follow the dedicated VIP lane northeast along the north side of Hall A (95m).'
+      },
+      desk2: {
+        vi: 'Đi thẳng về phía Bắc (trước mặt Quầy 2, hướng hành lang VIP) khoảng 45m theo biển vàng “VIP & B2B Center”.',
+        en: 'Walk straight north from Desk 2 for about 45 meters following the gold “VIP & B2B Center” signs.'
+      },
+      desk3: {
+        vi: 'Đi về phía Tây Bắc qua sảnh giữa tới Quầy 2, rồi rẽ phải (hướng Bắc) vào hành lang VIP (150m).',
+        en: 'Walk northwest into the indoor concourse to Desk 2, then turn right (north) following the VIP signs (150m).'
+      }
+    }
+  },
+  {
+    id: 'media',
+    short: 'Trung tâm Báo chí',
+    shortLines: ['Trung tâm', 'Báo chí (Media)'],
+    en: 'International Media Center (Press Room)',
+    vi: 'Trung tâm Báo chí Quốc tế (Media Center)',
+    svg: { x: 322, y: 44, w: 102, h: 72, fill: '#1D4ED8' },
+    descVi: 'Nơi cấp Press Kit, hỗ trợ phỏng vấn chính thức và Wi-Fi tốc độ cao cho phóng viên trong nước & quốc tế, nằm phía Bắc Nhà B.',
+    dirs: {
+      desk1: {
+        vi: 'Đi thẳng hướng Đông qua Nhà A tới Quầy 2, sau đó rẽ trái đi về góc Đông Bắc khoảng 55m (tổng 175m).',
+        en: 'Walk east through Hall A to Desk 2, then turn left (northeast) for 55 meters to the Media Center (175m total).'
+      },
+      desk2: {
+        vi: 'Đi về phía Đông Bắc (chếch phải hướng lên phía sau Nhà B) khoảng 55m, có biển xanh Media Center.',
+        en: 'Walk 55 meters northeast from Desk 2 toward the north side of Hall B; look for the blue “Media Center” signage.'
+      },
+      desk3: {
+        vi: 'Đi về phía Tây Bắc dọc cạnh ngoài Nhà B khoảng 115m tới Trung tâm Báo chí.',
+        en: 'Walk 115 meters northwest along the outer side of Hall B to reach the Media Center.'
+      }
+    }
+  },
+  {
+    id: 'hall_a',
+    short: 'Nhà trưng bày A',
+    shortLines: ['Nhà trưng bày A', '(VN & Chính)'],
+    en: 'Indoor Exhibition Hall A (Vietnam & Main Pavilions)',
+    vi: 'Nhà trưng bày trong nhà A (Gian hàng VN & Khí tài chính)',
+    svg: { x: 164, y: 132, w: 118, h: 104, fill: '#183B23' },
+    descVi: 'Thuộc cụm Khu trưng bày trong nhà (~23.500 m²): gian hàng Tổng cục CNQP, Viettel, Z111, Z181, Z189, radar, tác chiến điện tử và gian hàng quốc tế.',
+    dirs: {
+      desk1: {
+        vi: 'Đi thẳng về phía Đông từ Quầy 1 khoảng 25m là tới cửa Tây Nhà trưng bày A.',
+        en: 'Walk straight east from Desk 1 for about 25 meters to enter the west doors of Hall A.'
+      },
+      desk2: {
+        vi: 'Quý khách đang ở ngay sát Nhà A — đi vào cửa ngay phía Tây (bên trái khi nhìn về hướng VIP).',
+        en: 'You are right beside Hall A — simply enter through the west doors right next to Desk 2.'
+      },
+      desk3: {
+        vi: 'Đi về phía Tây xuyên qua Nhà B khoảng 135m để sang Nhà trưng bày A.',
+        en: 'Walk west through Hall B for about 135 meters to reach Indoor Exhibition Hall A.'
+      }
+    }
+  },
+  {
+    id: 'hall_b',
+    short: 'Nhà trưng bày B',
+    shortLines: ['Nhà trưng bày B', '(Quốc tế & B2B)'],
+    en: 'Indoor Exhibition Hall B (International & B2B Pavilions)',
+    vi: 'Nhà trưng bày trong nhà B (Gian hàng Quốc tế & Kết nối B2B)',
+    svg: { x: 306, y: 132, w: 118, h: 104, fill: '#235331' },
+    descVi: 'Thuộc cụm Khu trưng bày trong nhà (~23.500 m²): cụm gian hàng quốc gia từ 41 nước/370 doanh nghiệp và khu kết nối đối tác quốc phòng.',
+    dirs: {
+      desk1: {
+        vi: 'Đi thẳng về phía Đông xuyên qua Nhà A và Quầy 2 khoảng 145m là tới Nhà trưng bày B.',
+        en: 'Walk straight east through Hall A past Desk 2 for about 145 meters to reach Hall B.'
+      },
+      desk2: {
+        vi: 'Đi vào cửa ngay phía Đông Quầy 2 (bên phải khi nhìn về hướng VIP, cách 15m).',
+        en: 'Enter through the east doors right beside Desk 2, just 15 meters away.'
+      },
+      desk3: {
+        vi: 'Đi về phía Tây Bắc khoảng 35m để vào cửa Đông của Nhà trưng bày B.',
+        en: 'Walk 35 meters northwest from Desk 3 to enter the east doors of Hall B.'
+      }
+    }
+  },
+  {
+    id: 'cultural',
+    short: 'Văn hóa 3 miền & VR',
+    shortLines: ['Văn hóa 3 miền', '& VR MiG-21'],
+    en: 'Economic-Defence, 3-Region Cultural Space & VR MiG-21',
+    vi: 'Khu Kinh tế – Quốc phòng, Văn hóa 3 miền & Trải nghiệm VR',
+    svg: { x: 164, y: 256, w: 124, h: 76, fill: '#7C3AED' },
+    descVi: 'Không gian “Việt Nam gấm hoa”, sản phẩm kinh tế – quốc phòng, văn hóa 3 miền, múa rối nước, biểu tượng Thánh Gióng, mô phỏng bay VR MiG-21 & Cờ Tư lệnh.',
+    dirs: {
+      desk1: {
+        vi: 'Đi chếch phải (Đông Nam) dọc cạnh Nam Nhà A khoảng 80m là tới Khu Văn hóa 3 miền & VR.',
+        en: 'Head southeast along the south side of Hall A for about 80 meters to reach the Cultural Space and VR zone.'
+      },
+      desk2: {
+        vi: 'Đi về phía Nam từ Quầy 2 khoảng 65m, Khu Văn hóa 3 miền nằm ngay bên phải (phía Tây Nam).',
+        en: 'Walk south from Desk 2 for about 65 meters; the Cultural Space and VR zone is on the southwest side.'
+      },
+      desk3: {
+        vi: 'Đi về phía Tây qua Khu Trải nghiệm Quốc phòng khoảng 135m là tới Khu Văn hóa 3 miền & VR.',
+        en: 'Walk west past the Defence Experience Zone for about 135 meters to reach the Cultural Space and VR zone.'
+      }
+    }
+  },
+  {
+    id: 'experience',
+    short: 'Trải nghiệm QP (Mới)',
+    shortLines: ['Khu Trải nghiệm', 'Quốc phòng', '(~11.000 m²)'],
+    en: 'Defence Experience & Military Games Zone (~11,000 m² — New 2026)',
+    vi: 'Khu Trải nghiệm Quốc phòng & Trò chơi Quân sự (~11.000 m² — Mới 2026)',
+    svg: { x: 300, y: 256, w: 124, h: 76, fill: '#0D9488' },
+    descVi: 'Phân khu mới lần đầu tổ chức năm 2026 (~11.000 m²): trải nghiệm bắn súng mô phỏng, kỹ năng quân sự và trò chơi tương tác cho người dân & khách tham quan.',
+    dirs: {
+      desk1: {
+        vi: 'Đi về phía Đông Nam qua cạnh Nam Nhà A và Khu Văn hóa khoảng 155m tới Khu Trải nghiệm Quốc phòng.',
+        en: 'Walk southeast past Hall A and the Cultural Space for about 155 meters to reach the Defence Experience Zone.'
+      },
+      desk2: {
+        vi: 'Đi thẳng về phía Nam khoảng 65m (sát cạnh Nam Nhà B) là tới Khu Trải nghiệm Quốc phòng.',
+        en: 'Walk straight south from Desk 2 for about 65 meters, just south of Hall B, to the Defence Experience Zone.'
+      },
+      desk3: {
+        vi: 'Đi về phía Tây Nam khoảng 40m là tới ngay lối vào Khu Trải nghiệm Quốc phòng 11.000 m².',
+        en: 'Walk 40 meters southwest from Desk 3 to enter the 11,000 m² Defence Experience & Military Games Zone.'
       }
     }
   },
   {
     id: 'food_restroom',
     short: 'Ẩm thực, Halal & WC',
-    en: 'Food Court (Halal/Veg), Restrooms & Prayer Room',
-    vi: 'Khu Ẩm thực (Có Halal/Chay), Nhà vệ sinh & Phòng cầu nguyện',
-    svg: { x: 540, y: 240, w: 120, h: 105, fill: '#0F766E' },
-    descVi: 'Khu ăn uống quốc tế có quầy Halal & đồ chay, cụm nhà vệ sinh sạch sẽ có lối xe lăn, và phòng cầu nguyện gần góc Nhà B.',
+    shortLines: ['Khu Ẩm thực (Halal / Chay), Nhà vệ sinh & Phòng Cầu nguyện'],
+    en: 'Food Court (Halal/Veg), Main Restrooms & Prayer Room',
+    vi: 'Khu Ẩm thực (Có Halal/Chay), Nhà vệ sinh chính & Phòng Cầu nguyện',
+    svg: { x: 164, y: 346, w: 260, h: 60, fill: '#0F766E' },
+    descVi: 'Khu dịch vụ chung phía Nam: ẩm thực quốc tế có quầy Halal & đồ chay, cụm nhà vệ sinh lớn có lối xe lăn và phòng cầu nguyện (Prayer Room).',
     dirs: {
       desk1: {
-        vi: 'Nhà vệ sinh gần nhất ở cạnh Trạm Y tế (bên trái 50m). Khu Ẩm thực & Halal ở cuối dãy bên phải ngoài trời (220m).',
-        en: 'The nearest restrooms are 50m to your left next to First Aid. The Food Court with Halal and vegetarian options is 220m to the right past Hall B.'
+        vi: 'Nhà vệ sinh gần nhất ở cạnh Trạm Y tế (bên trái 45m). Khu Ẩm thực, Halal & Phòng cầu nguyện đi chếch phải (Đông Nam) khoảng 165m.',
+        en: 'The nearest restrooms are 45m north next to First Aid. The main Food Court (Halal/Vegetarian) and Prayer Room are 165m southeast.'
       },
       desk2: {
-        vi: 'Đi thẳng hướng Nhà B ra cửa Đông Nam khoảng 95m tới Khu Ẩm thực, Halal và cụm Nhà vệ sinh lớn.',
-        en: 'Walk 95 meters southeast past Hall B to reach the Food Court (Halal/Vegetarian), Prayer Room, and main restrooms.'
+        vi: 'Đi thẳng về phía Nam xuyên qua khu Văn hóa / Trải nghiệm khoảng 120m là tới Khu Ẩm thực, Halal, WC & Phòng cầu nguyện.',
+        en: 'Walk straight south from Desk 2 for about 120 meters past the Cultural and Experience Zones to reach the Food Court, Halal counter, Prayer Room, and main restrooms.'
       },
       desk3: {
-        vi: 'Đi thẳng về phía bên phải khu ngoài trời khoảng 65m là tới Khu Ẩm thực và cụm Nhà vệ sinh.',
-        en: 'Walk straight 65 meters to the right edge of the outdoor apron for the Food Court, Halal counter, and restrooms.'
+        vi: 'Đi về phía Tây Nam khoảng 95m (ngay phía Nam Khu Trải nghiệm) là tới Khu Ẩm thực, Halal & cụm WC.',
+        en: 'Walk 95 meters southwest (just south of the Experience Zone) for the Food Court, Halal counter, and restrooms.'
       }
     }
   },
   {
-    id: 'shuttle',
-    short: 'Xe buýt & Grab/Taxi',
-    en: 'Shuttle Bus Pick-up & Taxi / Grab Drop-off Zone',
-    vi: 'Bến Xe trung chuyển Miễn phí & Điểm đón Grab / Taxi',
-    svg: { x: 20, y: 325, w: 175, h: 48, fill: '#0369A1' },
-    descVi: 'Xe buýt trung chuyển chạy mỗi 10–15 phút ra bãi đỗ xe chính & điểm đón Grab/Taxi ngoài khu vực phân luồng.',
+    id: 'grandstand',
+    short: 'Khán đài & Biểu diễn',
+    shortLines: ['Khu Khán đài &', 'Sân Biểu diễn', '(Khai mạc / Đặc công)'],
+    en: 'Ceremonial Grandstand & Live Demonstration Arena',
+    vi: 'Khu Khán đài & Sân Biểu diễn (Lễ Khai mạc, Bay chào mừng & Đặc công)',
+    svg: { x: 448, y: 44, w: 168, h: 96, fill: '#B45309' },
+    descVi: 'Phân khu Khán đài chính & Sân thao diễn giáp trục đường băng 02/20: nơi tổ chức Lễ Khai mạc “Bay lên Việt Nam”, đội hình trực thăng/UAV, Đặc công & Quân khuyển.',
     dirs: {
       desk1: {
-        vi: 'Đi ra ngoài Cổng A rồi rẽ phải 30m là tới Bến xe trung chuyển và điểm đón Taxi/Grab.',
-        en: 'Exit Gate A and turn right for 30 meters to reach the complimentary Shuttle Bus bays and Taxi/Grab pick-up zone.'
+        vi: 'Đi thẳng hướng Đông qua Nhà A–B tới sân đỗ ngoài trời rồi rẽ trái (hướng Bắc) lên Khán đài chính (tổng 260m).',
+        en: 'Walk east through Halls A and B to the airfield apron, then turn left (north) to the Ceremonial Grandstand (260m total).'
       },
       desk2: {
-        vi: 'Đi ra hướng Cổng A (160m), qua cổng kiểm soát rẽ phải 30m tới Bến xe trung chuyển.',
-        en: 'Head 160 meters toward Gate A; once outside the gate, turn right for 30 meters to the Shuttle Pick-up Zone.'
+        vi: 'Đi về phía Đông Bắc qua Nhà B và gần Trung tâm Báo chí khoảng 140m là tới Khu Khán đài & Sân biểu diễn.',
+        en: 'Head northeast past Hall B and the Media Center for about 140 meters to reach the Ceremonial Grandstand and Live Demo Arena.'
       },
       desk3: {
-        vi: 'Đi dọc lối đi bộ về hướng Cổng A (230m) để ra Bến xe trung chuyển và điểm đón Taxi/Grab.',
-        en: 'Follow the main exit path 230 meters toward Gate A for the Shuttle Bus bays and Taxi/Grab pick-up point.'
+        vi: 'Đi thẳng về phía Bắc dọc rìa sân đỗ khoảng 105m là tới Khu Khán đài & Sân biểu diễn.',
+        en: 'Walk straight north along the apron edge for about 105 meters to the Ceremonial Grandstand and Live Demo Arena.'
+      }
+    }
+  },
+  {
+    id: 'outdoor',
+    short: 'Khu Tĩnh Ngoài trời',
+    shortLines: ['Khu Trưng bày', 'Tĩnh Ngoài trời', '(~24.700 m²)', 'Khí tài & Máy bay'],
+    en: 'Outdoor Static Display (~24,700 m² — Heavy Armor, SAMs & Aircraft)',
+    vi: 'Khu Trưng bày Tĩnh Ngoài trời (~24.700 m² — Sân đỗ giáp Đường băng 02/20)',
+    svg: { x: 448, y: 156, w: 168, h: 250, fill: '#334155' },
+    descVi: 'Trưng bày 123 vũ khí, trang bị kỹ thuật (80 chủng loại): pháo tự hành PTH-01, xe tăng nhẹ T-1, XCB-01, XTC-02, VCS-01 Trường Sơn, S-125-VT, UAV/UUV và máy bay.',
+    dirs: {
+      desk1: {
+        vi: 'Đi thẳng về phía Đông xuyên qua trục giữa Nhà A và Nhà B khoảng 220m là ra sân đỗ Khu Trưng bày Tĩnh Ngoài trời.',
+        en: 'Walk straight east along the central corridor past Halls A and B for about 220 meters onto the Outdoor Static Display apron.'
+      },
+      desk2: {
+        vi: 'Đi thẳng về phía Đông xuyên qua Nhà B khoảng 110m là ra ngay Khu Trưng bày Tĩnh Ngoài trời (gần Quầy 3).',
+        en: 'Walk straight east through Hall B for about 110 meters to exit onto the Outdoor Static Display apron near Desk 3.'
+      },
+      desk3: {
+        vi: 'Quý khách đang đứng ngay cửa vào Khu Trưng bày Tĩnh Ngoài trời (trước mặt hướng Đông giáp Đường băng 02/20)!',
+        en: 'You are right at the entrance to the Outdoor Static Display — heavy armor, missiles, and aircraft are directly ahead to the east along Runway 02/20!'
       }
     }
   }
@@ -522,51 +578,6 @@ const CROSS_CULTURAL_GUIDE = [
       'Thẳng thắn, lịch sự, trung lập khi trả lời về chính sách quốc phòng “4 Không” và quy định bảo mật.'
     ],
     avoid: 'Tránh nói chung chung “very cheap” hay “top secret” — hãy dùng “cost-effective” và “classified parameter”.'
-  }
-];
-
-const SHOWCASE_PITCHES_2026 = [
-  {
-    id: 'sp1',
-    tag: 'Tổng quan Expo 2026',
-    title: 'Giới thiệu nhanh Triển lãm 2026 (30 giây)',
-    en: 'Welcome to the third Vietnam International Defence Expo 2026 at Gia Lam Airport, Hanoi. Spanning over 123,000 square meters with 282 exhibitors from 37 countries, this year’s Expo highlights Vietnam’s growing defence self-reliance under the theme “Peace, Friendship, Cooperation for Mutual Development.”',
-    vi: 'Chào mừng quý vị đến với Triển lãm Quốc phòng quốc tế Việt Nam lần thứ 3 năm 2026 tại Sân bay Gia Lâm, Hà Nội. Trên diện tích hơn 123.000 m² với 282 đầu mối từ 37 quốc gia, triển lãm tôn vinh bước tiến tự chủ công nghiệp quốc phòng của Việt Nam theo chủ đề “Hòa bình, Hữu nghị, Hợp tác cùng phát triển”.'
-  },
-  {
-    id: 'sp2',
-    tag: 'Lục quân & Tăng Thiết giáp',
-    title: 'Pháo tự hành PTH-01, Tăng nhẹ T-1 & XCB-01 / XTC-02',
-    en: 'At our outdoor static display, Vietnam’s domestic defence factories unveil next-generation land platforms, including the PTH-01 self-propelled howitzer, the debut T-1 light tank, the amphibious XCB-01 infantry fighting vehicle, and the XTC-02 armored personnel carrier — all engineered for high tactical mobility.',
-    vi: 'Tại khu trưng bày tĩnh ngoài trời, các nhà máy quốc phòng Việt Nam giới thiệu các nền tảng lục quân thế hệ mới gồm pháo tự hành PTH-01, xe tăng hạng nhẹ T-1 ra mắt lần đầu, xe chiến đấu bộ binh lội nước XCB-01 và xe thiết giáp XTC-02 với khả năng cơ động chiến thuật cao.'
-  },
-  {
-    id: 'sp3',
-    tag: 'Tên lửa & Phòng không',
-    title: 'Tổ hợp VCS-01 Trường Sơn & Phòng không S-125-VT',
-    en: 'Viettel High Tech presents Vietnam’s domestically developed VCS-01 Truong Son coastal defence missile complex alongside the modernized S-125-VT air defence system and 3D surveillance radars, offering integrated, network-centric coastal and airspace protection.',
-    vi: 'Viettel High Tech giới thiệu tổ hợp tên lửa phòng thủ bờ biển VCS-01 Trường Sơn do Việt Nam tự phát triển, cùng tổ hợp phòng không nâng cấp S-125-VT và các đài radar cảnh giới 3D, tạo lá chắn bảo vệ vùng biển và bầu trời đồng bộ theo mạng.'
-  },
-  {
-    id: 'sp4',
-    tag: 'UAV, UUV & Chống UAV',
-    title: 'Hệ sinh thái Không người lái & C-UAS (Nhà máy Z181)',
-    en: 'Unmanned and counter-unmanned technologies take center stage in 2026, featuring reconnaissance and glide-bomb UAVs, unmanned underwater vehicles (UUVs), and Factory Z181’s new handheld RF drone jammers and CMOS digital sights.',
-    vi: 'Công nghệ không người lái và phòng chống UAV là tâm điểm năm 2026, gồm UAV trinh sát và mang bom lượn, phương tiện ngầm UUV, cùng thiết bị gây nhiễu UAV cầm tay và kính ngắm số CMOS mới nhất của Nhà máy Z181.'
-  },
-  {
-    id: 'sp5',
-    tag: 'Vũ khí Bộ binh & Mô phỏng VR',
-    title: 'Súng STV (Z111) & Trải nghiệm Mô phỏng VR MiG-21',
-    en: 'Inside Hall A and the Cultural Space, guests can inspect Factory Z111’s STV-380 and STV-215 assault rifle family and experience our cutting-edge VR combat simulators, including a virtual MiG-21 flight cockpit and armored vehicle crew trainers.',
-    vi: 'Trong Nhà A và Khu Văn hóa, khách tham quan có thể xem dòng súng trường tiến công STV-380/STV-215 của Nhà máy Z111 và trực tiếp trải nghiệm hệ thống mô phỏng tác chiến thực tế ảo VR, gồm buồng lái MiG-21 và huấn luyện kíp xe thiết giáp.'
-  },
-  {
-    id: 'sp6',
-    tag: 'Ngoại giao Quốc phòng',
-    title: 'Thông điệp Chính sách “4 Không” & Hợp tác CNQP',
-    en: 'Vietnam pursues an independent, peaceful, and self-defence military policy anchored in our “Four No’s” principle. Through this Expo, we welcome transparent defence cooperation, technology transfer, and co-production with partners worldwide for regional peace and stability.',
-    vi: 'Việt Nam kiên trì đường lối quốc phòng độc lập, hòa bình, tự vệ gắn với nguyên tắc “4 Không”. Thông qua triển lãm này, chúng tôi hoan nghênh hợp tác quốc phòng minh bạch, chuyển giao công nghệ và đồng sản xuất với các đối tác quốc tế vì hòa bình, ổn định khu vực.'
   }
 ];
 
