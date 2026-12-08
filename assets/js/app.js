@@ -1556,6 +1556,9 @@
       refreshIcons();
     }
 
+    window.speakText = speakText;
+    window.openFieldDisplay = openFieldDisplay;
+
     function closeFieldDisplayModal() {
       const modal = document.getElementById('field-display-modal');
       if (!modal) return;

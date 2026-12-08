@@ -70,10 +70,11 @@
     prev.fill(-1);
     dist[startNodeIdx] = 0;
 
-    // Binary min-heap for O((V+E) log V) speed (< 1ms on 731 nodes)
+    const TURN_PENALTY = 24.0; // ~3.8m penalty per turn so straight corridors always win over zig-zags
+    const nodes = FLOORPLAN_GRAPH.nodes;
+
     const heap = [[0, startNodeIdx]];
     while (heap.length) {
-      // Pop min
       const top = heap[0];
       const last = heap.pop();
       if (heap.length) {
@@ -97,16 +98,29 @@
       const u = top[1];
       if (visited[u]) continue;
       visited[u] = 1;
+      const pu = prev[u];
       const neighbors = FLOORPLAN_GRAPH.adj[u];
       for (let i = 0; i < neighbors.length; i++) {
         const v = neighbors[i][0];
         const w = neighbors[i][1];
         if (visited[v]) continue;
-        const nd = d + w;
+        let penalty = 0;
+        if (pu !== -1) {
+          const dx1 = nodes[u][0] - nodes[pu][0];
+          const dy1 = nodes[u][1] - nodes[pu][1];
+          const dx2 = nodes[v][0] - nodes[u][0];
+          const dy2 = nodes[v][1] - nodes[u][1];
+          const l1 = Math.hypot(dx1, dy1);
+          const l2 = Math.hypot(dx2, dy2);
+          if (l1 > 0.5 && l2 > 0.5) {
+            const dot = (dx1 * dx2 + dy1 * dy2) / (l1 * l2);
+            if (dot < 0.96) penalty = TURN_PENALTY;
+          }
+        }
+        const nd = d + w + penalty;
         if (nd < dist[v]) {
           dist[v] = nd;
           prev[v] = u;
-          // Push to heap
           heap.push([nd, v]);
           let idx = heap.length - 1;
           while (idx > 0) {
@@ -214,8 +228,21 @@
       const dx = points[i + 1][0] - points[i][0];
       const dy = points[i + 1][1] - points[i][1];
       const len = Math.hypot(dx, dy);
-      if (len < 5) continue;
+      if (len < 8) continue;
       segs.push({ dx, dy, len, m: Math.max(2, Math.round(len / PX_PER_M)), x1: points[i][0], y1: points[i][1], x2: points[i + 1][0], y2: points[i + 1][1] });
+    }
+    // If the very last segment is just a short step (< 18px / ~2.8m) stepping from the aisle center into the booth edge,
+    // fold it into a natural "on your left / right" arrival note instead of an awkward "Turn, walk 2m" step!
+    let arrivalSideVi = '';
+    let arrivalSideEn = '';
+    if (segs.length >= 2 && segs[segs.length - 1].len < 18) {
+      const lastSeg = segs.pop();
+      const prevSeg = segs[segs.length - 1];
+      const cross = prevSeg.dx * lastSeg.dy - prevSeg.dy * lastSeg.dx;
+      if (Math.abs(cross) > 1) {
+        arrivalSideVi = cross > 0 ? ' (gian hàng nằm bên tay phải)' : ' (gian hàng nằm bên tay trái)';
+        arrivalSideEn = cross > 0 ? ' (on your right)' : ' (on your left)';
+      }
     }
 
     let crossedToHallB = false;
@@ -272,8 +299,8 @@
       const hallTxt = booth.hall === 'A' ? 'Hall A' : 'Hall B';
       const aliasTxtVi = booth.aliasOf ? ` (thuộc cụm gian hàng ${booth.aliasOf})` : '';
       const aliasTxtEn = booth.aliasOf ? ` (located at ${booth.aliasOf} Pavilion)` : '';
-      stepsVi.push(`Tới đích: ${targetLabel} tại ${hallTxt}${aliasTxtVi}.`);
-      stepsEn.push(`Arrive at ${targetLabelEn} in ${hallTxt}${aliasTxtEn}.`);
+      stepsVi.push(`Tới đích: ${targetLabel} tại ${hallTxt}${aliasTxtVi}${arrivalSideVi}.`);
+      stepsEn.push(`Arrive at ${targetLabelEn} in ${hallTxt}${aliasTxtEn}${arrivalSideEn}.`);
     }
 
     const timeLabelVi = walkSec >= 60
