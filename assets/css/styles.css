@@ -539,3 +539,11 @@ html.dark .bg-blue-100 {
 html.dark .text-blue-900 {
   color: #93C5FD !important;
 }
+
+#fp-exhibitor-list {
+  -webkit-overflow-scrolling: touch;
+}
+html.dark #fp-collapse-list-btn {
+  background-color: #1F3B29 !important;
+  color: #E2E8F0 !important;
+}

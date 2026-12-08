@@ -455,8 +455,24 @@
     isFullscreen: false,
     recentBooths: [],
     wakeLockEnabled: false,
-    wakeLockSentinel: null
+    wakeLockSentinel: null,
+    mobileListOpen: false
   };
+
+  function setMobileListOpen(isOpen) {
+    navState.mobileListOpen = !!isOpen;
+    const drawer = document.getElementById('fp-results-drawer');
+    const toggleBtn = document.getElementById('fp-toggle-list-btn');
+    if (drawer) {
+      drawer.classList.toggle('hidden', !navState.mobileListOpen);
+    }
+    if (toggleBtn) {
+      toggleBtn.setAttribute('aria-expanded', navState.mobileListOpen ? 'true' : 'false');
+      toggleBtn.className = navState.mobileListOpen
+        ? 'lg:hidden min-h-[44px] px-3 py-2 rounded-xl bg-red-600 text-white text-xs font-extrabold shadow-sm flex items-center gap-1.5 shrink-0 transition'
+        : 'lg:hidden min-h-[44px] px-3 py-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-amber-300 text-xs font-extrabold shadow-sm flex items-center gap-1.5 shrink-0 transition';
+    }
+  }
 
   const RECENT_STORAGE_KEY = 'vn_defence_2026_fp_recent_v1';
   const HOT_SHORTCUTS = [
@@ -1102,7 +1118,9 @@
     if (!listEl) return;
 
     const filtered = getFilteredExhibitors();
-    if (countEl) countEl.textContent = `${filtered.length} / ${FLOORPLAN_EXHIBITORS.length} đơn vị`;
+    if (countEl) countEl.textContent = `${filtered.length} / ${FLOORPLAN_EXHIBITORS.length}`;
+    const toggleLbl = document.getElementById('fp-toggle-list-label');
+    if (toggleLbl) toggleLbl.textContent = String(filtered.length);
 
     const directCode = matchBoothCode(navState.searchQuery.trim());
     let directBanner = '';
@@ -1345,6 +1363,9 @@
     navState.currentDirs = route ? buildDirections(route, ex) : null;
 
     pushRecentBooth(normCode);
+    setMobileListOpen(false);
+    const sInp = document.getElementById('fp-search-input');
+    if (sInp && typeof sInp.blur === 'function') sInp.blur();
     renderShortcutsBar();
     renderMapOnly(shouldAutoFit);
     renderDirectionCard();
@@ -1396,6 +1417,8 @@
     renderExhibitorList();
     renderMapOnly(false);
     fitActiveFilterOnMap();
+    if (navState.countryFilter !== 'all') setMobileListOpen(true);
+    else if (navState.sectorFilter === 'all' && navState.hallFilter === 'all' && !navState.searchQuery.trim()) setMobileListOpen(false);
   }
 
   function setSectorFilter(sectorId) {
@@ -1404,6 +1427,8 @@
     renderExhibitorList();
     renderMapOnly(false);
     fitActiveFilterOnMap();
+    if (navState.sectorFilter !== 'all') setMobileListOpen(true);
+    else if (navState.countryFilter === 'all' && navState.hallFilter === 'all' && !navState.searchQuery.trim()) setMobileListOpen(false);
   }
 
   function resetAllFilters() {
@@ -1418,6 +1443,7 @@
     renderCountryControls();
     renderHallPills();
     renderExhibitorList();
+    setMobileListOpen(false);
     renderMapOnly(false);
     if (!navState.currentRoute) resetFullView(document.getElementById('fp-interactive-svg'));
   }
@@ -1604,7 +1630,12 @@
         searchTimer = setTimeout(() => {
           renderCountryControls();
           renderExhibitorList();
-        }, 100);
+          if (navState.searchQuery.trim().length > 0) {
+            setMobileListOpen(true);
+          } else if (navState.countryFilter === 'all' && navState.sectorFilter === 'all' && navState.hallFilter === 'all') {
+            setMobileListOpen(false);
+          }
+        }, 90);
       });
       searchInput.addEventListener('keydown', e => {
         if (e.key === 'Enter') {
@@ -1625,6 +1656,9 @@
         clearSearchBtn.classList.add('hidden');
         renderCountryControls();
         renderExhibitorList();
+        if (navState.countryFilter === 'all' && navState.sectorFilter === 'all' && navState.hallFilter === 'all') {
+          setMobileListOpen(false);
+        }
       });
     }
 
@@ -1648,12 +1682,23 @@
       if (e.target.closest('#fp-wakelock-btn')) { toggleWakeLock(); return; }
       if (e.target.closest('#fp-snapshot-btn')) { openSnapshotModal(); return; }
 
+      if (e.target.closest('#fp-toggle-list-btn')) {
+        setMobileListOpen(!navState.mobileListOpen);
+        return;
+      }
+      if (e.target.closest('#fp-collapse-list-btn')) {
+        setMobileListOpen(false);
+        return;
+      }
+
       const filterBtn = e.target.closest('[data-fp-filter]');
       if (filterBtn) {
         navState.hallFilter = filterBtn.dataset.fpFilter;
         renderHallPills();
         renderCountryControls();
         renderExhibitorList();
+        if (navState.hallFilter !== 'all') setMobileListOpen(true);
+        else if (navState.countryFilter === 'all' && navState.sectorFilter === 'all' && !navState.searchQuery.trim()) setMobileListOpen(false);
         return;
       }
 
@@ -1663,7 +1708,7 @@
         const exObj = exNo ? FLOORPLAN_EXHIBITORS.find(x => x.no === exNo) : null;
         selectDestination(boothBtn.dataset.fpSelectBooth, exObj, true);
         const stage = document.getElementById('fp-map-container');
-        if (stage && window.innerWidth < 1024) stage.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (stage && window.innerWidth < 1024) stage.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         return;
       }
 
@@ -1671,7 +1716,7 @@
       if (exBtn) {
         selectExhibitor(Number(exBtn.dataset.fpSelectEx));
         const stage = document.getElementById('fp-map-container');
-        if (stage && window.innerWidth < 1024) stage.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (stage && window.innerWidth < 1024) stage.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         return;
       }
 
@@ -1775,6 +1820,7 @@
     setCountryFilter,
     setSectorFilter,
     setDesk,
+    setMobileListOpen,
     clearRoute,
     findRoute,
     getCountries: () => SORTED_COUNTRIES.map(c => ({ key: c, count: COUNTRY_COUNTS[c], ...getCountryMeta(c) })),
