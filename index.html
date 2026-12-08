@@ -65,7 +65,7 @@
           </div>
           <div class="leading-tight hidden sm:block">
             <div class="font-extrabold text-sm tracking-tight text-white group-hover:text-amber-300 transition">VN Defence 2026</div>
-            <div class="text-[10px] text-amber-300/95 font-semibold tracking-wider uppercase">English Command Hub v10</div>
+            <div class="text-[10px] text-amber-300/95 font-semibold tracking-wider uppercase">English Command Hub v11</div>
           </div>
         </button>
 
@@ -272,7 +272,7 @@
           </div>
           <div class="min-w-0">
             <div class="font-bold text-xs sm:text-sm text-navy-900 leading-tight">Lịch 4 ngày &amp; Sơ đồ</div>
-            <div class="text-[11px] text-slate-500 truncate">Chỉ đường từ 3 Quầy</div>
+            <div class="text-[11px] text-red-600 font-semibold truncate">Tìm đường 369 gian (Màu đỏ)</div>
           </div>
         </button>
         <button id="ov-open-multilang-btn" type="button" class="p-3 sm:p-3.5 rounded-xl bg-white hover:border-amber-500 border border-slate-200 shadow-sm flex items-center gap-2.5 text-left transition">
@@ -688,7 +688,7 @@
           </div>
           <h2 class="text-xl sm:text-2xl font-extrabold tracking-tight">Cẩm nang Tác nghiệp Quầy Thông tin Chung (Information Desk)</h2>
           <p class="text-xs sm:text-sm text-slate-300 max-w-3xl leading-relaxed">
-            Bản hoàn thiện v10 cho Nhóm 3 Quầy Thông tin: Lịch trình 4 ngày, Sơ đồ chỉ đường tương tác từ 3 Quầy, 66 mẫu câu phản xạ, 15 thẻ SOS, 12 thẻ Đa ngôn ngữ (Nga/Trung/Pháp/Nhật/Hàn/Ả Rập), 4 kịch bản diễn tập, Sổ trực &amp; Danh bạ gọi nhanh 1 chạm.
+            Bản hoàn thiện v11 cho Nhóm 3 Quầy Thông tin (kèm Bản đồ tìm đường màu đỏ 369 gian hàng): Lịch trình 4 ngày, Sơ đồ chỉ đường tương tác từ 3 Quầy, 66 mẫu câu phản xạ, 15 thẻ SOS, 12 thẻ Đa ngôn ngữ (Nga/Trung/Pháp/Nhật/Hàn/Ả Rập), 4 kịch bản diễn tập, Sổ trực &amp; Danh bạ gọi nhanh 1 chạm.
           </p>
           </div>
         </div>
@@ -797,6 +797,95 @@
 
       <!-- Sub-tab 2 (NEW V8): 4-Day Schedule, Interactive 3-Desk Venue Map & Hanoi Quick Guide -->
       <div id="id-panel-schedule_map" class="hidden space-y-5">
+        <!-- EXACT INDOOR FLOOR PLAN & RED-ROUTE NAVIGATOR (Hall A & Hall B — 369 Exhibitors) -->
+        <div id="floorplan-nav-card" class="bg-white rounded-2xl border-2 border-red-500/30 shadow-md p-4 sm:p-5 space-y-4">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+            <div>
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-red-100 text-red-700 text-[11px] font-extrabold uppercase tracking-wider mb-1">
+                <span class="w-2 h-2 rounded-full bg-red-600 animate-pulse"></span>Bản đồ Chính thức Hall A &amp; Hall B • 369 Đơn vị
+              </div>
+              <h3 class="text-base sm:text-lg font-extrabold text-navy-900 flex items-center gap-2">
+                <i data-lucide="navigation" class="w-5 h-5 text-red-600"></i>Tìm đường Gian hàng Chính xác (Tuyến màu đỏ)
+              </h3>
+              <p class="text-xs text-slate-500 mt-0.5">Mặc định xuất phát từ <strong>Quầy Information ngoài cùng bên trái (Hall A)</strong>. Bấm tên đơn vị, mã gian hàng (VD: <code>A151</code>, <code>B229</code>) hoặc chạm trực tiếp trên bản đồ để tìm đường màu đỏ.</p>
+            </div>
+            <!-- Origin Desk Switcher (Default: Leftmost Information Counter) -->
+            <div class="flex flex-wrap items-center gap-1 bg-slate-100 p-1 rounded-xl shrink-0">
+              <button type="button" data-fp-set-desk="info_left" class="fp-desk-btn px-2.5 py-1.5 rounded-lg text-[11px] sm:text-xs font-extrabold transition">📍 Quầy Info Trái (Mặc định)</button>
+              <button type="button" data-fp-set-desk="info_mid" class="fp-desk-btn px-2.5 py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold transition">Quầy Info Giữa</button>
+              <button type="button" data-fp-set-desk="info_right" class="fp-desk-btn px-2.5 py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold transition">Quầy Info Phải (A–B)</button>
+            </div>
+          </div>
+
+          <!-- Search Bar + Quick Picks -->
+          <div class="space-y-2.5">
+            <div class="flex flex-col sm:flex-row gap-2">
+              <div class="relative flex-1">
+                <i data-lucide="search" class="w-4 h-4 text-red-500 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+                <input id="fp-search-input" type="text" autocomplete="off"
+                  placeholder="Nhập tên công ty, mã gian hàng hoặc quốc gia (VD: A151, B229, Viettel, Airbus, Lockheed, Japan)..."
+                  class="w-full pl-10 pr-9 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-red-500/40 focus:border-red-500" />
+                <button id="fp-search-clear" type="button" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 p-1 rounded-md text-slate-400 hover:text-red-600" aria-label="Xóa từ khóa">
+                  <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+              </div>
+              <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar shrink-0">
+                <button type="button" data-fp-filter="all" class="fp-filter-btn">Tất cả (369)</button>
+                <button type="button" data-fp-filter="A" class="fp-filter-btn">Hall A</button>
+                <button type="button" data-fp-filter="B" class="fp-filter-btn">Hall B</button>
+                <button type="button" data-fp-filter="VN" class="fp-filter-btn">Việt Nam</button>
+                <button type="button" data-fp-filter="INTL" class="fp-filter-btn">Quốc tế</button>
+              </div>
+            </div>
+            <!-- Popular Quick-Tap Booths -->
+            <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+              <span class="text-[11px] font-bold text-slate-500 shrink-0">Truy cập nhanh:</span>
+              <div id="fp-quick-picks" class="flex items-center gap-1.5"></div>
+            </div>
+          </div>
+
+          <!-- Main Interactive Floor Plan + Exhibitor Directory Split -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+            <!-- Left/Top: Interactive Official Floor Plan with Red Route -->
+            <div class="lg:col-span-8 space-y-3">
+              <div id="fp-map-container" class="relative rounded-2xl border border-slate-300 bg-white overflow-hidden shadow-inner">
+                <!-- Floating Map Controls -->
+                <div class="flex flex-wrap items-center justify-between gap-2 px-3 py-2 bg-slate-900 text-white text-[11px]">
+                  <div class="flex items-center gap-2">
+                    <span class="inline-flex items-center gap-1 font-bold text-red-400">
+                      <span class="w-2.5 h-2.5 rounded-full bg-red-600 inline-block ring-2 ring-amber-300"></span>Đường đi màu đỏ
+                    </span>
+                    <span class="hidden sm:inline text-slate-400">• Kéo để di chuyển • 2 ngón / cuộn chuột để phóng to</span>
+                  </div>
+                  <div class="flex items-center gap-1">
+                    <button id="fp-zoom-in-btn" type="button" class="px-2 py-1 rounded-md bg-white/10 hover:bg-white/20 font-bold transition" title="Phóng to">+</button>
+                    <button id="fp-zoom-out-btn" type="button" class="px-2 py-1 rounded-md bg-white/10 hover:bg-white/20 font-bold transition" title="Thu nhỏ">−</button>
+                    <button id="fp-fit-route-btn" type="button" class="px-2 py-1 rounded-md bg-red-600 hover:bg-red-500 font-bold transition" title="Căn vừa tuyến đường đỏ">Vừa đường</button>
+                    <button id="fp-reset-view-btn" type="button" class="px-2 py-1 rounded-md bg-white/10 hover:bg-white/20 font-semibold transition" title="Xem toàn cảnh">Toàn cảnh</button>
+                    <button id="fp-clear-route-btn" type="button" class="px-2 py-1 rounded-md bg-white/10 hover:bg-red-600/80 font-semibold transition" title="Xóa tuyến đường">Xóa</button>
+                    <button id="fp-fullscreen-btn" type="button" class="px-2 py-1 rounded-md bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold transition">
+                      <span id="fp-fullscreen-label">Phóng to</span>
+                    </button>
+                  </div>
+                </div>
+                <!-- SVG Interactive Stage -->
+                <div id="fp-svg-stage" class="w-full aspect-[2600/785] min-h-[260px] sm:min-h-[340px] bg-white overflow-hidden cursor-grab active:cursor-grabbing"></div>
+              </div>
+
+              <!-- Turn-by-Turn Bilingual Direction Banner -->
+              <div id="fp-route-detail"></div>
+            </div>
+
+            <!-- Right/Bottom: Scrollable Exhibitor & Booth Directory -->
+            <div class="lg:col-span-4 bg-slate-50 rounded-2xl border border-slate-200 p-3 space-y-2.5">
+              <div class="flex items-center justify-between px-1">
+                <span class="text-xs font-extrabold text-navy-900">Danh sách Đơn vị &amp; Mã Gian</span>
+                <span id="fp-result-count" class="text-[11px] font-bold text-red-700 bg-red-50 px-2 py-0.5 rounded-full border border-red-200">369 / 369 đơn vị</span>
+              </div>
+              <div id="fp-exhibitor-list" class="space-y-1.5 max-h-[430px] overflow-y-auto pr-1"></div>
+            </div>
+          </div>
+        </div>
         <!-- Interactive Venue Map + Active Desk Directions -->
         <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-4">
           <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
@@ -1582,6 +1671,8 @@
 
   <script src="./assets/js/v8-data.js"></script>
   <script src="./assets/js/v9-data.js"></script>
+  <script src="./assets/js/floorplan-data.js"></script>
   <script src="./assets/js/app.js"></script>
+  <script src="./assets/js/floorplan-nav.js"></script>
 </body>
 </html>

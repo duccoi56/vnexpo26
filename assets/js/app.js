@@ -3174,7 +3174,15 @@
       syncBodyScrollLock();
 
       const j = h.jump;
-      if (j.kind === 'sos') {
+      if (j.kind === 'floorplan') {
+        state.idSubTab = 'schedule_map';
+        setTab('infodesk');
+        if (window.FloorplanNav) {
+          if (j.exNo) window.FloorplanNav.selectExhibitor(j.exNo);
+          else if (j.boothCode) window.FloorplanNav.selectBooth(j.boothCode);
+        }
+        pulseJumpTarget('floorplan-nav-card');
+      } else if (j.kind === 'sos') {
         state.idSubTab = 'sos';
         setTab('infodesk');
         pulseJumpTarget(`id-sos-${j.idx}`);
@@ -3261,6 +3269,20 @@
         return;
       }
       const hits = [];
+      if (window.FloorplanNav && typeof window.FloorplanNav.searchExhibitors === 'function') {
+        const fpMatches = window.FloorplanNav.searchExhibitors(rawQuery, 6);
+        fpMatches.forEach(ex => {
+          const bStr = ex.booths.join(', ');
+          hits.push({
+            badge: `Bản đồ • ${bStr}`,
+            color: 'bg-red-100 text-red-800',
+            title: `${ex.name} (${ex.country})`,
+            sub: `Gian hàng ${bStr} — Chạm để vẽ đường màu đỏ từ Quầy Information trái`,
+            speak: `${ex.name} is located at booth ${bStr}.`,
+            jump: { kind: 'floorplan', exNo: ex.no, boothCode: ex.booths[0] }
+          });
+        });
+      }
       INFODESK_SOS.forEach((s, idx) => {
         if (normalizeSearch(`${s.title} ${s.en} ${s.steps.join(' ')}`).includes(q)) {
           hits.push({ badge: 'SOS Quầy TT', color: 'bg-red-100 text-red-800', title: s.title, sub: s.en, speak: s.en, jump: { kind: 'sos', idx } });

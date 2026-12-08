@@ -397,4 +397,63 @@ html.dark .border-slate-200\/80 {
   border-color: #264230 !important;
 }
 
+/* ==================== EXACT FLOOR PLAN RED-ROUTE ANIMATIONS ==================== */
+@keyframes fpRouteFlow {
+  from { stroke-dashoffset: 48; }
+  to { stroke-dashoffset: 0; }
+}
+.fp-route-flow {
+  animation: fpRouteFlow 1.15s linear infinite;
+}
+@keyframes fpBeaconPulse {
+  0%, 100% { opacity: 0.72; }
+  50% { opacity: 0.22; }
+}
+.fp-beacon-ring {
+  animation: fpBeaconPulse 1.5s ease-in-out infinite;
+}
+.fp-target-pulse {
+  animation: fpBeaconPulse 1.4s ease-in-out infinite;
+}
+.fp-booth-hit {
+  cursor: pointer;
+}
+.fp-booth-hit:hover rect {
+  fill: rgba(220, 38, 38, 0.16);
+  stroke: #DC2626;
+  stroke-width: 2.5;
+}
+.fp-booth-hit.is-target:hover rect {
+  fill: rgba(220, 38, 38, 0.36);
+}
+#fp-map-container.fp-is-fullscreen {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+  background: #0f172a;
+  padding-top: var(--safe-top);
+  padding-bottom: var(--safe-bottom);
+}
+#fp-map-container.fp-is-fullscreen #fp-svg-stage {
+  flex: 1 1 auto;
+  aspect-ratio: auto;
+  min-height: 0;
+  height: 100%;
+}
+html.dark #fp-map-container,
+html.dark #fp-svg-stage {
+  background-color: #ffffff !important;
+}
 
+html.dark .bg-red-50\/30,
+html.dark .bg-red-50\/70,
+html.dark .bg-red-50\/90,
+html.dark .bg-red-100 {
+  background-color: rgba(220, 38, 38, 0.18) !important;
+}
+html.dark .border-red-200 {
+  border-color: rgba(239, 68, 68, 0.35) !important;
+}

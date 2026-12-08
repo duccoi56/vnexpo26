@@ -1,4 +1,4 @@
-const CACHE_NAME = 'vn-defence-expo-2026-v10';
+const CACHE_NAME = 'vn-defence-expo-2026-v11';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -6,10 +6,13 @@ const ASSETS_TO_CACHE = [
   './assets/css/styles.css',
   './assets/js/v8-data.js',
   './assets/js/v9-data.js',
+  './assets/js/floorplan-data.js',
+  './assets/js/floorplan-nav.js',
   './assets/js/app.js',
   './assets/vendor/tailwindcss-3.4.17.min.js',
   './assets/vendor/lucide-0.460.0.min.js',
   './assets/images/logo-expo.png',
+  './assets/images/floorplan-2026.png',
   './assets/images/hero-banner.jpg',
   './assets/images/emblem-left.png',
   './assets/images/emblem-right.png',
