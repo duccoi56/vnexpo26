@@ -1558,6 +1558,8 @@
 
     window.speakText = speakText;
     window.openFieldDisplay = openFieldDisplay;
+    window.showToast = showToast;
+    window.copyText = copyText;
 
     function closeFieldDisplayModal() {
       const modal = document.getElementById('field-display-modal');
@@ -1782,12 +1784,19 @@
           : 'mobile-nav-tab w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium flex items-center gap-2.5 text-slate-200 hover:bg-navy-800';
       });
 
+      const isMapActive = tabId === 'infodesk' && state.idSubTab === 'schedule_map';
+      const iosMapBtn = document.getElementById('ios-nav-map-btn');
+      if (iosMapBtn) {
+        iosMapBtn.className = isMapActive
+          ? 'flex flex-col items-center justify-center py-1 rounded-xl text-[10.5px] font-extrabold bg-red-600 text-white shadow-sm gap-0.5 transition'
+          : 'flex flex-col items-center justify-center py-1 rounded-xl text-[10.5px] font-extrabold text-red-600 hover:bg-red-50 gap-0.5 transition';
+      }
       document.querySelectorAll('.ios-tab').forEach(btn => {
         const isStudyGroup = btn.dataset.studyGroup === 'true';
-        const active = isStudyGroup ? (tabId === 'vocab' || tabId === 'phrases') : (btn.dataset.tab === tabId);
+        const active = isStudyGroup ? (tabId === 'vocab' || tabId === 'phrases') : (!isMapActive && btn.dataset.tab === tabId);
         btn.className = active
-          ? 'ios-tab flex flex-col items-center justify-center py-1 rounded-xl text-[11px] font-bold gap-0.5 text-amber-600 dark:text-amber-400 transition'
-          : 'ios-tab flex flex-col items-center justify-center py-1 rounded-xl text-[11px] font-medium gap-0.5 text-slate-500 dark:text-slate-400 transition';
+          ? 'ios-tab flex flex-col items-center justify-center py-1 rounded-xl text-[10.5px] font-bold gap-0.5 text-amber-600 dark:text-amber-400 transition'
+          : 'ios-tab flex flex-col items-center justify-center py-1 rounded-xl text-[10.5px] font-medium gap-0.5 text-slate-500 dark:text-slate-400 transition';
       });
 
       const mobileMenu = document.getElementById('mobile-menu');
@@ -2623,6 +2632,18 @@
 
     /* ===================== TAB 5: GENERAL INFORMATION DESK LOGIC ===================== */
     function renderInfoDesk() {
+      const iosMapBtn = document.getElementById('ios-nav-map-btn');
+      if (iosMapBtn && state.activeTab === 'infodesk') {
+        const isMapActive = state.idSubTab === 'schedule_map';
+        iosMapBtn.className = isMapActive
+          ? 'flex flex-col items-center justify-center py-1 rounded-xl text-[10.5px] font-extrabold bg-red-600 text-white shadow-sm gap-0.5 transition'
+          : 'flex flex-col items-center justify-center py-1 rounded-xl text-[10.5px] font-extrabold text-red-600 hover:bg-red-50 gap-0.5 transition';
+        document.querySelectorAll('.ios-tab[data-tab="infodesk"]').forEach(btn => {
+          btn.className = !isMapActive
+            ? 'ios-tab flex flex-col items-center justify-center py-1 rounded-xl text-[10.5px] font-bold gap-0.5 text-amber-600 dark:text-amber-400 transition'
+            : 'ios-tab flex flex-col items-center justify-center py-1 rounded-xl text-[10.5px] font-medium gap-0.5 text-slate-500 dark:text-slate-400 transition';
+        });
+      }
       document.querySelectorAll('.id-subtab').forEach(btn => {
         const active = btn.dataset.idtab === state.idSubTab;
         btn.className = active
@@ -3778,10 +3799,30 @@
       });
 
       // Overview Quick Command Strip
-      document.getElementById('ov-open-map-btn')?.addEventListener('click', () => {
+      function openMapShortcut(boothCode = null, deskId = null) {
         state.idSubTab = 'schedule_map';
         setTab('infodesk');
-      });
+        if (deskId) {
+          if (window.FloorplanNav) {
+            window.FloorplanNav.setDesk(deskId);
+          } else {
+            window.__pendingFloorplanDesk = deskId;
+          }
+        }
+        if (boothCode) {
+          if (window.FloorplanNav) {
+            window.FloorplanNav.selectBooth(boothCode);
+          } else {
+            window.__pendingFloorplanBooth = boothCode;
+          }
+        }
+        pulseJumpTarget('floorplan-nav-card');
+      }
+      window.openMapShortcut = openMapShortcut;
+
+      document.getElementById('ov-open-map-btn')?.addEventListener('click', () => openMapShortcut());
+      document.getElementById('open-map-shortcut-btn')?.addEventListener('click', () => openMapShortcut());
+      document.getElementById('ios-nav-map-btn')?.addEventListener('click', () => openMapShortcut());
       document.getElementById('ov-open-multilang-btn')?.addEventListener('click', () => {
         state.idSubTab = 'multilang';
         setTab('infodesk');
@@ -4838,7 +4879,21 @@
         if (e.key === 'Enter') { e.preventDefault(); applyInlineSlate(); }
       });
 
-      setTab('overview');
+      const checkMapHash = () => {
+        const h = (window.location && window.location.hash ? window.location.hash : '').trim();
+        const m = h.match(/^#map(?:=([A-Za-z0-9_-]+))?(?:&desk=(info_left|info_mid|info_right))?$/i);
+        if (m) {
+          const code = m[1] ? m[1].toUpperCase() : null;
+          const desk = m[2] ? m[2].toLowerCase() : null;
+          openMapShortcut(code, desk);
+          return true;
+        }
+        return false;
+      };
+      if (!checkMapHash()) {
+        setTab('overview');
+      }
+      window.addEventListener('hashchange', checkMapHash);
       // Register Offline PWA Service Worker (works on GitHub Pages HTTPS & localhost)
       if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
         navigator.serviceWorker.register('./sw.js').catch(() => {});
